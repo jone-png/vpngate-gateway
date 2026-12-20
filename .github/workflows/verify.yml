@@ -1,0 +1,45 @@
+name: verify
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download mihomo
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/bin
+          curl -fsSL https://api.github.com/repos/MetaCubeX/mihomo/releases/tags/v1.19.35 -o /tmp/rel.json
+          python3 - <<'PY' > /tmp/args.txt
+          import json
+          d = json.load(open('/tmp/rel.json'))
+          a = next(x for x in d['assets'] if x['name'] == 'mihomo-linux-amd64-v1-v1.19.35.gz')
+          print(a['browser_download_url'])
+          PY
+          read -r URL < /tmp/args.txt
+          curl -fsSL "$URL" -o /tmp/m.gz
+          gzip -dc /tmp/m.gz > /tmp/bin/mihomo
+          chmod 755 /tmp/bin/mihomo
+          /tmp/bin/mihomo -v
+      - name: Test published subscription from China-facing URL
+        run: |
+          set -euo pipefail
+          echo "== subscription =="
+          sed -n '1,40p' docs/sub.yaml
+          mkdir -p /tmp/ch
+          nohup /tmp/bin/mihomo -d /tmp/ch -f docs/sub.yaml > /tmp/client.log 2>&1 &
+          sleep 6
+          for i in 1 2 3 4 5 6; do
+            RES=$(curl -sS --max-time 20 -x socks5h://127.0.0.1:7890 "http://ip-api.com/json/?fields=status,country,countryCode,proxy,hosting,query" || true)
+            echo "test $i: $RES"
+            echo "$RES" | grep -q '"countryCode":"JP"' && break
+            sleep 5
+          done
+          tail -n 40 /tmp/client.log || true
