@@ -1,0 +1,1 @@
+vless://83c6f5a8-ee26-4dd9-b18a-b39386a2f992@majority-actress-beijing-katrina.trycloudflare.com:443?encryption=none&security=tls&sni=majority-actress-beijing-katrina.trycloudflare.com&type=ws&host=majority-actress-beijing-katrina.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

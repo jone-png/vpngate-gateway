@@ -1,0 +1,27 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+proxies:
+  - name: "JP-Home-Gateway"
+    type: vless
+    server: shore-watches-mods-realistic.trycloudflare.com
+    port: 443
+    uuid: fd6d28d8-e78a-4bfa-a572-735786ea3845
+    network: ws
+    tls: true
+    udp: false
+    servername: shore-watches-mods-realistic.trycloudflare.com
+    client-fingerprint: chrome
+    ws-opts:
+      path: /vpngate
+      headers:
+        Host: shore-watches-mods-realistic.trycloudflare.com
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - "JP-Home-Gateway"
+rules:
+  - MATCH,PROXY

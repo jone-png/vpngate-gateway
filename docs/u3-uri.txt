@@ -1,0 +1,1 @@
+vless://fd6d28d8-e78a-4bfa-a572-735786ea3845@shore-watches-mods-realistic.trycloudflare.com:443?encryption=none&security=tls&sni=shore-watches-mods-realistic.trycloudflare.com&type=ws&host=shore-watches-mods-realistic.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
