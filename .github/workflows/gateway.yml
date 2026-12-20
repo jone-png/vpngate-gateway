@@ -42,11 +42,11 @@ jobs:
           PY
           read -r URL DIGEST < /tmp/mihomo-args.txt
           curl -fsSL "$URL" -o /tmp/mihomo.gz
+          got=$(sha256sum /tmp/mihomo.gz | awk '{print $1}')
+          echo "mihomo gz sha256 $got"
+          [ -z "$DIGEST" ] || [ "$got" = "$DIGEST" ] || { echo "mihomo digest mismatch"; exit 1; }
           gzip -dc /tmp/mihomo.gz > "$BIN/mihomo"
           chmod 755 "$BIN/mihomo"
-          got=$(sha256sum "$BIN/mihomo" | awk '{print $1}')
-          echo "mihomo sha256 $got"
-          [ -z "$DIGEST" ] || [ "$got" = "$DIGEST" ] || { echo "mihomo digest mismatch"; exit 1; }
           "$BIN/mihomo" -v
 
           curl -fsSL https://api.github.com/repos/cloudflare/cloudflared/releases/latest -o /tmp/cf-rel.json
