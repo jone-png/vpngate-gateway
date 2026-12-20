@@ -82,18 +82,18 @@ jobs:
           assert 'listeners:' not in s, 'gateway.yaml already has listeners'
           uid = str(uuid.uuid4())
           listener = f"""
-listeners:
-  - name: vless-ws
-    type: vless
-    listen: 127.0.0.1
-    port: 10086
-    users:
-      - username: phone
-        uuid: {uid}
-    ws-path: /vpngate
-    decryption: none
-    proxy: "自动切换"
-"""
+          listeners:
+            - name: vless-ws
+              type: vless
+              listen: 127.0.0.1
+              port: 10086
+              users:
+                - username: phone
+                  uuid: {uid}
+              ws-path: /vpngate
+              decryption: none
+              proxy: "自动切换"
+          """
           open(p, 'w', encoding='utf-8').write(s.rstrip() + '\n' + listener)
           open('/tmp/uuid.txt', 'w').write(uid)
           PY
@@ -133,33 +133,33 @@ listeners:
           host = os.environ['TUNNEL_HOST']
           uid = os.environ['VLESS_UUID']
           sub = f"""mixed-port: 7890
-allow-lan: false
-mode: rule
-log-level: info
-ipv6: false
-proxies:
-  - name: "JP-Home-Gateway"
-    type: vless
-    server: {host}
-    port: 443
-    uuid: {uid}
-    network: ws
-    tls: true
-    udp: false
-    servername: {host}
-    client-fingerprint: chrome
-    ws-opts:
-      path: /vpngate
-      headers:
-        Host: {host}
-proxy-groups:
-  - name: "节点选择"
-    type: select
-    proxies:
-      - "JP-Home-Gateway"
-rules:
-  - MATCH,节点选择
-"""
+          allow-lan: false
+          mode: rule
+          log-level: info
+          ipv6: false
+          proxies:
+            - name: "JP-Home-Gateway"
+              type: vless
+              server: {host}
+              port: 443
+              uuid: {uid}
+              network: ws
+              tls: true
+              udp: false
+              servername: {host}
+              client-fingerprint: chrome
+              ws-opts:
+                path: /vpngate
+                headers:
+                  Host: {host}
+          proxy-groups:
+            - name: "节点选择"
+              type: select
+              proxies:
+                - "JP-Home-Gateway"
+          rules:
+            - MATCH,节点选择
+          """
           open('docs/sub.yaml', 'w', encoding='utf-8').write(sub)
           print(sub)
           PY
