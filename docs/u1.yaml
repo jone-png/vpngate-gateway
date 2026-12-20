@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: realize-schools-mom-ralph.trycloudflare.com
+    server: oval-true-yesterday-acoustic.trycloudflare.com
     port: 443
-    uuid: 5f09fa45-d1c0-429f-b4a1-c272c91c57e5
+    uuid: 19bacf8a-e929-48af-b3e4-082cb823bac8
     network: ws
     tls: true
     udp: false
-    servername: realize-schools-mom-ralph.trycloudflare.com
+    servername: oval-true-yesterday-acoustic.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: realize-schools-mom-ralph.trycloudflare.com
+        Host: oval-true-yesterday-acoustic.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

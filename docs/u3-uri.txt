@@ -1,1 +1,1 @@
-vless://fa5d4d73-590d-43fc-95d9-9af69b7762a7@funk-instructors-stays-playing.trycloudflare.com:443?encryption=none&security=tls&sni=funk-instructors-stays-playing.trycloudflare.com&type=ws&host=funk-instructors-stays-playing.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://dd39be95-79cb-4999-83cd-01a8d038ba6d@feeds-thirty-comes-kick.trycloudflare.com:443?encryption=none&security=tls&sni=feeds-thirty-comes-kick.trycloudflare.com&type=ws&host=feeds-thirty-comes-kick.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

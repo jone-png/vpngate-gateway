@@ -1,1 +1,1 @@
-vless://5f09fa45-d1c0-429f-b4a1-c272c91c57e5@realize-schools-mom-ralph.trycloudflare.com:443?encryption=none&security=tls&sni=realize-schools-mom-ralph.trycloudflare.com&type=ws&host=realize-schools-mom-ralph.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://19bacf8a-e929-48af-b3e4-082cb823bac8@oval-true-yesterday-acoustic.trycloudflare.com:443?encryption=none&security=tls&sni=oval-true-yesterday-acoustic.trycloudflare.com&type=ws&host=oval-true-yesterday-acoustic.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
