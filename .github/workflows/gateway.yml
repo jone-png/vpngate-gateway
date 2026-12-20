@@ -36,7 +36,7 @@ jobs:
           set -euo pipefail
           BIN="$RUNNER_TEMP/bin"
           mkdir -p "$BIN"
-          curl -fsSL https://api.github.com/repos/MetaCubeX/mihomo/releases/tags/v1.19.35 -o /tmp/mihomo-rel.json
+          curl -fsSL --retry 3 -H "Authorization: Bearer ${{ github.token }}" https://api.github.com/repos/MetaCubeX/mihomo/releases/tags/v1.19.35 -o /tmp/mihomo-rel.json
           python3 - <<'PY' > /tmp/mihomo-args.txt
           import json
           d = json.load(open('/tmp/mihomo-rel.json'))
@@ -52,7 +52,7 @@ jobs:
           chmod 755 "$BIN/mihomo"
           "$BIN/mihomo" -v
 
-          curl -fsSL https://api.github.com/repos/cloudflare/cloudflared/releases/latest -o /tmp/cf-rel.json
+          curl -fsSL --retry 3 -H "Authorization: Bearer ${{ github.token }}" https://api.github.com/repos/cloudflare/cloudflared/releases/latest -o /tmp/cf-rel.json
           python3 - <<'PY' > /tmp/cf-args.txt
           import json
           d = json.load(open('/tmp/cf-rel.json'))
