@@ -1,1 +1,1 @@
-vless://17aa3572-7974-47bf-97a2-db16ee83fb8a@thick-viewers-sandwich-century.trycloudflare.com:443?encryption=none&security=tls&sni=thick-viewers-sandwich-century.trycloudflare.com&type=ws&host=thick-viewers-sandwich-century.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://5f09fa45-d1c0-429f-b4a1-c272c91c57e5@realize-schools-mom-ralph.trycloudflare.com:443?encryption=none&security=tls&sni=realize-schools-mom-ralph.trycloudflare.com&type=ws&host=realize-schools-mom-ralph.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

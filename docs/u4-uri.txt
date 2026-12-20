@@ -1,1 +1,1 @@
-vless://eafbec6b-613e-47df-bdab-21634da90534@vcr-ready-fabrics-adelaide.trycloudflare.com:443?encryption=none&security=tls&sni=vcr-ready-fabrics-adelaide.trycloudflare.com&type=ws&host=vcr-ready-fabrics-adelaide.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://be2913ce-8a95-42c3-b12a-8a016f0a9168@tobacco-kitty-determine-wisconsin.trycloudflare.com:443?encryption=none&security=tls&sni=tobacco-kitty-determine-wisconsin.trycloudflare.com&type=ws&host=tobacco-kitty-determine-wisconsin.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

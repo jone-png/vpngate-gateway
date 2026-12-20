@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: featured-mails-newsletter-batteries.trycloudflare.com
+    server: funk-instructors-stays-playing.trycloudflare.com
     port: 443
-    uuid: add7f5af-1fd2-445b-bf5f-7476b238498d
+    uuid: fa5d4d73-590d-43fc-95d9-9af69b7762a7
     network: ws
     tls: true
     udp: false
-    servername: featured-mails-newsletter-batteries.trycloudflare.com
+    servername: funk-instructors-stays-playing.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: featured-mails-newsletter-batteries.trycloudflare.com
+        Host: funk-instructors-stays-playing.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: vcr-ready-fabrics-adelaide.trycloudflare.com
+    server: tobacco-kitty-determine-wisconsin.trycloudflare.com
     port: 443
-    uuid: eafbec6b-613e-47df-bdab-21634da90534
+    uuid: be2913ce-8a95-42c3-b12a-8a016f0a9168
     network: ws
     tls: true
     udp: false
-    servername: vcr-ready-fabrics-adelaide.trycloudflare.com
+    servername: tobacco-kitty-determine-wisconsin.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: vcr-ready-fabrics-adelaide.trycloudflare.com
+        Host: tobacco-kitty-determine-wisconsin.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
