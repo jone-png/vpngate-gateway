@@ -92,6 +92,7 @@ jobs:
                   uuid: {uid}
               ws-path: /vpngate
               decryption: none
+              allow-insecure: true
               proxy: "自动切换"
           """
           open(p, 'w', encoding='utf-8').write(s.rstrip() + '\n' + listener)
