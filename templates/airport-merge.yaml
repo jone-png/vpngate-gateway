@@ -1,0 +1,137 @@
+# 多前置模板；完整自动拼装路径见 MOBILE.md。家宽节点 dialer-proxy: 前置
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+  - https://8.8.8.8/dns-query#节点选择
+  - https://1.1.1.1/dns-query#节点选择
+  default-nameserver:
+  - 223.5.5.5
+proxy-providers:
+  airport:
+    type: http
+    url: <AIRPORT_SUB_URL>
+    interval: 86400
+    path: ./airport.yaml
+    health-check:
+      enable: true
+      url: https://1.1.1.1/cdn-cgi/trace
+      expected-status: 200
+      interval: 30
+proxies:
+- name: JP-vpn000000000
+  type: openvpn
+  server: 203.0.113.10
+  port: 1194
+  proto: tcp
+  udp: false
+  username: vpn
+  password: vpn
+  cipher: AES-128-CBC
+  data-ciphers:
+  - AES-128-CBC
+  data-ciphers-fallback: AES-128-CBC
+  auth: SHA1
+  comp-lzo: 'no'
+  ca: '-----BEGIN CERTIFICATE-----
+
+    <节点证书 PEM 内容，粘贴 build_clash.py 产出的整块>
+
+    -----END CERTIFICATE-----
+
+    '
+  dialer-proxy: 前置
+- name: JP-vpn111111111
+  type: openvpn
+  server: 203.0.113.11
+  port: 1195
+  proto: tcp
+  udp: false
+  username: vpn
+  password: vpn
+  cipher: AES-128-CBC
+  data-ciphers:
+  - AES-128-CBC
+  data-ciphers-fallback: AES-128-CBC
+  auth: SHA1
+  comp-lzo: 'no'
+  ca: '-----BEGIN CERTIFICATE-----
+
+    <节点证书 PEM 内容，粘贴 build_clash.py 产出的整块>
+
+    -----END CERTIFICATE-----
+
+    '
+  dialer-proxy: 前置
+- name: Worker-A
+  type: vless
+  server: front-a.example.com
+  port: 443
+  uuid: <UUID-A>
+  tls: true
+  servername: front-a.example.com
+  network: ws
+  udp: false
+  ws-opts:
+    path: /
+    headers:
+      Host: front-a.example.com
+- name: Worker-B
+  type: vless
+  server: front-b.example.net
+  port: 443
+  uuid: <UUID-B>
+  tls: true
+  servername: front-b.example.net
+  network: ws
+  udp: false
+  ws-opts:
+    path: /
+    headers:
+      Host: front-b.example.net
+proxy-groups:
+- name: 前置
+  type: fallback
+  proxies:
+  - Worker-A
+  - Worker-B
+  - REJECT
+  url: https://1.1.1.1/cdn-cgi/trace
+  interval: 30
+  lazy: false
+  timeout: 3000
+  use:
+  - airport
+- name: 家宽出口
+  type: url-test
+  url: https://1.1.1.1/cdn-cgi/trace
+  expected-status: 200
+  interval: 30
+  tolerance: 80
+  lazy: false
+  proxies:
+  - JP-vpn000000000
+  - JP-vpn111111111
+- name: 总出口
+  type: fallback
+  url: https://1.1.1.1/cdn-cgi/trace
+  expected-status: 200
+  interval: 30
+  lazy: false
+  proxies:
+  - 家宽出口
+  - REJECT
+- name: 节点选择
+  type: select
+  proxies:
+  - 总出口
+  - 家宽出口
+rules:
+- MATCH,节点选择

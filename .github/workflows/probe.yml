@@ -1,0 +1,32 @@
+﻿name: probe
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Env
+        run: |
+          python3 --version
+          curl --version | head -1
+          uname -a
+      - name: Test vpngate and ip-api
+        run: |
+          curl -sS --max-time 40 "https://www.vpngate.net/api/iphone/" -o /tmp/vpngate.csv
+          wc -c /tmp/vpngate.csv
+          head -2 /tmp/vpngate.csv | cut -c1-200
+          curl -sS --max-time 20 "http://ip-api.com/json/8.8.8.8?fields=status,country,proxy,hosting" || true
+          echo
+      - name: Install openvpn
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq openvpn curl flock
+      - name: Build pool JP
+        run: |
+          python3 scripts/build_clash.py --country JP --tcp-only --out /tmp/jp.yaml
+          wc -c /tmp/jp.yaml
+          grep -E '^\s*- name:|^\s*type:|^\s*proto:' /tmp/jp.yaml | head -40
+      - name: Mihomo release assets
+        run: |
+          curl -fsSL https://api.github.com/repos/MetaCubeX/mihomo/releases/latest -o /tmp/rel.json
+          python3 -c "import json;d=json.load(open('/tmp/rel.json'));print(d['tag_name']);print('\n'.join(a['name'] for a in d['assets'] if 'linux-amd64' in a['name'])[:500])"

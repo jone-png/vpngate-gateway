@@ -1,0 +1,79 @@
+# 多前置模板；完整自动拼装路径见 MOBILE.md。家宽节点 dialer-proxy: 前置
+mixed-port: 7890
+mode: rule
+log-level: info
+ipv6: false
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+  - https://8.8.8.8/dns-query#家宽出口
+  - https://1.1.1.1/dns-query#家宽出口
+  default-nameserver:
+  - 223.5.5.5
+proxies:
+- name: FRONT
+  type: vless
+  server: <FRONT_HOST>
+  port: 443
+  uuid: <UUID>
+  tls: true
+  servername: <FRONT_HOST>
+  network: ws
+  udp: false
+  ws-opts:
+    path: /
+    headers:
+      Host: <FRONT_HOST>
+- name: Worker-A
+  type: vless
+  server: front-a.example.com
+  port: 443
+  uuid: <UUID-A>
+  tls: true
+  servername: front-a.example.com
+  network: ws
+  udp: false
+  ws-opts:
+    path: /
+    headers:
+      Host: front-a.example.com
+- name: Worker-B
+  type: vless
+  server: front-b.example.net
+  port: 443
+  uuid: <UUID-B>
+  tls: true
+  servername: front-b.example.net
+  network: ws
+  udp: false
+  ws-opts:
+    path: /
+    headers:
+      Host: front-b.example.net
+proxy-groups:
+- name: 前置
+  type: fallback
+  proxies:
+  - Worker-A
+  - Worker-B
+  - REJECT
+  url: https://1.1.1.1/cdn-cgi/trace
+  interval: 30
+  lazy: false
+  timeout: 3000
+- name: 家宽出口
+  type: url-test
+  url: https://1.1.1.1/cdn-cgi/trace
+  expected-status: 200
+  interval: 30
+  proxies:
+  - JP-01-vpnxxxx
+- name: 节点选择
+  type: select
+  proxies:
+  - 家宽出口
+rules:
+- MATCH,节点选择
