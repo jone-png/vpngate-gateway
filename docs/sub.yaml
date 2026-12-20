@@ -1,0 +1,27 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+proxies:
+  - name: "JP-Home-Gateway"
+    type: vless
+    server: flow-staying-barriers-dresses.trycloudflare.com
+    port: 443
+    uuid: 57539154-1f31-4942-a7d6-add35bcd4638
+    network: ws
+    tls: true
+    udp: false
+    servername: flow-staying-barriers-dresses.trycloudflare.com
+    client-fingerprint: chrome
+    ws-opts:
+      path: /vpngate
+      headers:
+        Host: flow-staying-barriers-dresses.trycloudflare.com
+proxy-groups:
+  - name: "节点选择"
+    type: select
+    proxies:
+      - "JP-Home-Gateway"
+rules:
+  - MATCH,节点选择
