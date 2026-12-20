@@ -1,4 +1,4 @@
-name: gateway
+﻿name: gateway
 
 on:
   schedule:
@@ -93,7 +93,7 @@ jobs:
               ws-path: /vpngate
               decryption: none
               allow-insecure: true
-              proxy: "自动切换"
+              proxy: "鑷姩鍒囨崲"
           """
           open(p, 'w', encoding='utf-8').write(s.rstrip() + '\n' + listener)
           open('/tmp/uuid.txt', 'w').write(uid)
@@ -130,7 +130,7 @@ jobs:
           set -euo pipefail
           mkdir -p docs
           python3 - <<'PY'
-          import os
+          import os, base64
           host = os.environ['TUNNEL_HOST']
           uid = os.environ['VLESS_UUID']
           sub = f"""mixed-port: 7890
@@ -154,15 +154,21 @@ jobs:
                 headers:
                   Host: {host}
           proxy-groups:
-            - name: "节点选择"
+            - name: "鑺傜偣閫夋嫨"
               type: select
               proxies:
                 - "JP-Home-Gateway"
           rules:
-            - MATCH,节点选择
+            - MATCH,鑺傜偣閫夋嫨
           """
           open('docs/sub.yaml', 'w', encoding='utf-8').write(sub)
           print(sub)
+          uri = (f"vless://{uid}@{host}:443?encryption=none&security=tls&sni={host}"
+                 f"&type=ws&host={host}&path=%2Fvpngate&fp=chrome#JP-Home-Gateway")
+          open('docs/nekobox-uri.txt', 'w', encoding='utf-8').write(uri + "\n")
+          open('docs/nekobox.txt', 'w', encoding='utf-8').write(
+              base64.b64encode(uri.encode()).decode())
+          print(uri)
           PY
 
           BIN="$RUNNER_TEMP/bin"
@@ -201,7 +207,7 @@ jobs:
           printf '' > docs/.nojekyll
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/sub.yaml docs/.nojekyll
+          git add docs/sub.yaml docs/nekobox.txt docs/nekobox-uri.txt docs/.nojekyll
           git commit -m "gateway refresh $(date -u +%FT%TZ)" || true
           for i in 1 2 3; do
             git push && break
