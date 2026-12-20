@@ -101,12 +101,34 @@ jobs:
                           names.append(raw.strip('"\''))
           want = min(want, len(names))
           assert want >= 1, 'no JP proxies built'
-          picked = names[:want]
+          groups = [names[i::want] for i in range(want)]
+          lines = s.splitlines()
+          gstart = next(i for i, l in enumerate(lines) if l.rstrip() == 'proxy-groups:')
+          gend = len(lines)
+          for j in range(gstart + 1, len(lines)):
+              if lines[j] and not lines[j].startswith(' '):
+                  gend = j
+                  break
+          gblock = []
+          for gi, members in enumerate(groups, 1):
+              gblock += [
+                  '  - name: G%d' % gi,
+                  '    type: url-test',
+                  '    url: https://www.gstatic.com/generate_204',
+                  '    interval: 180',
+                  '    tolerance: 100',
+                  '    proxies:',
+              ]
+              for m in members:
+                  gblock.append('      - %s' % json.dumps(m))
+          lines[gend:gend] = gblock
+          s = '\n'.join(lines) + '\n'
           users = []
           for i in range(want):
               users.append({'id': i + 1, 'username': 'u%d' % (i + 1),
                             'uuid': str(uuid.uuid4()), 'port': 10086 + i,
-                            'node': picked[i]})
+                            'node': 'G%d' % (i + 1),
+                            'members': groups[i]})
           block = ['listeners:']
           for u in users:
               block += [
