@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: picked-ecommerce-leasing-produced.trycloudflare.com
+    server: internal-charleston-forth-peripherals.trycloudflare.com
     port: 443
-    uuid: aeddf181-8d14-4478-a93d-0f94cef1838d
+    uuid: 40acd217-0f5e-4937-bf99-f5ef2c996704
     network: ws
     tls: true
     udp: false
-    servername: picked-ecommerce-leasing-produced.trycloudflare.com
+    servername: internal-charleston-forth-peripherals.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: picked-ecommerce-leasing-produced.trycloudflare.com
+        Host: internal-charleston-forth-peripherals.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: majority-actress-beijing-katrina.trycloudflare.com
+    server: vcr-ready-fabrics-adelaide.trycloudflare.com
     port: 443
-    uuid: 83c6f5a8-ee26-4dd9-b18a-b39386a2f992
+    uuid: eafbec6b-613e-47df-bdab-21634da90534
     network: ws
     tls: true
     udp: false
-    servername: majority-actress-beijing-katrina.trycloudflare.com
+    servername: vcr-ready-fabrics-adelaide.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: majority-actress-beijing-katrina.trycloudflare.com
+        Host: vcr-ready-fabrics-adelaide.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: shore-watches-mods-realistic.trycloudflare.com
+    server: featured-mails-newsletter-batteries.trycloudflare.com
     port: 443
-    uuid: fd6d28d8-e78a-4bfa-a572-735786ea3845
+    uuid: add7f5af-1fd2-445b-bf5f-7476b238498d
     network: ws
     tls: true
     udp: false
-    servername: shore-watches-mods-realistic.trycloudflare.com
+    servername: featured-mails-newsletter-batteries.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: shore-watches-mods-realistic.trycloudflare.com
+        Host: featured-mails-newsletter-batteries.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

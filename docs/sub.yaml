@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: std-write-roll-arbitrary.trycloudflare.com
+    server: thick-viewers-sandwich-century.trycloudflare.com
     port: 443
-    uuid: e1375df0-2554-44ad-aece-119257571d16
+    uuid: 17aa3572-7974-47bf-97a2-db16ee83fb8a
     network: ws
     tls: true
     udp: false
-    servername: std-write-roll-arbitrary.trycloudflare.com
+    servername: thick-viewers-sandwich-century.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: std-write-roll-arbitrary.trycloudflare.com
+        Host: thick-viewers-sandwich-century.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

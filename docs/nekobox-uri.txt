@@ -1,1 +1,1 @@
-vless://e1375df0-2554-44ad-aece-119257571d16@std-write-roll-arbitrary.trycloudflare.com:443?encryption=none&security=tls&sni=std-write-roll-arbitrary.trycloudflare.com&type=ws&host=std-write-roll-arbitrary.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://17aa3572-7974-47bf-97a2-db16ee83fb8a@thick-viewers-sandwich-century.trycloudflare.com:443?encryption=none&security=tls&sni=thick-viewers-sandwich-century.trycloudflare.com&type=ws&host=thick-viewers-sandwich-century.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
