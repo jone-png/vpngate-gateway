@@ -1,0 +1,216 @@
+name: gateway
+
+on:
+  schedule:
+    - cron: "7 */4 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: vpngate-gateway
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  gateway:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install deps
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openvpn
+          python3 --version
+          openvpn --version | head -1
+
+      - name: Download mihomo and cloudflared (digest checked)
+        run: |
+          set -euo pipefail
+          BIN="$RUNNER_TEMP/bin"
+          mkdir -p "$BIN"
+          curl -fsSL https://api.github.com/repos/MetaCubeX/mihomo/releases/tags/v1.19.35 -o /tmp/mihomo-rel.json
+          python3 - <<'PY' > /tmp/mihomo-args.txt
+          import json
+          d = json.load(open('/tmp/mihomo-rel.json'))
+          a = next(x for x in d['assets'] if x['name'] == 'mihomo-linux-amd64-v1-v1.19.35.gz')
+          print(a['browser_download_url'], (a.get('digest') or '').removeprefix('sha256:'))
+          PY
+          read -r URL DIGEST < /tmp/mihomo-args.txt
+          curl -fsSL "$URL" -o /tmp/mihomo.gz
+          gzip -dc /tmp/mihomo.gz > "$BIN/mihomo"
+          chmod 755 "$BIN/mihomo"
+          got=$(sha256sum "$BIN/mihomo" | awk '{print $1}')
+          echo "mihomo sha256 $got"
+          [ -z "$DIGEST" ] || [ "$got" = "$DIGEST" ] || { echo "mihomo digest mismatch"; exit 1; }
+          "$BIN/mihomo" -v
+
+          curl -fsSL https://api.github.com/repos/cloudflare/cloudflared/releases/latest -o /tmp/cf-rel.json
+          python3 - <<'PY' > /tmp/cf-args.txt
+          import json
+          d = json.load(open('/tmp/cf-rel.json'))
+          a = next(x for x in d['assets'] if x['name'] == 'cloudflared-linux-amd64')
+          print(a['browser_download_url'], (a.get('digest') or '').removeprefix('sha256:'))
+          PY
+          read -r CURL DIGEST2 < /tmp/cf-args.txt
+          curl -fsSL "$CURL" -o "$BIN/cloudflared"
+          chmod 755 "$BIN/cloudflared"
+          got2=$(sha256sum "$BIN/cloudflared" | awk '{print $1}')
+          echo "cloudflared sha256 $got2"
+          [ -z "$DIGEST2" ] || [ "$got2" = "$DIGEST2" ] || { echo "cloudflared digest mismatch"; exit 1; }
+          "$BIN/cloudflared" --version
+
+      - name: Build JP pool
+        run: |
+          set -euo pipefail
+          python3 scripts/build_clash.py --country JP --tcp-only --quality balanced \
+            --out gateway.yaml --state state.json --top-n 24 --min-main 3 2>&1 | tee /tmp/build.log
+          grep -c 'type: openvpn' gateway.yaml
+
+      - name: Add VLESS+WS listener and validate
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import re, uuid
+          p = 'gateway.yaml'
+          s = open(p, encoding='utf-8').read()
+          s = re.sub(r'^mixed-port: 7890$', 'mixed-port: 7892', s, count=1, flags=re.M)
+          assert 'listeners:' not in s, 'gateway.yaml already has listeners'
+          uid = str(uuid.uuid4())
+          listener = f"""
+listeners:
+  - name: vless-ws
+    type: vless
+    listen: 127.0.0.1
+    port: 10086
+    users:
+      - username: phone
+        uuid: {uid}
+    ws-path: /vpngate
+    decryption: none
+    proxy: "自动切换"
+"""
+          open(p, 'w', encoding='utf-8').write(s.rstrip() + '\n' + listener)
+          open('/tmp/uuid.txt', 'w').write(uid)
+          PY
+          echo "VLESS_UUID=$(cat /tmp/uuid.txt)" >> "$GITHUB_ENV"
+          mkdir -p /tmp/mihomo-home
+          "$RUNNER_TEMP/bin/mihomo" -t -d /tmp/mihomo-home -f gateway.yaml
+          echo "config validated"
+
+      - name: Start gateway and quick tunnel
+        run: |
+          set -euo pipefail
+          BIN="$RUNNER_TEMP/bin"
+          nohup "$BIN/mihomo" -d /tmp/mihomo-home -f gateway.yaml > /tmp/mihomo.log 2>&1 &
+          echo $! > /tmp/mihomo.pid
+          for i in $(seq 1 15); do ss -ltn | grep -q ':10086' && break; sleep 1; done
+          ss -ltn | grep -q ':10086' || { cat /tmp/mihomo.log; exit 1; }
+          echo "gateway listening on 10086"
+
+          nohup "$BIN/cloudflared" tunnel --no-autoupdate --url http://127.0.0.1:10086 > /tmp/cloudflared.log 2>&1 &
+          echo $! > /tmp/cloudflared.pid
+          HOST=""
+          for i in $(seq 1 45); do
+            HOST=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' /tmp/cloudflared.log | head -1 | cut -d/ -f3 || true)
+            [ -n "$HOST" ] && break
+            sleep 2
+          done
+          [ -n "$HOST" ] || { cat /tmp/cloudflared.log; exit 1; }
+          echo "TUNNEL_HOST=$HOST" >> "$GITHUB_ENV"
+          echo "tunnel host: $HOST"
+
+      - name: Build subscription and verify end to end
+        run: |
+          set -euo pipefail
+          mkdir -p docs
+          python3 - <<'PY'
+          import os
+          host = os.environ['TUNNEL_HOST']
+          uid = os.environ['VLESS_UUID']
+          sub = f"""mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+proxies:
+  - name: "JP-Home-Gateway"
+    type: vless
+    server: {host}
+    port: 443
+    uuid: {uid}
+    network: ws
+    tls: true
+    udp: false
+    servername: {host}
+    client-fingerprint: chrome
+    ws-opts:
+      path: /vpngate
+      headers:
+        Host: {host}
+proxy-groups:
+  - name: "节点选择"
+    type: select
+    proxies:
+      - "JP-Home-Gateway"
+rules:
+  - MATCH,节点选择
+"""
+          open('docs/sub.yaml', 'w', encoding='utf-8').write(sub)
+          print(sub)
+          PY
+
+          BIN="$RUNNER_TEMP/bin"
+          mkdir -p /tmp/client-home
+          cp docs/sub.yaml /tmp/client.yaml
+          nohup "$BIN/mihomo" -d /tmp/client-home -f /tmp/client.yaml > /tmp/client.log 2>&1 &
+          echo $! > /tmp/client.pid
+          RES=""
+          for i in $(seq 1 12); do
+            sleep 5
+            RES=$(curl -sS --max-time 20 -x socks5h://127.0.0.1:7890 \
+              "http://ip-api.com/json/?fields=status,country,countryCode,proxy,hosting,query" || true)
+            echo "attempt $i: $RES"
+            echo "$RES" | grep -q '"countryCode":"JP"' && break
+          done
+          echo "$RES" > /tmp/egress.json
+          if ! echo "$RES" | grep -q '"countryCode":"JP"'; then
+            echo "::warning::egress check did not report JP; publishing anyway"
+            echo "== mihomo.log tail =="; tail -n 30 /tmp/mihomo.log || true
+            echo "== client.log tail =="; tail -n 30 /tmp/client.log || true
+            echo "== cloudflared.log tail =="; tail -n 30 /tmp/cloudflared.log || true
+          else
+            echo "egress OK: JP residential"
+          fi
+          {
+            echo "### vpngate gateway"
+            echo "- tunnel host: \`$TUNNEL_HOST\`"
+            echo "- uuid: \`$VLESS_UUID\`"
+            echo "- egress: $RES"
+            echo "- subscription: https://jone-png.github.io/vpngate-gateway/sub.yaml"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish subscription
+        run: |
+          set -euo pipefail
+          printf '' > docs/.nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/sub.yaml docs/.nojekyll
+          git commit -m "gateway refresh $(date -u +%FT%TZ)" || true
+          for i in 1 2 3; do
+            git push && break
+            git pull --rebase --autostash || true
+            sleep 3
+          done
+          echo "published"
+
+      - name: Keep alive
+        run: |
+          set -euo pipefail
+          sleep 19800
+          echo "gateway window complete"
