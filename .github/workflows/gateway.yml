@@ -12,6 +12,9 @@ concurrency:
 permissions:
   contents: write
 
+env:
+  USERS: "4"
+
 jobs:
   gateway:
     runs-on: ubuntu-latest
@@ -71,69 +74,107 @@ jobs:
             --out gateway.yaml --state state.json --top-n 24 --min-main 3 2>&1 | tee /tmp/build.log
           grep -c 'type: openvpn' gateway.yaml
 
-      - name: Add VLESS+WS listener and validate
+      - name: Add multi-user VLESS listeners and validate
         run: |
           set -euo pipefail
           python3 - <<'PY'
-          import re, uuid
-          p = 'gateway.yaml'
-          s = open(p, encoding='utf-8').read()
+          import json, os, re, uuid
+          want = int(os.environ.get('USERS', '4'))
+          s = open('gateway.yaml', encoding='utf-8').read()
           s = re.sub(r'^mixed-port: 7890$', 'mixed-port: 7892', s, count=1, flags=re.M)
           assert 'listeners:' not in s, 'gateway.yaml already has listeners'
-          uid = str(uuid.uuid4())
-          listener = f"""
-          listeners:
-            - name: vless-ws
-              type: vless
-              listen: 127.0.0.1
-              port: 10086
-              users:
-                - username: phone
-                  uuid: {uid}
-              ws-path: /vpngate
-              decryption: none
-              allow-insecure: true
-              proxy: "鑷姩鍒囨崲"
-          """
-          open(p, 'w', encoding='utf-8').write(s.rstrip() + '\n' + listener)
-          open('/tmp/uuid.txt', 'w').write(uid)
+          names = []
+          in_proxies = False
+          for ln in s.splitlines():
+              if ln.rstrip() == 'proxies:':
+                  in_proxies = True
+                  continue
+              if in_proxies:
+                  if ln and not ln.startswith(' '):
+                      break
+                  m = re.match(r'^  - name:\s*(.+)$', ln)
+                  if m:
+                      raw = m.group(1).strip()
+                      try:
+                          names.append(json.loads(raw))
+                      except Exception:
+                          names.append(raw.strip('"\''))
+          want = min(want, len(names))
+          assert want >= 1, 'no JP proxies built'
+          picked = names[:want]
+          users = []
+          for i in range(want):
+              users.append({'id': i + 1, 'username': 'u%d' % (i + 1),
+                            'uuid': str(uuid.uuid4()), 'port': 10086 + i,
+                            'node': picked[i]})
+          block = ['listeners:']
+          for u in users:
+              block += [
+                  "  - name: vless-ws-%d" % u['id'],
+                  "    type: vless",
+                  "    listen: 127.0.0.1",
+                  "    port: %d" % u['port'],
+                  "    users:",
+                  "      - username: %s" % u['username'],
+                  "        uuid: %s" % u['uuid'],
+                  "    ws-path: /vpngate",
+                  "    decryption: none",
+                  "    allow-insecure: true",
+                  "    proxy: %s" % json.dumps(u['node']),
+              ]
+          open('gateway.yaml', 'w', encoding='utf-8').write(s.rstrip() + '\n' + '\n'.join(block) + '\n')
+          json.dump(users, open('/tmp/users.json', 'w'))
+          print('users=%d' % len(users))
+          for u in users:
+              print('u%d port=%d node=%s' % (u['id'], u['port'], u['node']))
           PY
-          echo "VLESS_UUID=$(cat /tmp/uuid.txt)" >> "$GITHUB_ENV"
+          USER_COUNT=$(python3 -c 'import json;print(len(json.load(open("/tmp/users.json"))))')
+          echo "USER_COUNT=$USER_COUNT" >> "$GITHUB_ENV"
           mkdir -p /tmp/mihomo-home
           "$RUNNER_TEMP/bin/mihomo" -t -d /tmp/mihomo-home -f gateway.yaml
           echo "config validated"
 
-      - name: Start gateway and quick tunnel
+      - name: Start gateway and quick tunnels
         run: |
           set -euo pipefail
           BIN="$RUNNER_TEMP/bin"
           nohup "$BIN/mihomo" -d /tmp/mihomo-home -f gateway.yaml > /tmp/mihomo.log 2>&1 &
           echo $! > /tmp/mihomo.pid
-          for i in $(seq 1 15); do ss -ltn | grep -q ':10086' && break; sleep 1; done
-          ss -ltn | grep -q ':10086' || { cat /tmp/mihomo.log; exit 1; }
-          echo "gateway listening on 10086"
-
-          nohup "$BIN/cloudflared" tunnel --no-autoupdate --url http://127.0.0.1:10086 > /tmp/cloudflared.log 2>&1 &
-          echo $! > /tmp/cloudflared.pid
-          HOST=""
-          for i in $(seq 1 45); do
-            HOST=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' /tmp/cloudflared.log | head -1 | cut -d/ -f3 || true)
-            [ -n "$HOST" ] && break
-            sleep 2
+          PORTS=$(python3 -c 'import json;print(" ".join(str(u["port"]) for u in json.load(open("/tmp/users.json"))))')
+          for p in $PORTS; do
+            for i in $(seq 1 20); do ss -ltn | grep -q ":$p " && break; sleep 1; done
+            ss -ltn | grep -q ":$p " || { cat /tmp/mihomo.log; exit 1; }
           done
-          [ -n "$HOST" ] || { cat /tmp/cloudflared.log; exit 1; }
-          echo "TUNNEL_HOST=$HOST" >> "$GITHUB_ENV"
-          echo "tunnel host: $HOST"
+          echo "gateway listening: $PORTS"
+          rm -f /tmp/hosts.txt /tmp/cf.pids
+          idx=0
+          for p in $PORTS; do
+            idx=$((idx+1))
+            nohup "$BIN/cloudflared" tunnel --no-autoupdate --url "http://127.0.0.1:$p" > "/tmp/cf-$idx.log" 2>&1 &
+            echo $! >> /tmp/cf.pids
+            H=""
+            for i in $(seq 1 45); do
+              H=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' "/tmp/cf-$idx.log" | head -1 | cut -d/ -f3 || true)
+              [ -n "$H" ] && break
+              sleep 2
+            done
+            [ -n "$H" ] || { cat "/tmp/cf-$idx.log"; exit 1; }
+            echo "$H" >> /tmp/hosts.txt
+            echo "tunnel $idx on port $p: $H"
+          done
 
-      - name: Build subscription and verify end to end
+      - name: Build per-user subscriptions and verify
         run: |
           set -euo pipefail
           mkdir -p docs
           python3 - <<'PY'
-          import os, base64
-          host = os.environ['TUNNEL_HOST']
-          uid = os.environ['VLESS_UUID']
-          sub = f"""mixed-port: 7890
+          import base64, json
+          users = json.load(open('/tmp/users.json'))
+          hosts = [l.strip() for l in open('/tmp/hosts.txt') if l.strip()]
+          assert len(hosts) == len(users), (len(hosts), len(users))
+
+          def yaml_sub(host, uid):
+              return f"""mixed-port: 7890
           allow-lan: false
           mode: rule
           log-level: info
@@ -154,60 +195,77 @@ jobs:
                 headers:
                   Host: {host}
           proxy-groups:
-            - name: "鑺傜偣閫夋嫨"
+            - name: "PROXY"
               type: select
               proxies:
                 - "JP-Home-Gateway"
           rules:
-            - MATCH,鑺傜偣閫夋嫨
+            - MATCH,PROXY
           """
-          open('docs/sub.yaml', 'w', encoding='utf-8').write(sub)
-          print(sub)
-          uri = (f"vless://{uid}@{host}:443?encryption=none&security=tls&sni={host}"
-                 f"&type=ws&host={host}&path=%2Fvpngate&fp=chrome#JP-Home-Gateway")
-          open('docs/nekobox-uri.txt', 'w', encoding='utf-8').write(uri + "\n")
-          open('docs/nekobox.txt', 'w', encoding='utf-8').write(
-              base64.b64encode(uri.encode()).decode())
-          print(uri)
+
+          def uri_of(host, uid):
+              return (f"vless://{uid}@{host}:443?encryption=none&security=tls&sni={host}"
+                      f"&type=ws&host={host}&path=%2Fvpngate&fp=chrome#JP-Home-Gateway")
+
+          for u, host in zip(users, hosts):
+              i = u['id']
+              sub = yaml_sub(host, u['uuid'])
+              uri = uri_of(host, u['uuid'])
+              b64 = base64.b64encode(uri.encode()).decode()
+              open('docs/u%d.yaml' % i, 'w', encoding='utf-8').write(sub)
+              open('docs/u%d-uri.txt' % i, 'w', encoding='utf-8').write(uri + '\n')
+              open('docs/u%d-nekobox.txt' % i, 'w', encoding='utf-8').write(b64)
+              if i == 1:
+                  open('docs/sub.yaml', 'w', encoding='utf-8').write(sub)
+                  open('docs/nekobox-uri.txt', 'w', encoding='utf-8').write(uri + '\n')
+                  open('docs/nekobox.txt', 'w', encoding='utf-8').write(b64)
+              print('u%d host=%s' % (i, host))
           PY
 
           BIN="$RUNNER_TEMP/bin"
-          mkdir -p /tmp/client-home
-          cp docs/sub.yaml /tmp/client.yaml
-          nohup "$BIN/mihomo" -d /tmp/client-home -f /tmp/client.yaml > /tmp/client.log 2>&1 &
-          echo $! > /tmp/client.pid
-          RES=""
-          for i in $(seq 1 12); do
-            sleep 5
-            RES=$(curl -sS --max-time 20 -x socks5h://127.0.0.1:7890 \
-              "http://ip-api.com/json/?fields=status,country,countryCode,proxy,hosting,query" || true)
-            echo "attempt $i: $RES"
-            echo "$RES" | grep -q '"countryCode":"JP"' && break
+          for i in $(seq 1 "$USER_COUNT"); do
+            mkdir -p "/tmp/client-home-$i"
+            nohup "$BIN/mihomo" -d "/tmp/client-home-$i" -f "docs/u$i.yaml" > "/tmp/client-$i.log" 2>&1 &
+            CPID=$!
+            sleep 4
+            RES=""
+            for k in $(seq 1 8); do
+              sleep 3
+              RES=$(curl -sS --max-time 15 -x socks5h://127.0.0.1:7890 "http://ip-api.com/json/?fields=status,country,countryCode,proxy,hosting,query" || true)
+              echo "u$i attempt $k: $RES"
+              echo "$RES" | grep -q '"countryCode":"JP"' && break
+            done
+            echo "$RES" > "/tmp/egress-$i.json"
+            kill "$CPID" 2>/dev/null || true
+            sleep 2
           done
-          echo "$RES" > /tmp/egress.json
-          if ! echo "$RES" | grep -q '"countryCode":"JP"'; then
-            echo "::warning::egress check did not report JP; publishing anyway"
-            echo "== mihomo.log tail =="; tail -n 30 /tmp/mihomo.log || true
-            echo "== client.log tail =="; tail -n 30 /tmp/client.log || true
-            echo "== cloudflared.log tail =="; tail -n 30 /tmp/cloudflared.log || true
-          else
-            echo "egress OK: JP residential"
-          fi
-          {
-            echo "### vpngate gateway"
-            echo "- tunnel host: \`$TUNNEL_HOST\`"
-            echo "- uuid: \`$VLESS_UUID\`"
-            echo "- egress: $RES"
-            echo "- subscription: https://jone-png.github.io/vpngate-gateway/sub.yaml"
-          } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Publish subscription
+          python3 - <<'PY'
+          import json
+          users = json.load(open('/tmp/users.json'))
+          hosts = [l.strip() for l in open('/tmp/hosts.txt') if l.strip()]
+          rows = ["### vpngate gateway (multi-user)", "| user | host | egress |", "|---|---|---|"]
+          for u, host in zip(users, hosts):
+              try:
+                  e = open('/tmp/egress-%d.json' % u['id']).read().strip().strip('"').replace('|', '/')
+              except Exception:
+                  e = 'n/a'
+              rows.append("| u%d | %s | %s |" % (u['id'], host, e))
+          rows += ["", "- u1 Clash: https://jone-png.github.io/vpngate-gateway/sub.yaml",
+                   "- u1 NekoBox: https://jone-png.github.io/vpngate-gateway/nekobox.txt",
+                   "- u2..u4: https://jone-png.github.io/vpngate-gateway/uN.yaml (NekoBox: uN-nekobox.txt)"]
+          open('/tmp/summary.md', 'w').write('\n'.join(rows) + '\n')
+          PY
+          cat /tmp/summary.md >> "$GITHUB_STEP_SUMMARY"
+          cat /tmp/summary.md
+
+      - name: Publish subscriptions
         run: |
           set -euo pipefail
           printf '' > docs/.nojekyll
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/sub.yaml docs/nekobox.txt docs/nekobox-uri.txt docs/.nojekyll
+          git add docs
           git commit -m "gateway refresh $(date -u +%FT%TZ)" || true
           for i in 1 2 3; do
             git push && break
