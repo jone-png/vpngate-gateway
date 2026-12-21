@@ -1,1 +1,1 @@
-vless://94aad908-e552-4410-81fd-255a96e13e3b@contracts-belong-volunteer-lowest.trycloudflare.com:443?encryption=none&security=tls&sni=contracts-belong-volunteer-lowest.trycloudflare.com&type=ws&host=contracts-belong-volunteer-lowest.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://424457c4-c46a-4930-86f9-8e497e85ee99@actions-derek-gel-oval.trycloudflare.com:443?encryption=none&security=tls&sni=actions-derek-gel-oval.trycloudflare.com&type=ws&host=actions-derek-gel-oval.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

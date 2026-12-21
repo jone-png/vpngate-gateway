@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: msg-suggests-hearings-tracker.trycloudflare.com
+    server: belongs-diversity-journalist-hero.trycloudflare.com
     port: 443
-    uuid: b8715d2b-3d1f-4746-b98a-c698fe769a9c
+    uuid: f594a1d2-04da-40dd-a379-652c2171fa42
     network: ws
     tls: true
     udp: false
-    servername: msg-suggests-hearings-tracker.trycloudflare.com
+    servername: belongs-diversity-journalist-hero.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: msg-suggests-hearings-tracker.trycloudflare.com
+        Host: belongs-diversity-journalist-hero.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

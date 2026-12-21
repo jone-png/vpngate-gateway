@@ -1,1 +1,1 @@
-vless://596966df-6b5a-4edc-8d78-540deeb67261@serve-wage-reads-hopkins.trycloudflare.com:443?encryption=none&security=tls&sni=serve-wage-reads-hopkins.trycloudflare.com&type=ws&host=serve-wage-reads-hopkins.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://f6fb9d50-7f70-4df2-a7fa-b576714fcafd@minds-delegation-continuing-firms.trycloudflare.com:443?encryption=none&security=tls&sni=minds-delegation-continuing-firms.trycloudflare.com&type=ws&host=minds-delegation-continuing-firms.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

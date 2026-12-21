@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: contracts-belong-volunteer-lowest.trycloudflare.com
+    server: actions-derek-gel-oval.trycloudflare.com
     port: 443
-    uuid: 94aad908-e552-4410-81fd-255a96e13e3b
+    uuid: 424457c4-c46a-4930-86f9-8e497e85ee99
     network: ws
     tls: true
     udp: false
-    servername: contracts-belong-volunteer-lowest.trycloudflare.com
+    servername: actions-derek-gel-oval.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: contracts-belong-volunteer-lowest.trycloudflare.com
+        Host: actions-derek-gel-oval.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

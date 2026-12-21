@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: unsigned-potential-legacy-vernon.trycloudflare.com
+    server: probability-expectations-rights-desktops.trycloudflare.com
     port: 443
-    uuid: 0bcb5cec-aa05-4dcc-a550-789960097231
+    uuid: 26fd8946-f15d-4f4c-aa2a-e0204d6a8470
     network: ws
     tls: true
     udp: false
-    servername: unsigned-potential-legacy-vernon.trycloudflare.com
+    servername: probability-expectations-rights-desktops.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: unsigned-potential-legacy-vernon.trycloudflare.com
+        Host: probability-expectations-rights-desktops.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

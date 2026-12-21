@@ -1,1 +1,1 @@
-vless://b8715d2b-3d1f-4746-b98a-c698fe769a9c@msg-suggests-hearings-tracker.trycloudflare.com:443?encryption=none&security=tls&sni=msg-suggests-hearings-tracker.trycloudflare.com&type=ws&host=msg-suggests-hearings-tracker.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://f594a1d2-04da-40dd-a379-652c2171fa42@belongs-diversity-journalist-hero.trycloudflare.com:443?encryption=none&security=tls&sni=belongs-diversity-journalist-hero.trycloudflare.com&type=ws&host=belongs-diversity-journalist-hero.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
