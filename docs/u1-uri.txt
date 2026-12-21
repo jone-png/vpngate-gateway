@@ -1,1 +1,1 @@
-vless://a47d7d8c-4309-4bd2-a342-80d55debed07@tall-conviction-tank-imaging.trycloudflare.com:443?encryption=none&security=tls&sni=tall-conviction-tank-imaging.trycloudflare.com&type=ws&host=tall-conviction-tank-imaging.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://5f23a14e-419e-4040-9546-c7d65c763e18@compiled-eco-benefits-hiring.trycloudflare.com:443?encryption=none&security=tls&sni=compiled-eco-benefits-hiring.trycloudflare.com&type=ws&host=compiled-eco-benefits-hiring.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: favour-controlled-sociology-republicans.trycloudflare.com
+    server: fork-lovers-doe-advertisement.trycloudflare.com
     port: 443
-    uuid: beb71b17-34a0-4184-9964-1ed118a61737
+    uuid: 65f396f7-1819-41e5-b3c5-09e51fce1a1f
     network: ws
     tls: true
     udp: false
-    servername: favour-controlled-sociology-republicans.trycloudflare.com
+    servername: fork-lovers-doe-advertisement.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: favour-controlled-sociology-republicans.trycloudflare.com
+        Host: fork-lovers-doe-advertisement.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -1,1 +1,1 @@
-vless://27605dce-95ee-4375-918f-19f2fbed0131@ddr-wisdom-common-hub.trycloudflare.com:443?encryption=none&security=tls&sni=ddr-wisdom-common-hub.trycloudflare.com&type=ws&host=ddr-wisdom-common-hub.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://109ee01e-ab9f-4e92-b8a4-8250f28739f4@returns-invoice-mpeg-legislature.trycloudflare.com:443?encryption=none&security=tls&sni=returns-invoice-mpeg-legislature.trycloudflare.com&type=ws&host=returns-invoice-mpeg-legislature.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
