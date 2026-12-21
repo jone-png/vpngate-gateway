@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: fork-lovers-doe-advertisement.trycloudflare.com
+    server: serve-wage-reads-hopkins.trycloudflare.com
     port: 443
-    uuid: 65f396f7-1819-41e5-b3c5-09e51fce1a1f
+    uuid: 596966df-6b5a-4edc-8d78-540deeb67261
     network: ws
     tls: true
     udp: false
-    servername: fork-lovers-doe-advertisement.trycloudflare.com
+    servername: serve-wage-reads-hopkins.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: fork-lovers-doe-advertisement.trycloudflare.com
+        Host: serve-wage-reads-hopkins.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

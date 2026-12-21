@@ -1,1 +1,1 @@
-vless://109ee01e-ab9f-4e92-b8a4-8250f28739f4@returns-invoice-mpeg-legislature.trycloudflare.com:443?encryption=none&security=tls&sni=returns-invoice-mpeg-legislature.trycloudflare.com&type=ws&host=returns-invoice-mpeg-legislature.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://0bcb5cec-aa05-4dcc-a550-789960097231@unsigned-potential-legacy-vernon.trycloudflare.com:443?encryption=none&security=tls&sni=unsigned-potential-legacy-vernon.trycloudflare.com&type=ws&host=unsigned-potential-legacy-vernon.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

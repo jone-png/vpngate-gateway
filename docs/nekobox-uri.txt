@@ -1,1 +1,1 @@
-vless://5f23a14e-419e-4040-9546-c7d65c763e18@compiled-eco-benefits-hiring.trycloudflare.com:443?encryption=none&security=tls&sni=compiled-eco-benefits-hiring.trycloudflare.com&type=ws&host=compiled-eco-benefits-hiring.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://b8715d2b-3d1f-4746-b98a-c698fe769a9c@msg-suggests-hearings-tracker.trycloudflare.com:443?encryption=none&security=tls&sni=msg-suggests-hearings-tracker.trycloudflare.com&type=ws&host=msg-suggests-hearings-tracker.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

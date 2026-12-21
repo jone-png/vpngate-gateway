@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: compiled-eco-benefits-hiring.trycloudflare.com
+    server: msg-suggests-hearings-tracker.trycloudflare.com
     port: 443
-    uuid: 5f23a14e-419e-4040-9546-c7d65c763e18
+    uuid: b8715d2b-3d1f-4746-b98a-c698fe769a9c
     network: ws
     tls: true
     udp: false
-    servername: compiled-eco-benefits-hiring.trycloudflare.com
+    servername: msg-suggests-hearings-tracker.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: compiled-eco-benefits-hiring.trycloudflare.com
+        Host: msg-suggests-hearings-tracker.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
