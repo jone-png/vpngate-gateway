@@ -1,1 +1,1 @@
-vless://dd39be95-79cb-4999-83cd-01a8d038ba6d@feeds-thirty-comes-kick.trycloudflare.com:443?encryption=none&security=tls&sni=feeds-thirty-comes-kick.trycloudflare.com&type=ws&host=feeds-thirty-comes-kick.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://76d9b370-376c-4751-98e3-2fd398bce7b5@collaboration-workshops-arab-defines.trycloudflare.com:443?encryption=none&security=tls&sni=collaboration-workshops-arab-defines.trycloudflare.com&type=ws&host=collaboration-workshops-arab-defines.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

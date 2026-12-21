@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: elegant-effective-oregon-profession.trycloudflare.com
+    server: favour-controlled-sociology-republicans.trycloudflare.com
     port: 443
-    uuid: d57c4993-57ff-4a58-8cd3-a7b4e364d479
+    uuid: beb71b17-34a0-4184-9964-1ed118a61737
     network: ws
     tls: true
     udp: false
-    servername: elegant-effective-oregon-profession.trycloudflare.com
+    servername: favour-controlled-sociology-republicans.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: elegant-effective-oregon-profession.trycloudflare.com
+        Host: favour-controlled-sociology-republicans.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

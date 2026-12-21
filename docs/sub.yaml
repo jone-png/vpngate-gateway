@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: oval-true-yesterday-acoustic.trycloudflare.com
+    server: tall-conviction-tank-imaging.trycloudflare.com
     port: 443
-    uuid: 19bacf8a-e929-48af-b3e4-082cb823bac8
+    uuid: a47d7d8c-4309-4bd2-a342-80d55debed07
     network: ws
     tls: true
     udp: false
-    servername: oval-true-yesterday-acoustic.trycloudflare.com
+    servername: tall-conviction-tank-imaging.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: oval-true-yesterday-acoustic.trycloudflare.com
+        Host: tall-conviction-tank-imaging.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

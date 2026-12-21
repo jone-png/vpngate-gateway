@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: attention-regarded-characterized-heavy.trycloudflare.com
+    server: ddr-wisdom-common-hub.trycloudflare.com
     port: 443
-    uuid: abd3c091-4a5b-45c3-b1ab-a8e59a3526fc
+    uuid: 27605dce-95ee-4375-918f-19f2fbed0131
     network: ws
     tls: true
     udp: false
-    servername: attention-regarded-characterized-heavy.trycloudflare.com
+    servername: ddr-wisdom-common-hub.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: attention-regarded-characterized-heavy.trycloudflare.com
+        Host: ddr-wisdom-common-hub.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

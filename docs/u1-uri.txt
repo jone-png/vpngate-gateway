@@ -1,1 +1,1 @@
-vless://19bacf8a-e929-48af-b3e4-082cb823bac8@oval-true-yesterday-acoustic.trycloudflare.com:443?encryption=none&security=tls&sni=oval-true-yesterday-acoustic.trycloudflare.com&type=ws&host=oval-true-yesterday-acoustic.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://a47d7d8c-4309-4bd2-a342-80d55debed07@tall-conviction-tank-imaging.trycloudflare.com:443?encryption=none&security=tls&sni=tall-conviction-tank-imaging.trycloudflare.com&type=ws&host=tall-conviction-tank-imaging.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

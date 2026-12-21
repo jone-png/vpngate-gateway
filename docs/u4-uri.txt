@@ -1,1 +1,1 @@
-vless://abd3c091-4a5b-45c3-b1ab-a8e59a3526fc@attention-regarded-characterized-heavy.trycloudflare.com:443?encryption=none&security=tls&sni=attention-regarded-characterized-heavy.trycloudflare.com&type=ws&host=attention-regarded-characterized-heavy.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://27605dce-95ee-4375-918f-19f2fbed0131@ddr-wisdom-common-hub.trycloudflare.com:443?encryption=none&security=tls&sni=ddr-wisdom-common-hub.trycloudflare.com&type=ws&host=ddr-wisdom-common-hub.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

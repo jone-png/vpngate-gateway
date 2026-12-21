@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: feeds-thirty-comes-kick.trycloudflare.com
+    server: collaboration-workshops-arab-defines.trycloudflare.com
     port: 443
-    uuid: dd39be95-79cb-4999-83cd-01a8d038ba6d
+    uuid: 76d9b370-376c-4751-98e3-2fd398bce7b5
     network: ws
     tls: true
     udp: false
-    servername: feeds-thirty-comes-kick.trycloudflare.com
+    servername: collaboration-workshops-arab-defines.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: feeds-thirty-comes-kick.trycloudflare.com
+        Host: collaboration-workshops-arab-defines.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
