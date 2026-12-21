@@ -101,7 +101,7 @@ jobs:
                           names.append(raw.strip('"\''))
           want = min(want, len(names))
           assert want >= 1, 'no JP proxies built'
-          groups = [names[i::want] for i in range(want)]
+          groups = [names[i:] + names[:i] for i in range(want)]
           lines = s.splitlines()
           gstart = next(i for i, l in enumerate(lines) if l.rstrip() == 'proxy-groups:')
           gend = len(lines)
@@ -115,8 +115,8 @@ jobs:
                   '  - name: G%d' % gi,
                   '    type: url-test',
                   '    url: https://www.gstatic.com/generate_204',
-                  '    interval: 180',
-                  '    tolerance: 100',
+                  '    interval: 60',
+                  '    tolerance: 50',
                   '    proxies:',
               ]
               for m in members:
@@ -313,6 +313,13 @@ jobs:
               RES=$(curl -sS --max-time 15 -x socks5h://127.0.0.1:7890 "http://ip-api.com/json/?fields=status,country,countryCode,proxy,hosting,query" || true)
               echo "u$i attempt $k: $RES"
               echo "$RES" | grep -q '"countryCode":"JP"' && break
+            done
+            HTTPS=""
+            for k in $(seq 1 6); do
+              HTTPS=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 12 -x socks5h://127.0.0.1:7890 "https://www.gstatic.com/generate_204" || true)
+              echo "u$i https attempt $k: $HTTPS"
+              [ "$HTTPS" = "204" ] && break
+              sleep 2
             done
             echo "$RES" > "/tmp/egress-$i.json"
             kill "$CPID" 2>/dev/null || true
