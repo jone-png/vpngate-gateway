@@ -1,1 +1,1 @@
-vless://3d8f659d-3566-4be8-9349-5617bbb44574@thoughts-idaho-using-pour.trycloudflare.com:443?encryption=none&security=tls&sni=thoughts-idaho-using-pour.trycloudflare.com&type=ws&host=thoughts-idaho-using-pour.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://5ca3af55-e9d4-416b-b28d-f3df2c487422@yours-action-lowest-return.trycloudflare.com:443?encryption=none&security=tls&sni=yours-action-lowest-return.trycloudflare.com&type=ws&host=yours-action-lowest-return.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

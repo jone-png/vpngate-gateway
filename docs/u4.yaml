@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: thoughts-idaho-using-pour.trycloudflare.com
+    server: yours-action-lowest-return.trycloudflare.com
     port: 443
-    uuid: 3d8f659d-3566-4be8-9349-5617bbb44574
+    uuid: 5ca3af55-e9d4-416b-b28d-f3df2c487422
     network: ws
     tls: true
     udp: false
-    servername: thoughts-idaho-using-pour.trycloudflare.com
+    servername: yours-action-lowest-return.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: thoughts-idaho-using-pour.trycloudflare.com
+        Host: yours-action-lowest-return.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: surplus-intersection-real-clubs.trycloudflare.com
+    server: halloween-nor-significant-gay.trycloudflare.com
     port: 443
-    uuid: 8f5a4da8-bc19-4e7c-bffb-4150c0f39469
+    uuid: 2c66a70a-cdb5-4aee-9833-0615c543dd11
     network: ws
     tls: true
     udp: false
-    servername: surplus-intersection-real-clubs.trycloudflare.com
+    servername: halloween-nor-significant-gay.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: surplus-intersection-real-clubs.trycloudflare.com
+        Host: halloween-nor-significant-gay.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

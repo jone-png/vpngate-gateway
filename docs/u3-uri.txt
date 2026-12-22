@@ -1,1 +1,1 @@
-vless://0c15f233-ab01-49d4-8a5e-7234afa3f29c@marking-dictionary-jesus-awards.trycloudflare.com:443?encryption=none&security=tls&sni=marking-dictionary-jesus-awards.trycloudflare.com&type=ws&host=marking-dictionary-jesus-awards.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://9492300c-1193-4cdc-b378-14f5f41cbd14@salad-testing-alumni-ladder.trycloudflare.com:443?encryption=none&security=tls&sni=salad-testing-alumni-ladder.trycloudflare.com&type=ws&host=salad-testing-alumni-ladder.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: race-zinc-plane-tab.trycloudflare.com
+    server: scholarship-circulation-buddy-permanent.trycloudflare.com
     port: 443
-    uuid: cffbbba2-40c3-439a-afbf-75265f701137
+    uuid: ae7d0e5b-1cad-40af-a9d8-6fa3349fa3bb
     network: ws
     tls: true
     udp: false
-    servername: race-zinc-plane-tab.trycloudflare.com
+    servername: scholarship-circulation-buddy-permanent.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: race-zinc-plane-tab.trycloudflare.com
+        Host: scholarship-circulation-buddy-permanent.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

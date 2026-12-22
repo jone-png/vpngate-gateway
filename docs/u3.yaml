@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: marking-dictionary-jesus-awards.trycloudflare.com
+    server: salad-testing-alumni-ladder.trycloudflare.com
     port: 443
-    uuid: 0c15f233-ab01-49d4-8a5e-7234afa3f29c
+    uuid: 9492300c-1193-4cdc-b378-14f5f41cbd14
     network: ws
     tls: true
     udp: false
-    servername: marking-dictionary-jesus-awards.trycloudflare.com
+    servername: salad-testing-alumni-ladder.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: marking-dictionary-jesus-awards.trycloudflare.com
+        Host: salad-testing-alumni-ladder.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
