@@ -1,1 +1,1 @@
-vless://424457c4-c46a-4930-86f9-8e497e85ee99@actions-derek-gel-oval.trycloudflare.com:443?encryption=none&security=tls&sni=actions-derek-gel-oval.trycloudflare.com&type=ws&host=actions-derek-gel-oval.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://0c15f233-ab01-49d4-8a5e-7234afa3f29c@marking-dictionary-jesus-awards.trycloudflare.com:443?encryption=none&security=tls&sni=marking-dictionary-jesus-awards.trycloudflare.com&type=ws&host=marking-dictionary-jesus-awards.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

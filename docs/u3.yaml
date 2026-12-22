@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: actions-derek-gel-oval.trycloudflare.com
+    server: marking-dictionary-jesus-awards.trycloudflare.com
     port: 443
-    uuid: 424457c4-c46a-4930-86f9-8e497e85ee99
+    uuid: 0c15f233-ab01-49d4-8a5e-7234afa3f29c
     network: ws
     tls: true
     udp: false
-    servername: actions-derek-gel-oval.trycloudflare.com
+    servername: marking-dictionary-jesus-awards.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: actions-derek-gel-oval.trycloudflare.com
+        Host: marking-dictionary-jesus-awards.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

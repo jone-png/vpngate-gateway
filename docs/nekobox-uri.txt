@@ -1,1 +1,1 @@
-vless://f594a1d2-04da-40dd-a379-652c2171fa42@belongs-diversity-journalist-hero.trycloudflare.com:443?encryption=none&security=tls&sni=belongs-diversity-journalist-hero.trycloudflare.com&type=ws&host=belongs-diversity-journalist-hero.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://8f5a4da8-bc19-4e7c-bffb-4150c0f39469@surplus-intersection-real-clubs.trycloudflare.com:443?encryption=none&security=tls&sni=surplus-intersection-real-clubs.trycloudflare.com&type=ws&host=surplus-intersection-real-clubs.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

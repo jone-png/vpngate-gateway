@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: probability-expectations-rights-desktops.trycloudflare.com
+    server: thoughts-idaho-using-pour.trycloudflare.com
     port: 443
-    uuid: 26fd8946-f15d-4f4c-aa2a-e0204d6a8470
+    uuid: 3d8f659d-3566-4be8-9349-5617bbb44574
     network: ws
     tls: true
     udp: false
-    servername: probability-expectations-rights-desktops.trycloudflare.com
+    servername: thoughts-idaho-using-pour.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: probability-expectations-rights-desktops.trycloudflare.com
+        Host: thoughts-idaho-using-pour.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

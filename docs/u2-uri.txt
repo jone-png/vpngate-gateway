@@ -1,1 +1,1 @@
-vless://f6fb9d50-7f70-4df2-a7fa-b576714fcafd@minds-delegation-continuing-firms.trycloudflare.com:443?encryption=none&security=tls&sni=minds-delegation-continuing-firms.trycloudflare.com&type=ws&host=minds-delegation-continuing-firms.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://cffbbba2-40c3-439a-afbf-75265f701137@race-zinc-plane-tab.trycloudflare.com:443?encryption=none&security=tls&sni=race-zinc-plane-tab.trycloudflare.com&type=ws&host=race-zinc-plane-tab.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

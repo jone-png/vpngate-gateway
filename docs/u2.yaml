@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: minds-delegation-continuing-firms.trycloudflare.com
+    server: race-zinc-plane-tab.trycloudflare.com
     port: 443
-    uuid: f6fb9d50-7f70-4df2-a7fa-b576714fcafd
+    uuid: cffbbba2-40c3-439a-afbf-75265f701137
     network: ws
     tls: true
     udp: false
-    servername: minds-delegation-continuing-firms.trycloudflare.com
+    servername: race-zinc-plane-tab.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: minds-delegation-continuing-firms.trycloudflare.com
+        Host: race-zinc-plane-tab.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: belongs-diversity-journalist-hero.trycloudflare.com
+    server: surplus-intersection-real-clubs.trycloudflare.com
     port: 443
-    uuid: f594a1d2-04da-40dd-a379-652c2171fa42
+    uuid: 8f5a4da8-bc19-4e7c-bffb-4150c0f39469
     network: ws
     tls: true
     udp: false
-    servername: belongs-diversity-journalist-hero.trycloudflare.com
+    servername: surplus-intersection-real-clubs.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: belongs-diversity-journalist-hero.trycloudflare.com
+        Host: surplus-intersection-real-clubs.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
