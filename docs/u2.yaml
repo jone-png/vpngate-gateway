@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: chronicles-bandwidth-extreme-shaped.trycloudflare.com
+    server: lucia-essex-dean-june.trycloudflare.com
     port: 443
-    uuid: 8def0627-1d94-439b-b3c4-02165307a42f
+    uuid: c7ede60c-1f58-486b-af5c-1124a12b716e
     network: ws
     tls: true
     udp: false
-    servername: chronicles-bandwidth-extreme-shaped.trycloudflare.com
+    servername: lucia-essex-dean-june.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: chronicles-bandwidth-extreme-shaped.trycloudflare.com
+        Host: lucia-essex-dean-june.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

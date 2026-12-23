@@ -1,1 +1,1 @@
-vless://c2dd0acf-dd91-4caf-b1be-7f498c0cc37b@seminar-attorneys-premier-snap.trycloudflare.com:443?encryption=none&security=tls&sni=seminar-attorneys-premier-snap.trycloudflare.com&type=ws&host=seminar-attorneys-premier-snap.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://7059b7a8-c1b4-46d7-ab3d-00738b13e123@types-predicted-live-admissions.trycloudflare.com:443?encryption=none&security=tls&sni=types-predicted-live-admissions.trycloudflare.com&type=ws&host=types-predicted-live-admissions.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

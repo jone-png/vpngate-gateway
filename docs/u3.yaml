@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: evaluating-unfortunately-defining-academics.trycloudflare.com
+    server: volleyball-brings-papers-wrapping.trycloudflare.com
     port: 443
-    uuid: 80c3ed08-d6d1-4821-ad34-89ddcd22e80b
+    uuid: 1f3a4349-9d2b-47e5-9016-d3ecb8fa15db
     network: ws
     tls: true
     udp: false
-    servername: evaluating-unfortunately-defining-academics.trycloudflare.com
+    servername: volleyball-brings-papers-wrapping.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: evaluating-unfortunately-defining-academics.trycloudflare.com
+        Host: volleyball-brings-papers-wrapping.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

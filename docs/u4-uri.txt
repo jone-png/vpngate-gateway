@@ -1,1 +1,1 @@
-vless://7a123176-8580-46f3-8e71-f879fec9a1c9@painted-ent-solid-rentals.trycloudflare.com:443?encryption=none&security=tls&sni=painted-ent-solid-rentals.trycloudflare.com&type=ws&host=painted-ent-solid-rentals.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://a21a92df-3e49-4a82-b917-5e06f22fadcc@brooklyn-footage-scratch-questions.trycloudflare.com:443?encryption=none&security=tls&sni=brooklyn-footage-scratch-questions.trycloudflare.com&type=ws&host=brooklyn-footage-scratch-questions.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

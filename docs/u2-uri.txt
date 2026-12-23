@@ -1,1 +1,1 @@
-vless://8def0627-1d94-439b-b3c4-02165307a42f@chronicles-bandwidth-extreme-shaped.trycloudflare.com:443?encryption=none&security=tls&sni=chronicles-bandwidth-extreme-shaped.trycloudflare.com&type=ws&host=chronicles-bandwidth-extreme-shaped.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://c7ede60c-1f58-486b-af5c-1124a12b716e@lucia-essex-dean-june.trycloudflare.com:443?encryption=none&security=tls&sni=lucia-essex-dean-june.trycloudflare.com&type=ws&host=lucia-essex-dean-june.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: seminar-attorneys-premier-snap.trycloudflare.com
+    server: types-predicted-live-admissions.trycloudflare.com
     port: 443
-    uuid: c2dd0acf-dd91-4caf-b1be-7f498c0cc37b
+    uuid: 7059b7a8-c1b4-46d7-ab3d-00738b13e123
     network: ws
     tls: true
     udp: false
-    servername: seminar-attorneys-premier-snap.trycloudflare.com
+    servername: types-predicted-live-admissions.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: seminar-attorneys-premier-snap.trycloudflare.com
+        Host: types-predicted-live-admissions.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
