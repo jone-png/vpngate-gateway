@@ -1,1 +1,1 @@
-vless://2c66a70a-cdb5-4aee-9833-0615c543dd11@halloween-nor-significant-gay.trycloudflare.com:443?encryption=none&security=tls&sni=halloween-nor-significant-gay.trycloudflare.com&type=ws&host=halloween-nor-significant-gay.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://7b99ec48-2239-4e7d-895d-b426b8fc1ab0@flip-immigrants-composed-cast.trycloudflare.com:443?encryption=none&security=tls&sni=flip-immigrants-composed-cast.trycloudflare.com&type=ws&host=flip-immigrants-composed-cast.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

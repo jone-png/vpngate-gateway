@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: salad-testing-alumni-ladder.trycloudflare.com
+    server: above-systematic-eventually-estimate.trycloudflare.com
     port: 443
-    uuid: 9492300c-1193-4cdc-b378-14f5f41cbd14
+    uuid: 7c7ffe38-682f-4cad-97e3-7b2ca8d33ae4
     network: ws
     tls: true
     udp: false
-    servername: salad-testing-alumni-ladder.trycloudflare.com
+    servername: above-systematic-eventually-estimate.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: salad-testing-alumni-ladder.trycloudflare.com
+        Host: above-systematic-eventually-estimate.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

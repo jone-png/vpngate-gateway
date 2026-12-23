@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: scholarship-circulation-buddy-permanent.trycloudflare.com
+    server: disclaimers-chan-enjoyed-oem.trycloudflare.com
     port: 443
-    uuid: ae7d0e5b-1cad-40af-a9d8-6fa3349fa3bb
+    uuid: b097b0e2-0a69-424b-83e9-e6e2fd9120be
     network: ws
     tls: true
     udp: false
-    servername: scholarship-circulation-buddy-permanent.trycloudflare.com
+    servername: disclaimers-chan-enjoyed-oem.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: scholarship-circulation-buddy-permanent.trycloudflare.com
+        Host: disclaimers-chan-enjoyed-oem.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: halloween-nor-significant-gay.trycloudflare.com
+    server: flip-immigrants-composed-cast.trycloudflare.com
     port: 443
-    uuid: 2c66a70a-cdb5-4aee-9833-0615c543dd11
+    uuid: 7b99ec48-2239-4e7d-895d-b426b8fc1ab0
     network: ws
     tls: true
     udp: false
-    servername: halloween-nor-significant-gay.trycloudflare.com
+    servername: flip-immigrants-composed-cast.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: halloween-nor-significant-gay.trycloudflare.com
+        Host: flip-immigrants-composed-cast.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

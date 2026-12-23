@@ -1,1 +1,1 @@
-vless://9492300c-1193-4cdc-b378-14f5f41cbd14@salad-testing-alumni-ladder.trycloudflare.com:443?encryption=none&security=tls&sni=salad-testing-alumni-ladder.trycloudflare.com&type=ws&host=salad-testing-alumni-ladder.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://7c7ffe38-682f-4cad-97e3-7b2ca8d33ae4@above-systematic-eventually-estimate.trycloudflare.com:443?encryption=none&security=tls&sni=above-systematic-eventually-estimate.trycloudflare.com&type=ws&host=above-systematic-eventually-estimate.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
