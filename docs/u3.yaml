@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: above-systematic-eventually-estimate.trycloudflare.com
+    server: evaluating-unfortunately-defining-academics.trycloudflare.com
     port: 443
-    uuid: 7c7ffe38-682f-4cad-97e3-7b2ca8d33ae4
+    uuid: 80c3ed08-d6d1-4821-ad34-89ddcd22e80b
     network: ws
     tls: true
     udp: false
-    servername: above-systematic-eventually-estimate.trycloudflare.com
+    servername: evaluating-unfortunately-defining-academics.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: above-systematic-eventually-estimate.trycloudflare.com
+        Host: evaluating-unfortunately-defining-academics.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

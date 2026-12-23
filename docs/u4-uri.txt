@@ -1,1 +1,1 @@
-vless://7eef1d3d-481a-4547-aa1c-22c3b3485d27@pine-portsmouth-minutes-pixels.trycloudflare.com:443?encryption=none&security=tls&sni=pine-portsmouth-minutes-pixels.trycloudflare.com&type=ws&host=pine-portsmouth-minutes-pixels.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://7a123176-8580-46f3-8e71-f879fec9a1c9@painted-ent-solid-rentals.trycloudflare.com:443?encryption=none&security=tls&sni=painted-ent-solid-rentals.trycloudflare.com&type=ws&host=painted-ent-solid-rentals.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

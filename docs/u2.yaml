@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: disclaimers-chan-enjoyed-oem.trycloudflare.com
+    server: chronicles-bandwidth-extreme-shaped.trycloudflare.com
     port: 443
-    uuid: b097b0e2-0a69-424b-83e9-e6e2fd9120be
+    uuid: 8def0627-1d94-439b-b3c4-02165307a42f
     network: ws
     tls: true
     udp: false
-    servername: disclaimers-chan-enjoyed-oem.trycloudflare.com
+    servername: chronicles-bandwidth-extreme-shaped.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: disclaimers-chan-enjoyed-oem.trycloudflare.com
+        Host: chronicles-bandwidth-extreme-shaped.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: pine-portsmouth-minutes-pixels.trycloudflare.com
+    server: painted-ent-solid-rentals.trycloudflare.com
     port: 443
-    uuid: 7eef1d3d-481a-4547-aa1c-22c3b3485d27
+    uuid: 7a123176-8580-46f3-8e71-f879fec9a1c9
     network: ws
     tls: true
     udp: false
-    servername: pine-portsmouth-minutes-pixels.trycloudflare.com
+    servername: painted-ent-solid-rentals.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: pine-portsmouth-minutes-pixels.trycloudflare.com
+        Host: painted-ent-solid-rentals.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

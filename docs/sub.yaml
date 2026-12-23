@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: flip-immigrants-composed-cast.trycloudflare.com
+    server: seminar-attorneys-premier-snap.trycloudflare.com
     port: 443
-    uuid: 7b99ec48-2239-4e7d-895d-b426b8fc1ab0
+    uuid: c2dd0acf-dd91-4caf-b1be-7f498c0cc37b
     network: ws
     tls: true
     udp: false
-    servername: flip-immigrants-composed-cast.trycloudflare.com
+    servername: seminar-attorneys-premier-snap.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: flip-immigrants-composed-cast.trycloudflare.com
+        Host: seminar-attorneys-premier-snap.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
