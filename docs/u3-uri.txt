@@ -1,1 +1,1 @@
-vless://1f3a4349-9d2b-47e5-9016-d3ecb8fa15db@volleyball-brings-papers-wrapping.trycloudflare.com:443?encryption=none&security=tls&sni=volleyball-brings-papers-wrapping.trycloudflare.com&type=ws&host=volleyball-brings-papers-wrapping.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://4f6dd2ed-2131-448f-b50d-9307905a75d1@reader-jobs-church-calvin.trycloudflare.com:443?encryption=none&security=tls&sni=reader-jobs-church-calvin.trycloudflare.com&type=ws&host=reader-jobs-church-calvin.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

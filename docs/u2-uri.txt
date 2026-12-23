@@ -1,1 +1,1 @@
-vless://c7ede60c-1f58-486b-af5c-1124a12b716e@lucia-essex-dean-june.trycloudflare.com:443?encryption=none&security=tls&sni=lucia-essex-dean-june.trycloudflare.com&type=ws&host=lucia-essex-dean-june.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://5ab9e21a-e60e-43c6-b5cc-d9d07915ade9@ridge-puzzles-got-along.trycloudflare.com:443?encryption=none&security=tls&sni=ridge-puzzles-got-along.trycloudflare.com&type=ws&host=ridge-puzzles-got-along.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

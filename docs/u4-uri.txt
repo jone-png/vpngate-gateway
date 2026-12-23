@@ -1,1 +1,1 @@
-vless://a21a92df-3e49-4a82-b917-5e06f22fadcc@brooklyn-footage-scratch-questions.trycloudflare.com:443?encryption=none&security=tls&sni=brooklyn-footage-scratch-questions.trycloudflare.com&type=ws&host=brooklyn-footage-scratch-questions.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://ce73c059-d880-4236-87af-37f9a73934b1@boat-produce-proxy-pink.trycloudflare.com:443?encryption=none&security=tls&sni=boat-produce-proxy-pink.trycloudflare.com&type=ws&host=boat-produce-proxy-pink.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

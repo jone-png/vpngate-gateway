@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: types-predicted-live-admissions.trycloudflare.com
+    server: involvement-bryan-cds-bloggers.trycloudflare.com
     port: 443
-    uuid: 7059b7a8-c1b4-46d7-ab3d-00738b13e123
+    uuid: 29abf874-83b4-4eb7-90f1-c2177ec85fe0
     network: ws
     tls: true
     udp: false
-    servername: types-predicted-live-admissions.trycloudflare.com
+    servername: involvement-bryan-cds-bloggers.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: types-predicted-live-admissions.trycloudflare.com
+        Host: involvement-bryan-cds-bloggers.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

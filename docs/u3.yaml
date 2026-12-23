@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: volleyball-brings-papers-wrapping.trycloudflare.com
+    server: reader-jobs-church-calvin.trycloudflare.com
     port: 443
-    uuid: 1f3a4349-9d2b-47e5-9016-d3ecb8fa15db
+    uuid: 4f6dd2ed-2131-448f-b50d-9307905a75d1
     network: ws
     tls: true
     udp: false
-    servername: volleyball-brings-papers-wrapping.trycloudflare.com
+    servername: reader-jobs-church-calvin.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: volleyball-brings-papers-wrapping.trycloudflare.com
+        Host: reader-jobs-church-calvin.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

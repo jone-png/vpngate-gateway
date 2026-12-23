@@ -1,1 +1,1 @@
-vless://7059b7a8-c1b4-46d7-ab3d-00738b13e123@types-predicted-live-admissions.trycloudflare.com:443?encryption=none&security=tls&sni=types-predicted-live-admissions.trycloudflare.com&type=ws&host=types-predicted-live-admissions.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://29abf874-83b4-4eb7-90f1-c2177ec85fe0@involvement-bryan-cds-bloggers.trycloudflare.com:443?encryption=none&security=tls&sni=involvement-bryan-cds-bloggers.trycloudflare.com&type=ws&host=involvement-bryan-cds-bloggers.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

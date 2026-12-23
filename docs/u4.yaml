@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: brooklyn-footage-scratch-questions.trycloudflare.com
+    server: boat-produce-proxy-pink.trycloudflare.com
     port: 443
-    uuid: a21a92df-3e49-4a82-b917-5e06f22fadcc
+    uuid: ce73c059-d880-4236-87af-37f9a73934b1
     network: ws
     tls: true
     udp: false
-    servername: brooklyn-footage-scratch-questions.trycloudflare.com
+    servername: boat-produce-proxy-pink.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: brooklyn-footage-scratch-questions.trycloudflare.com
+        Host: boat-produce-proxy-pink.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
