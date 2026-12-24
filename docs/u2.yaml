@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: orchestra-galleries-elderly-rev.trycloudflare.com
+    server: stations-rational-track-road.trycloudflare.com
     port: 443
-    uuid: 33ba47ec-c684-4dde-bf1e-dfd0c29561fb
+    uuid: 5cb162f0-1d8a-4dc4-bec7-76ad9ca1217a
     network: ws
     tls: true
     udp: false
-    servername: orchestra-galleries-elderly-rev.trycloudflare.com
+    servername: stations-rational-track-road.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: orchestra-galleries-elderly-rev.trycloudflare.com
+        Host: stations-rational-track-road.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

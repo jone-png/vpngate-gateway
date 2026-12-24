@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: scoring-amazing-heroes-sys.trycloudflare.com
+    server: supervision-comfort-society-disk.trycloudflare.com
     port: 443
-    uuid: 2f88b1ba-0084-4698-bfe4-505e21d120c5
+    uuid: 53de8f0d-2069-4e28-aa55-b07bab45fb9a
     network: ws
     tls: true
     udp: false
-    servername: scoring-amazing-heroes-sys.trycloudflare.com
+    servername: supervision-comfort-society-disk.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: scoring-amazing-heroes-sys.trycloudflare.com
+        Host: supervision-comfort-society-disk.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

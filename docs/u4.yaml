@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: sends-bob-trends-snow.trycloudflare.com
+    server: cartoon-hindu-forestry-worcester.trycloudflare.com
     port: 443
-    uuid: 0865bdfc-94b0-4724-9ee0-6ec08911eaf2
+    uuid: e2d7cb07-f2b5-4246-8e87-809228c16522
     network: ws
     tls: true
     udp: false
-    servername: sends-bob-trends-snow.trycloudflare.com
+    servername: cartoon-hindu-forestry-worcester.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: sends-bob-trends-snow.trycloudflare.com
+        Host: cartoon-hindu-forestry-worcester.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

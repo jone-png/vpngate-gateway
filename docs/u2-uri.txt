@@ -1,1 +1,1 @@
-vless://33ba47ec-c684-4dde-bf1e-dfd0c29561fb@orchestra-galleries-elderly-rev.trycloudflare.com:443?encryption=none&security=tls&sni=orchestra-galleries-elderly-rev.trycloudflare.com&type=ws&host=orchestra-galleries-elderly-rev.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://5cb162f0-1d8a-4dc4-bec7-76ad9ca1217a@stations-rational-track-road.trycloudflare.com:443?encryption=none&security=tls&sni=stations-rational-track-road.trycloudflare.com&type=ws&host=stations-rational-track-road.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

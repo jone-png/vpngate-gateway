@@ -1,1 +1,1 @@
-vless://2f88b1ba-0084-4698-bfe4-505e21d120c5@scoring-amazing-heroes-sys.trycloudflare.com:443?encryption=none&security=tls&sni=scoring-amazing-heroes-sys.trycloudflare.com&type=ws&host=scoring-amazing-heroes-sys.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://53de8f0d-2069-4e28-aa55-b07bab45fb9a@supervision-comfort-society-disk.trycloudflare.com:443?encryption=none&security=tls&sni=supervision-comfort-society-disk.trycloudflare.com&type=ws&host=supervision-comfort-society-disk.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
