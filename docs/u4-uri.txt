@@ -1,1 +1,1 @@
-vless://ce73c059-d880-4236-87af-37f9a73934b1@boat-produce-proxy-pink.trycloudflare.com:443?encryption=none&security=tls&sni=boat-produce-proxy-pink.trycloudflare.com&type=ws&host=boat-produce-proxy-pink.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://0865bdfc-94b0-4724-9ee0-6ec08911eaf2@sends-bob-trends-snow.trycloudflare.com:443?encryption=none&security=tls&sni=sends-bob-trends-snow.trycloudflare.com&type=ws&host=sends-bob-trends-snow.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

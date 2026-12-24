@@ -1,1 +1,1 @@
-vless://5ab9e21a-e60e-43c6-b5cc-d9d07915ade9@ridge-puzzles-got-along.trycloudflare.com:443?encryption=none&security=tls&sni=ridge-puzzles-got-along.trycloudflare.com&type=ws&host=ridge-puzzles-got-along.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://33ba47ec-c684-4dde-bf1e-dfd0c29561fb@orchestra-galleries-elderly-rev.trycloudflare.com:443?encryption=none&security=tls&sni=orchestra-galleries-elderly-rev.trycloudflare.com&type=ws&host=orchestra-galleries-elderly-rev.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

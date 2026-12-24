@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: reader-jobs-church-calvin.trycloudflare.com
+    server: scoring-amazing-heroes-sys.trycloudflare.com
     port: 443
-    uuid: 4f6dd2ed-2131-448f-b50d-9307905a75d1
+    uuid: 2f88b1ba-0084-4698-bfe4-505e21d120c5
     network: ws
     tls: true
     udp: false
-    servername: reader-jobs-church-calvin.trycloudflare.com
+    servername: scoring-amazing-heroes-sys.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: reader-jobs-church-calvin.trycloudflare.com
+        Host: scoring-amazing-heroes-sys.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: ridge-puzzles-got-along.trycloudflare.com
+    server: orchestra-galleries-elderly-rev.trycloudflare.com
     port: 443
-    uuid: 5ab9e21a-e60e-43c6-b5cc-d9d07915ade9
+    uuid: 33ba47ec-c684-4dde-bf1e-dfd0c29561fb
     network: ws
     tls: true
     udp: false
-    servername: ridge-puzzles-got-along.trycloudflare.com
+    servername: orchestra-galleries-elderly-rev.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: ridge-puzzles-got-along.trycloudflare.com
+        Host: orchestra-galleries-elderly-rev.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

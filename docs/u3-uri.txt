@@ -1,1 +1,1 @@
-vless://4f6dd2ed-2131-448f-b50d-9307905a75d1@reader-jobs-church-calvin.trycloudflare.com:443?encryption=none&security=tls&sni=reader-jobs-church-calvin.trycloudflare.com&type=ws&host=reader-jobs-church-calvin.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://2f88b1ba-0084-4698-bfe4-505e21d120c5@scoring-amazing-heroes-sys.trycloudflare.com:443?encryption=none&security=tls&sni=scoring-amazing-heroes-sys.trycloudflare.com&type=ws&host=scoring-amazing-heroes-sys.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

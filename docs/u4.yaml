@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: boat-produce-proxy-pink.trycloudflare.com
+    server: sends-bob-trends-snow.trycloudflare.com
     port: 443
-    uuid: ce73c059-d880-4236-87af-37f9a73934b1
+    uuid: 0865bdfc-94b0-4724-9ee0-6ec08911eaf2
     network: ws
     tls: true
     udp: false
-    servername: boat-produce-proxy-pink.trycloudflare.com
+    servername: sends-bob-trends-snow.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: boat-produce-proxy-pink.trycloudflare.com
+        Host: sends-bob-trends-snow.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
