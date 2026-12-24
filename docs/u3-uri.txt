@@ -1,1 +1,1 @@
-vless://6ca1a9d3-44e2-44a0-8771-a4f03dc0aea8@teddy-staffing-prayer-healthcare.trycloudflare.com:443?encryption=none&security=tls&sni=teddy-staffing-prayer-healthcare.trycloudflare.com&type=ws&host=teddy-staffing-prayer-healthcare.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://ed9213cf-9905-403b-9cc0-f699e313a4e0@shops-fact-screensavers-salaries.trycloudflare.com:443?encryption=none&security=tls&sni=shops-fact-screensavers-salaries.trycloudflare.com&type=ws&host=shops-fact-screensavers-salaries.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

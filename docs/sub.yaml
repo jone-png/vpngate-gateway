@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: pepper-cheaper-bills-mainly.trycloudflare.com
+    server: knit-acquired-luck-much.trycloudflare.com
     port: 443
-    uuid: adf7d9f1-9f85-47f6-badd-24841d65e6e4
+    uuid: fd8c3f47-b02b-4c1d-ab9d-1fff22af7643
     network: ws
     tls: true
     udp: false
-    servername: pepper-cheaper-bills-mainly.trycloudflare.com
+    servername: knit-acquired-luck-much.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: pepper-cheaper-bills-mainly.trycloudflare.com
+        Host: knit-acquired-luck-much.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

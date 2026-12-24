@@ -1,1 +1,1 @@
-vless://91da5093-d634-477c-b778-b316e234685f@southern-holes-declared-passengers.trycloudflare.com:443?encryption=none&security=tls&sni=southern-holes-declared-passengers.trycloudflare.com&type=ws&host=southern-holes-declared-passengers.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://6af12bad-2320-4ad4-af96-b029872f0899@keno-habits-mba-norman.trycloudflare.com:443?encryption=none&security=tls&sni=keno-habits-mba-norman.trycloudflare.com&type=ws&host=keno-habits-mba-norman.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: southern-holes-declared-passengers.trycloudflare.com
+    server: keno-habits-mba-norman.trycloudflare.com
     port: 443
-    uuid: 91da5093-d634-477c-b778-b316e234685f
+    uuid: 6af12bad-2320-4ad4-af96-b029872f0899
     network: ws
     tls: true
     udp: false
-    servername: southern-holes-declared-passengers.trycloudflare.com
+    servername: keno-habits-mba-norman.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: southern-holes-declared-passengers.trycloudflare.com
+        Host: keno-habits-mba-norman.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

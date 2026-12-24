@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: advertiser-flame-collapse-exclusive.trycloudflare.com
+    server: chambers-workforce-constitution-publishers.trycloudflare.com
     port: 443
-    uuid: 9480ce01-b726-487d-bb00-d7f57417c15b
+    uuid: 694927b4-0fbd-4eea-9e7e-5d1bd2934b14
     network: ws
     tls: true
     udp: false
-    servername: advertiser-flame-collapse-exclusive.trycloudflare.com
+    servername: chambers-workforce-constitution-publishers.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: advertiser-flame-collapse-exclusive.trycloudflare.com
+        Host: chambers-workforce-constitution-publishers.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
