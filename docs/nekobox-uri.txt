@@ -1,1 +1,1 @@
-vless://f4c64b6e-6f52-4aa4-a495-1bc3c1337e7f@modem-midlands-interference-units.trycloudflare.com:443?encryption=none&security=tls&sni=modem-midlands-interference-units.trycloudflare.com&type=ws&host=modem-midlands-interference-units.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://adf7d9f1-9f85-47f6-badd-24841d65e6e4@pepper-cheaper-bills-mainly.trycloudflare.com:443?encryption=none&security=tls&sni=pepper-cheaper-bills-mainly.trycloudflare.com&type=ws&host=pepper-cheaper-bills-mainly.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

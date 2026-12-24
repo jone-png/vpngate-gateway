@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: stations-rational-track-road.trycloudflare.com
+    server: southern-holes-declared-passengers.trycloudflare.com
     port: 443
-    uuid: 5cb162f0-1d8a-4dc4-bec7-76ad9ca1217a
+    uuid: 91da5093-d634-477c-b778-b316e234685f
     network: ws
     tls: true
     udp: false
-    servername: stations-rational-track-road.trycloudflare.com
+    servername: southern-holes-declared-passengers.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: stations-rational-track-road.trycloudflare.com
+        Host: southern-holes-declared-passengers.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

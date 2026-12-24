@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: supervision-comfort-society-disk.trycloudflare.com
+    server: teddy-staffing-prayer-healthcare.trycloudflare.com
     port: 443
-    uuid: 53de8f0d-2069-4e28-aa55-b07bab45fb9a
+    uuid: 6ca1a9d3-44e2-44a0-8771-a4f03dc0aea8
     network: ws
     tls: true
     udp: false
-    servername: supervision-comfort-society-disk.trycloudflare.com
+    servername: teddy-staffing-prayer-healthcare.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: supervision-comfort-society-disk.trycloudflare.com
+        Host: teddy-staffing-prayer-healthcare.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

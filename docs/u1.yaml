@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: modem-midlands-interference-units.trycloudflare.com
+    server: pepper-cheaper-bills-mainly.trycloudflare.com
     port: 443
-    uuid: f4c64b6e-6f52-4aa4-a495-1bc3c1337e7f
+    uuid: adf7d9f1-9f85-47f6-badd-24841d65e6e4
     network: ws
     tls: true
     udp: false
-    servername: modem-midlands-interference-units.trycloudflare.com
+    servername: pepper-cheaper-bills-mainly.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: modem-midlands-interference-units.trycloudflare.com
+        Host: pepper-cheaper-bills-mainly.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -1,1 +1,1 @@
-vless://5cb162f0-1d8a-4dc4-bec7-76ad9ca1217a@stations-rational-track-road.trycloudflare.com:443?encryption=none&security=tls&sni=stations-rational-track-road.trycloudflare.com&type=ws&host=stations-rational-track-road.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://91da5093-d634-477c-b778-b316e234685f@southern-holes-declared-passengers.trycloudflare.com:443?encryption=none&security=tls&sni=southern-holes-declared-passengers.trycloudflare.com&type=ws&host=southern-holes-declared-passengers.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
