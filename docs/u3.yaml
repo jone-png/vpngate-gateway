@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: villages-lib-wet-staffing.trycloudflare.com
+    server: chat-granny-marijuana-moves.trycloudflare.com
     port: 443
-    uuid: 0c73610c-d709-42f6-befd-beeffd1d31a0
+    uuid: 19ccd3da-8be6-432a-a4f7-598ea86459b6
     network: ws
     tls: true
     udp: false
-    servername: villages-lib-wet-staffing.trycloudflare.com
+    servername: chat-granny-marijuana-moves.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: villages-lib-wet-staffing.trycloudflare.com
+        Host: chat-granny-marijuana-moves.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

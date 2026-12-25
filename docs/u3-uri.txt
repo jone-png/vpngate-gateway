@@ -1,1 +1,1 @@
-vless://0c73610c-d709-42f6-befd-beeffd1d31a0@villages-lib-wet-staffing.trycloudflare.com:443?encryption=none&security=tls&sni=villages-lib-wet-staffing.trycloudflare.com&type=ws&host=villages-lib-wet-staffing.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://19ccd3da-8be6-432a-a4f7-598ea86459b6@chat-granny-marijuana-moves.trycloudflare.com:443?encryption=none&security=tls&sni=chat-granny-marijuana-moves.trycloudflare.com&type=ws&host=chat-granny-marijuana-moves.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

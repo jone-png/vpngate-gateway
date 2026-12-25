@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: characteristic-expiration-saving-bench.trycloudflare.com
+    server: attractions-birds-introduces-branches.trycloudflare.com
     port: 443
-    uuid: 617a04a1-a9f6-43cb-8141-8c81cf0949ec
+    uuid: 0f1e3b3b-89c7-4ffc-a6db-701d856573db
     network: ws
     tls: true
     udp: false
-    servername: characteristic-expiration-saving-bench.trycloudflare.com
+    servername: attractions-birds-introduces-branches.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: characteristic-expiration-saving-bench.trycloudflare.com
+        Host: attractions-birds-introduces-branches.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

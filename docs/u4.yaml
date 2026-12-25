@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: hence-bent-consulting-kevin.trycloudflare.com
+    server: utc-intervals-turning-displayed.trycloudflare.com
     port: 443
-    uuid: df271b48-f70e-4871-b090-e954013bbd22
+    uuid: 05b6d20e-7cf3-4ec7-bdef-2a618531b936
     network: ws
     tls: true
     udp: false
-    servername: hence-bent-consulting-kevin.trycloudflare.com
+    servername: utc-intervals-turning-displayed.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: hence-bent-consulting-kevin.trycloudflare.com
+        Host: utc-intervals-turning-displayed.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

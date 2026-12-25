@@ -1,1 +1,1 @@
-vless://f72f887f-a1f0-45d0-9285-ee7decd12a44@variable-identifier-locks-citation.trycloudflare.com:443?encryption=none&security=tls&sni=variable-identifier-locks-citation.trycloudflare.com&type=ws&host=variable-identifier-locks-citation.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://55c167a3-5990-4104-8511-0af08afb32d4@pod-person-hypothesis-policies.trycloudflare.com:443?encryption=none&security=tls&sni=pod-person-hypothesis-policies.trycloudflare.com&type=ws&host=pod-person-hypothesis-policies.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
