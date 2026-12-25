@@ -1,1 +1,1 @@
-vless://05b6d20e-7cf3-4ec7-bdef-2a618531b936@utc-intervals-turning-displayed.trycloudflare.com:443?encryption=none&security=tls&sni=utc-intervals-turning-displayed.trycloudflare.com&type=ws&host=utc-intervals-turning-displayed.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://376d7f41-99be-4845-ab0c-010698e2f344@quad-puzzles-glenn-intense.trycloudflare.com:443?encryption=none&security=tls&sni=quad-puzzles-glenn-intense.trycloudflare.com&type=ws&host=quad-puzzles-glenn-intense.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

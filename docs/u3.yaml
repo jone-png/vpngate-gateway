@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: chat-granny-marijuana-moves.trycloudflare.com
+    server: affiliated-fioricet-onto-percentage.trycloudflare.com
     port: 443
-    uuid: 19ccd3da-8be6-432a-a4f7-598ea86459b6
+    uuid: 6c2d77e7-5a70-4b4a-a834-1d6ef3f6d120
     network: ws
     tls: true
     udp: false
-    servername: chat-granny-marijuana-moves.trycloudflare.com
+    servername: affiliated-fioricet-onto-percentage.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: chat-granny-marijuana-moves.trycloudflare.com
+        Host: affiliated-fioricet-onto-percentage.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: utc-intervals-turning-displayed.trycloudflare.com
+    server: quad-puzzles-glenn-intense.trycloudflare.com
     port: 443
-    uuid: 05b6d20e-7cf3-4ec7-bdef-2a618531b936
+    uuid: 376d7f41-99be-4845-ab0c-010698e2f344
     network: ws
     tls: true
     udp: false
-    servername: utc-intervals-turning-displayed.trycloudflare.com
+    servername: quad-puzzles-glenn-intense.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: utc-intervals-turning-displayed.trycloudflare.com
+        Host: quad-puzzles-glenn-intense.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

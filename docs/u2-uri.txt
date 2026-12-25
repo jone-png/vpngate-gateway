@@ -1,1 +1,1 @@
-vless://55c167a3-5990-4104-8511-0af08afb32d4@pod-person-hypothesis-policies.trycloudflare.com:443?encryption=none&security=tls&sni=pod-person-hypothesis-policies.trycloudflare.com&type=ws&host=pod-person-hypothesis-policies.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://80d6c4b9-b219-4fd5-a5a2-a1b59e17e0e4@receipt-benefit-packs-included.trycloudflare.com:443?encryption=none&security=tls&sni=receipt-benefit-packs-included.trycloudflare.com&type=ws&host=receipt-benefit-packs-included.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

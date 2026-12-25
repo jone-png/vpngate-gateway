@@ -1,1 +1,1 @@
-vless://19ccd3da-8be6-432a-a4f7-598ea86459b6@chat-granny-marijuana-moves.trycloudflare.com:443?encryption=none&security=tls&sni=chat-granny-marijuana-moves.trycloudflare.com&type=ws&host=chat-granny-marijuana-moves.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://6c2d77e7-5a70-4b4a-a834-1d6ef3f6d120@affiliated-fioricet-onto-percentage.trycloudflare.com:443?encryption=none&security=tls&sni=affiliated-fioricet-onto-percentage.trycloudflare.com&type=ws&host=affiliated-fioricet-onto-percentage.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
