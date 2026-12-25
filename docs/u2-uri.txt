@@ -1,1 +1,1 @@
-vless://2ca5e0e8-1e64-442c-8da0-337d9f6dd90f@sight-tvs-rica-noon.trycloudflare.com:443?encryption=none&security=tls&sni=sight-tvs-rica-noon.trycloudflare.com&type=ws&host=sight-tvs-rica-noon.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://f72f887f-a1f0-45d0-9285-ee7decd12a44@variable-identifier-locks-citation.trycloudflare.com:443?encryption=none&security=tls&sni=variable-identifier-locks-citation.trycloudflare.com&type=ws&host=variable-identifier-locks-citation.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

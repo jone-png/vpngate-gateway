@@ -1,1 +1,1 @@
-vless://741562e8-bea2-41a1-a5c4-65a0811129f0@americas-none-refurbished-prix.trycloudflare.com:443?encryption=none&security=tls&sni=americas-none-refurbished-prix.trycloudflare.com&type=ws&host=americas-none-refurbished-prix.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://df271b48-f70e-4871-b090-e954013bbd22@hence-bent-consulting-kevin.trycloudflare.com:443?encryption=none&security=tls&sni=hence-bent-consulting-kevin.trycloudflare.com&type=ws&host=hence-bent-consulting-kevin.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

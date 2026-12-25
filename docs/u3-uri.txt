@@ -1,1 +1,1 @@
-vless://cb67c935-eb1f-4257-b7ca-4bb99d739a73@strikes-helena-hospitals-crucial.trycloudflare.com:443?encryption=none&security=tls&sni=strikes-helena-hospitals-crucial.trycloudflare.com&type=ws&host=strikes-helena-hospitals-crucial.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://0c73610c-d709-42f6-befd-beeffd1d31a0@villages-lib-wet-staffing.trycloudflare.com:443?encryption=none&security=tls&sni=villages-lib-wet-staffing.trycloudflare.com&type=ws&host=villages-lib-wet-staffing.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

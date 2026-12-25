@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: sight-tvs-rica-noon.trycloudflare.com
+    server: variable-identifier-locks-citation.trycloudflare.com
     port: 443
-    uuid: 2ca5e0e8-1e64-442c-8da0-337d9f6dd90f
+    uuid: f72f887f-a1f0-45d0-9285-ee7decd12a44
     network: ws
     tls: true
     udp: false
-    servername: sight-tvs-rica-noon.trycloudflare.com
+    servername: variable-identifier-locks-citation.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: sight-tvs-rica-noon.trycloudflare.com
+        Host: variable-identifier-locks-citation.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

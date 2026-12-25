@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: technological-parents-rica-leisure.trycloudflare.com
+    server: characteristic-expiration-saving-bench.trycloudflare.com
     port: 443
-    uuid: feb8ce03-2f2f-430f-8cae-36e1f4fd62ca
+    uuid: 617a04a1-a9f6-43cb-8141-8c81cf0949ec
     network: ws
     tls: true
     udp: false
-    servername: technological-parents-rica-leisure.trycloudflare.com
+    servername: characteristic-expiration-saving-bench.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: technological-parents-rica-leisure.trycloudflare.com
+        Host: characteristic-expiration-saving-bench.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

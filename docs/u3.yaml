@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: strikes-helena-hospitals-crucial.trycloudflare.com
+    server: villages-lib-wet-staffing.trycloudflare.com
     port: 443
-    uuid: cb67c935-eb1f-4257-b7ca-4bb99d739a73
+    uuid: 0c73610c-d709-42f6-befd-beeffd1d31a0
     network: ws
     tls: true
     udp: false
-    servername: strikes-helena-hospitals-crucial.trycloudflare.com
+    servername: villages-lib-wet-staffing.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: strikes-helena-hospitals-crucial.trycloudflare.com
+        Host: villages-lib-wet-staffing.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
