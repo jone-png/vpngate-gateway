@@ -1,1 +1,1 @@
-vless://fd8c3f47-b02b-4c1d-ab9d-1fff22af7643@knit-acquired-luck-much.trycloudflare.com:443?encryption=none&security=tls&sni=knit-acquired-luck-much.trycloudflare.com&type=ws&host=knit-acquired-luck-much.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://feb8ce03-2f2f-430f-8cae-36e1f4fd62ca@technological-parents-rica-leisure.trycloudflare.com:443?encryption=none&security=tls&sni=technological-parents-rica-leisure.trycloudflare.com&type=ws&host=technological-parents-rica-leisure.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

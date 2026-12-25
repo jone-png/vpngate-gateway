@@ -1,1 +1,1 @@
-vless://6af12bad-2320-4ad4-af96-b029872f0899@keno-habits-mba-norman.trycloudflare.com:443?encryption=none&security=tls&sni=keno-habits-mba-norman.trycloudflare.com&type=ws&host=keno-habits-mba-norman.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://2ca5e0e8-1e64-442c-8da0-337d9f6dd90f@sight-tvs-rica-noon.trycloudflare.com:443?encryption=none&security=tls&sni=sight-tvs-rica-noon.trycloudflare.com&type=ws&host=sight-tvs-rica-noon.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

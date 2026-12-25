@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: knit-acquired-luck-much.trycloudflare.com
+    server: technological-parents-rica-leisure.trycloudflare.com
     port: 443
-    uuid: fd8c3f47-b02b-4c1d-ab9d-1fff22af7643
+    uuid: feb8ce03-2f2f-430f-8cae-36e1f4fd62ca
     network: ws
     tls: true
     udp: false
-    servername: knit-acquired-luck-much.trycloudflare.com
+    servername: technological-parents-rica-leisure.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: knit-acquired-luck-much.trycloudflare.com
+        Host: technological-parents-rica-leisure.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

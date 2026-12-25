@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: keno-habits-mba-norman.trycloudflare.com
+    server: sight-tvs-rica-noon.trycloudflare.com
     port: 443
-    uuid: 6af12bad-2320-4ad4-af96-b029872f0899
+    uuid: 2ca5e0e8-1e64-442c-8da0-337d9f6dd90f
     network: ws
     tls: true
     udp: false
-    servername: keno-habits-mba-norman.trycloudflare.com
+    servername: sight-tvs-rica-noon.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: keno-habits-mba-norman.trycloudflare.com
+        Host: sight-tvs-rica-noon.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: chambers-workforce-constitution-publishers.trycloudflare.com
+    server: americas-none-refurbished-prix.trycloudflare.com
     port: 443
-    uuid: 694927b4-0fbd-4eea-9e7e-5d1bd2934b14
+    uuid: 741562e8-bea2-41a1-a5c4-65a0811129f0
     network: ws
     tls: true
     udp: false
-    servername: chambers-workforce-constitution-publishers.trycloudflare.com
+    servername: americas-none-refurbished-prix.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: chambers-workforce-constitution-publishers.trycloudflare.com
+        Host: americas-none-refurbished-prix.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

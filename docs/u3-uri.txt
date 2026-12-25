@@ -1,1 +1,1 @@
-vless://ed9213cf-9905-403b-9cc0-f699e313a4e0@shops-fact-screensavers-salaries.trycloudflare.com:443?encryption=none&security=tls&sni=shops-fact-screensavers-salaries.trycloudflare.com&type=ws&host=shops-fact-screensavers-salaries.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://cb67c935-eb1f-4257-b7ca-4bb99d739a73@strikes-helena-hospitals-crucial.trycloudflare.com:443?encryption=none&security=tls&sni=strikes-helena-hospitals-crucial.trycloudflare.com&type=ws&host=strikes-helena-hospitals-crucial.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
