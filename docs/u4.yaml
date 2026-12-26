@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: structures-parliament-particularly-led.trycloudflare.com
+    server: score-routes-instantly-yield.trycloudflare.com
     port: 443
-    uuid: 47dcf4be-3159-4788-84f8-3b32994d28d3
+    uuid: dbe6e685-b44a-4393-b9de-d949e6422909
     network: ws
     tls: true
     udp: false
-    servername: structures-parliament-particularly-led.trycloudflare.com
+    servername: score-routes-instantly-yield.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: structures-parliament-particularly-led.trycloudflare.com
+        Host: score-routes-instantly-yield.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

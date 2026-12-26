@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: favor-initial-chronicles-published.trycloudflare.com
+    server: leather-terms-searches-orientation.trycloudflare.com
     port: 443
-    uuid: f05e9a8a-e53d-41de-9bc6-39f34ad6d1b7
+    uuid: eadc38a5-d273-4dff-b2a5-14db04053a0f
     network: ws
     tls: true
     udp: false
-    servername: favor-initial-chronicles-published.trycloudflare.com
+    servername: leather-terms-searches-orientation.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: favor-initial-chronicles-published.trycloudflare.com
+        Host: leather-terms-searches-orientation.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

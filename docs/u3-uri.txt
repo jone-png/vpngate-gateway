@@ -1,1 +1,1 @@
-vless://925709ac-231a-4cec-91ce-3e96511c3d7b@freelance-although-taste-bio.trycloudflare.com:443?encryption=none&security=tls&sni=freelance-although-taste-bio.trycloudflare.com&type=ws&host=freelance-although-taste-bio.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://927d89b8-1ded-4d3c-bab2-7a631483ca59@tuning-dial-quad-nevada.trycloudflare.com:443?encryption=none&security=tls&sni=tuning-dial-quad-nevada.trycloudflare.com&type=ws&host=tuning-dial-quad-nevada.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: restoration-scales-minority-formation.trycloudflare.com
+    server: tension-reggae-nearby-increasingly.trycloudflare.com
     port: 443
-    uuid: 08a98cac-3fb3-4df5-978e-c793d910566e
+    uuid: 8210bca4-0773-4295-b01f-b8c8a0006199
     network: ws
     tls: true
     udp: false
-    servername: restoration-scales-minority-formation.trycloudflare.com
+    servername: tension-reggae-nearby-increasingly.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: restoration-scales-minority-formation.trycloudflare.com
+        Host: tension-reggae-nearby-increasingly.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

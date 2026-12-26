@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: freelance-although-taste-bio.trycloudflare.com
+    server: tuning-dial-quad-nevada.trycloudflare.com
     port: 443
-    uuid: 925709ac-231a-4cec-91ce-3e96511c3d7b
+    uuid: 927d89b8-1ded-4d3c-bab2-7a631483ca59
     network: ws
     tls: true
     udp: false
-    servername: freelance-although-taste-bio.trycloudflare.com
+    servername: tuning-dial-quad-nevada.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: freelance-although-taste-bio.trycloudflare.com
+        Host: tuning-dial-quad-nevada.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
