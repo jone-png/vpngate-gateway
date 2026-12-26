@@ -2,7 +2,7 @@ name: gateway
 
 on:
   schedule:
-    - cron: "7 */2 * * *"
+    - cron: "7 * * * *"
   workflow_dispatch:
 
 concurrency:
@@ -77,80 +77,12 @@ jobs:
       - name: Add multi-user VLESS listeners and validate
         run: |
           set -euo pipefail
-          python3 - <<'PY'
-          import json, os, re, uuid
-          want = int(os.environ.get('USERS', '4'))
-          s = open('gateway.yaml', encoding='utf-8').read()
-          s = re.sub(r'^mixed-port: 7890$', 'mixed-port: 7892', s, count=1, flags=re.M)
-          assert 'listeners:' not in s, 'gateway.yaml already has listeners'
-          names = []
-          in_proxies = False
-          for ln in s.splitlines():
-              if ln.rstrip() == 'proxies:':
-                  in_proxies = True
-                  continue
-              if in_proxies:
-                  if ln and not ln.startswith(' '):
-                      break
-                  m = re.match(r'^  - name:\s*(.+)$', ln)
-                  if m:
-                      raw = m.group(1).strip()
-                      try:
-                          names.append(json.loads(raw))
-                      except Exception:
-                          names.append(raw.strip('"\''))
-          want = min(want, len(names))
-          assert want >= 1, 'no JP proxies built'
-          groups = [names[i:] + names[:i] for i in range(want)]
-          lines = s.splitlines()
-          gstart = next(i for i, l in enumerate(lines) if l.rstrip() == 'proxy-groups:')
-          gend = len(lines)
-          for j in range(gstart + 1, len(lines)):
-              if lines[j] and not lines[j].startswith(' '):
-                  gend = j
-                  break
-          gblock = []
-          for gi, members in enumerate(groups, 1):
-              gblock += [
-                  '  - name: G%d' % gi,
-                  '    type: url-test',
-                  '    url: https://www.gstatic.com/generate_204',
-                  '    interval: 60',
-                  '    tolerance: 50',
-                  '    proxies:',
-              ]
-              for m in members:
-                  gblock.append('      - %s' % json.dumps(m))
-          lines[gend:gend] = gblock
-          s = '\n'.join(lines) + '\n'
-          users = []
-          for i in range(want):
-              users.append({'id': i + 1, 'username': 'u%d' % (i + 1),
-                            'uuid': str(uuid.uuid4()), 'port': 10086 + i,
-                            'node': 'G%d' % (i + 1),
-                            'members': groups[i]})
-          block = ['listeners:']
-          for u in users:
-              block += [
-                  "  - name: vless-ws-%d" % u['id'],
-                  "    type: vless",
-                  "    listen: 127.0.0.1",
-                  "    port: %d" % u['port'],
-                  "    users:",
-                  "      - username: %s" % u['username'],
-                  "        uuid: %s" % u['uuid'],
-                  "    ws-path: /vpngate",
-                  "    decryption: none",
-                  "    allow-insecure: true",
-                  "    proxy: %s" % json.dumps(u['node']),
-              ]
-          open('gateway.yaml', 'w', encoding='utf-8').write(s.rstrip() + '\n' + '\n'.join(block) + '\n')
-          json.dump(users, open('/tmp/users.json', 'w'))
-          print('users=%d' % len(users))
-          for u in users:
-              print('u%d port=%d node=%s' % (u['id'], u['port'], u['node']))
-          PY
+          python3 scripts/add_listeners.py gateway.yaml /tmp/users.json
           USER_COUNT=$(python3 -c 'import json;print(len(json.load(open("/tmp/users.json"))))')
+          echo "USER_COUNT=$USER_COUNT" >> "$GITHUB_ENV"
+          mkdir -p /tmp/mihomo-home
+          "$RUNNER_TEMP/bin/mihomo" -t -d /tmp/mihomo-home -f gateway.yaml
+          echo "config validated"          USER_COUNT=$(python3 -c 'import json;print(len(json.load(open("/tmp/users.json"))))')
           echo "USER_COUNT=$USER_COUNT" >> "$GITHUB_ENV"
           mkdir -p /tmp/mihomo-home
           "$RUNNER_TEMP/bin/mihomo" -t -d /tmp/mihomo-home -f gateway.yaml
@@ -360,8 +292,40 @@ jobs:
           done
           echo "published"
 
-      - name: Keep alive
+      - name: Keep alive with self-heal
         run: |
-          set -euo pipefail
-          sleep 19800
+          set -uo pipefail
+          BIN="$RUNNER_TEMP/bin"
+          API="http://127.0.0.1:9097"
+          AUTH="Authorization: Bearer local"
+          END=$(( $(date +%s) + 19800 ))
+          fails=0
+          while [ "$(date +%s)" -lt "$END" ]; do
+            sleep 45
+            bad=0
+            for g in G1 G2 G3 G4; do
+              code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 8 -H "$AUTH" "$API/proxies/$g/delay?timeout=4000&url=https%3A%2F%2Fwww.gstatic.com%2Fgenerate_204" || true)
+              [ "$code" = "200" ] || bad=$((bad+1))
+            done
+            if [ "$bad" -eq 0 ]; then fails=0; continue; fi
+            fails=$((fails+1))
+            echo "$(date -u +%T) unhealthy groups=$bad (strike $fails)"
+            [ "$fails" -lt 3 ] && continue
+            fails=0
+            echo "$(date -u +%T) rebuilding pool"
+            if python3 scripts/build_clash.py --country JP --tcp-only --quality balanced --out gateway.yaml --state state.json --top-n 24 --min-main 3 > /tmp/rebuild.log 2>&1 \
+               && python3 scripts/add_listeners.py gateway.yaml /tmp/users.json \
+               && "$BIN/mihomo" -t -d /tmp/mihomo-home -f gateway.yaml; then
+              kill "$(cat /tmp/mihomo.pid)" 2>/dev/null || true
+              sleep 3
+              nohup "$BIN/mihomo" -d /tmp/mihomo-home -f gateway.yaml > /tmp/mihomo.log 2>&1 &
+              echo $! > /tmp/mihomo.pid
+              for p in 10086 10087 10088 10089; do
+                for i in $(seq 1 30); do ss -ltn | grep -q ":$p " && break; sleep 1; done
+              done
+              echo "$(date -u +%T) restarted pid=$(cat /tmp/mihomo.pid)"
+            else
+              echo "rebuild failed; old gateway kept"
+            fi
+          done
           echo "gateway window complete"
