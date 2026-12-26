@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: wiki-media-resolved-texts.trycloudflare.com
+    server: sponsored-blog-contribute-wal.trycloudflare.com
     port: 443
-    uuid: 09b236cb-68b9-4574-abdf-320037b0a744
+    uuid: 11c04ea8-4828-4f72-9318-6293b08f88c3
     network: ws
     tls: true
     udp: false
-    servername: wiki-media-resolved-texts.trycloudflare.com
+    servername: sponsored-blog-contribute-wal.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: wiki-media-resolved-texts.trycloudflare.com
+        Host: sponsored-blog-contribute-wal.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

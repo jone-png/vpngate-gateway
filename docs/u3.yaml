@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: silk-terms-candy-printed.trycloudflare.com
+    server: teaches-que-suggestion-mixed.trycloudflare.com
     port: 443
-    uuid: 5c5819f1-c3f2-4412-abc0-1da258a01454
+    uuid: 792d236d-a025-469e-b4f9-c1550a854f24
     network: ws
     tls: true
     udp: false
-    servername: silk-terms-candy-printed.trycloudflare.com
+    servername: teaches-que-suggestion-mixed.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: silk-terms-candy-printed.trycloudflare.com
+        Host: teaches-que-suggestion-mixed.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

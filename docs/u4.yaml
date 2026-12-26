@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: funky-dans-borough-examined.trycloudflare.com
+    server: cats-jesus-examinations-ware.trycloudflare.com
     port: 443
-    uuid: 49928a8c-28e4-4a16-843b-2ebc9b82c97a
+    uuid: 0cb7b64f-51de-4ffe-bac1-b3b1ab559479
     network: ws
     tls: true
     udp: false
-    servername: funky-dans-borough-examined.trycloudflare.com
+    servername: cats-jesus-examinations-ware.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: funky-dans-borough-examined.trycloudflare.com
+        Host: cats-jesus-examinations-ware.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

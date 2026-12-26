@@ -1,1 +1,1 @@
-vless://09b236cb-68b9-4574-abdf-320037b0a744@wiki-media-resolved-texts.trycloudflare.com:443?encryption=none&security=tls&sni=wiki-media-resolved-texts.trycloudflare.com&type=ws&host=wiki-media-resolved-texts.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://11c04ea8-4828-4f72-9318-6293b08f88c3@sponsored-blog-contribute-wal.trycloudflare.com:443?encryption=none&security=tls&sni=sponsored-blog-contribute-wal.trycloudflare.com&type=ws&host=sponsored-blog-contribute-wal.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

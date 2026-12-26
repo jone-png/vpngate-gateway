@@ -1,1 +1,1 @@
-vless://5c5819f1-c3f2-4412-abc0-1da258a01454@silk-terms-candy-printed.trycloudflare.com:443?encryption=none&security=tls&sni=silk-terms-candy-printed.trycloudflare.com&type=ws&host=silk-terms-candy-printed.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://792d236d-a025-469e-b4f9-c1550a854f24@teaches-que-suggestion-mixed.trycloudflare.com:443?encryption=none&security=tls&sni=teaches-que-suggestion-mixed.trycloudflare.com&type=ws&host=teaches-que-suggestion-mixed.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

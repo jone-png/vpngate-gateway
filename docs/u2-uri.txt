@@ -1,1 +1,1 @@
-vless://c9b0b94c-5b80-4a78-bd45-9d4f63cdf610@received-copyright-moderate-exception.trycloudflare.com:443?encryption=none&security=tls&sni=received-copyright-moderate-exception.trycloudflare.com&type=ws&host=received-copyright-moderate-exception.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://9ae195fd-f395-48e8-af62-5f97d1b02bfd@ftp-les-crossword-striking.trycloudflare.com:443?encryption=none&security=tls&sni=ftp-les-crossword-striking.trycloudflare.com&type=ws&host=ftp-les-crossword-striking.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
