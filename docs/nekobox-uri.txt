@@ -1,1 +1,1 @@
-vless://8210bca4-0773-4295-b01f-b8c8a0006199@tension-reggae-nearby-increasingly.trycloudflare.com:443?encryption=none&security=tls&sni=tension-reggae-nearby-increasingly.trycloudflare.com&type=ws&host=tension-reggae-nearby-increasingly.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://144fae55-47a3-4cde-a458-ce7da7ed79d2@adventure-wise-eric-gap.trycloudflare.com:443?encryption=none&security=tls&sni=adventure-wise-eric-gap.trycloudflare.com&type=ws&host=adventure-wise-eric-gap.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

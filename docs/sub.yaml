@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: tension-reggae-nearby-increasingly.trycloudflare.com
+    server: adventure-wise-eric-gap.trycloudflare.com
     port: 443
-    uuid: 8210bca4-0773-4295-b01f-b8c8a0006199
+    uuid: 144fae55-47a3-4cde-a458-ce7da7ed79d2
     network: ws
     tls: true
     udp: false
-    servername: tension-reggae-nearby-increasingly.trycloudflare.com
+    servername: adventure-wise-eric-gap.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: tension-reggae-nearby-increasingly.trycloudflare.com
+        Host: adventure-wise-eric-gap.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

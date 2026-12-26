@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: score-routes-instantly-yield.trycloudflare.com
+    server: arts-budapest-territories-removal.trycloudflare.com
     port: 443
-    uuid: dbe6e685-b44a-4393-b9de-d949e6422909
+    uuid: aa9c6554-1878-4197-ab8d-d40f20df8ac0
     network: ws
     tls: true
     udp: false
-    servername: score-routes-instantly-yield.trycloudflare.com
+    servername: arts-budapest-territories-removal.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: score-routes-instantly-yield.trycloudflare.com
+        Host: arts-budapest-territories-removal.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

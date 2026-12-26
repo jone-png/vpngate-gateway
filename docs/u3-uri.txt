@@ -1,1 +1,1 @@
-vless://927d89b8-1ded-4d3c-bab2-7a631483ca59@tuning-dial-quad-nevada.trycloudflare.com:443?encryption=none&security=tls&sni=tuning-dial-quad-nevada.trycloudflare.com&type=ws&host=tuning-dial-quad-nevada.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://678d7d1f-cfcd-4705-b91e-a021876faf84@fcc-used-bags-sun.trycloudflare.com:443?encryption=none&security=tls&sni=fcc-used-bags-sun.trycloudflare.com&type=ws&host=fcc-used-bags-sun.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

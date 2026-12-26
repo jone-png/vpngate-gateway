@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: tuning-dial-quad-nevada.trycloudflare.com
+    server: fcc-used-bags-sun.trycloudflare.com
     port: 443
-    uuid: 927d89b8-1ded-4d3c-bab2-7a631483ca59
+    uuid: 678d7d1f-cfcd-4705-b91e-a021876faf84
     network: ws
     tls: true
     udp: false
-    servername: tuning-dial-quad-nevada.trycloudflare.com
+    servername: fcc-used-bags-sun.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: tuning-dial-quad-nevada.trycloudflare.com
+        Host: fcc-used-bags-sun.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
