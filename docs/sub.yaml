@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: police-flash-below-handling.trycloudflare.com
+    server: wiki-media-resolved-texts.trycloudflare.com
     port: 443
-    uuid: d0736811-30bf-47d0-9291-af758dd5a508
+    uuid: 09b236cb-68b9-4574-abdf-320037b0a744
     network: ws
     tls: true
     udp: false
-    servername: police-flash-below-handling.trycloudflare.com
+    servername: wiki-media-resolved-texts.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: police-flash-below-handling.trycloudflare.com
+        Host: wiki-media-resolved-texts.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

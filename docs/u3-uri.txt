@@ -1,1 +1,1 @@
-vless://6c2d77e7-5a70-4b4a-a834-1d6ef3f6d120@affiliated-fioricet-onto-percentage.trycloudflare.com:443?encryption=none&security=tls&sni=affiliated-fioricet-onto-percentage.trycloudflare.com&type=ws&host=affiliated-fioricet-onto-percentage.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://5c5819f1-c3f2-4412-abc0-1da258a01454@silk-terms-candy-printed.trycloudflare.com:443?encryption=none&security=tls&sni=silk-terms-candy-printed.trycloudflare.com&type=ws&host=silk-terms-candy-printed.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

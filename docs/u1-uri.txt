@@ -1,1 +1,1 @@
-vless://d0736811-30bf-47d0-9291-af758dd5a508@police-flash-below-handling.trycloudflare.com:443?encryption=none&security=tls&sni=police-flash-below-handling.trycloudflare.com&type=ws&host=police-flash-below-handling.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://09b236cb-68b9-4574-abdf-320037b0a744@wiki-media-resolved-texts.trycloudflare.com:443?encryption=none&security=tls&sni=wiki-media-resolved-texts.trycloudflare.com&type=ws&host=wiki-media-resolved-texts.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

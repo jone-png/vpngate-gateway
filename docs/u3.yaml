@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: affiliated-fioricet-onto-percentage.trycloudflare.com
+    server: silk-terms-candy-printed.trycloudflare.com
     port: 443
-    uuid: 6c2d77e7-5a70-4b4a-a834-1d6ef3f6d120
+    uuid: 5c5819f1-c3f2-4412-abc0-1da258a01454
     network: ws
     tls: true
     udp: false
-    servername: affiliated-fioricet-onto-percentage.trycloudflare.com
+    servername: silk-terms-candy-printed.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: affiliated-fioricet-onto-percentage.trycloudflare.com
+        Host: silk-terms-candy-printed.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: quad-puzzles-glenn-intense.trycloudflare.com
+    server: funky-dans-borough-examined.trycloudflare.com
     port: 443
-    uuid: 376d7f41-99be-4845-ab0c-010698e2f344
+    uuid: 49928a8c-28e4-4a16-843b-2ebc9b82c97a
     network: ws
     tls: true
     udp: false
-    servername: quad-puzzles-glenn-intense.trycloudflare.com
+    servername: funky-dans-borough-examined.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: quad-puzzles-glenn-intense.trycloudflare.com
+        Host: funky-dans-borough-examined.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
