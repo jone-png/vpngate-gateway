@@ -1,1 +1,1 @@
-vless://792d236d-a025-469e-b4f9-c1550a854f24@teaches-que-suggestion-mixed.trycloudflare.com:443?encryption=none&security=tls&sni=teaches-que-suggestion-mixed.trycloudflare.com&type=ws&host=teaches-que-suggestion-mixed.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://925709ac-231a-4cec-91ce-3e96511c3d7b@freelance-although-taste-bio.trycloudflare.com:443?encryption=none&security=tls&sni=freelance-although-taste-bio.trycloudflare.com&type=ws&host=freelance-although-taste-bio.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

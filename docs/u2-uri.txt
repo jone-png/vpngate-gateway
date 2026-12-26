@@ -1,1 +1,1 @@
-vless://9ae195fd-f395-48e8-af62-5f97d1b02bfd@ftp-les-crossword-striking.trycloudflare.com:443?encryption=none&security=tls&sni=ftp-les-crossword-striking.trycloudflare.com&type=ws&host=ftp-les-crossword-striking.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://f05e9a8a-e53d-41de-9bc6-39f34ad6d1b7@favor-initial-chronicles-published.trycloudflare.com:443?encryption=none&security=tls&sni=favor-initial-chronicles-published.trycloudflare.com&type=ws&host=favor-initial-chronicles-published.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

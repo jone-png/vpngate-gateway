@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: teaches-que-suggestion-mixed.trycloudflare.com
+    server: freelance-although-taste-bio.trycloudflare.com
     port: 443
-    uuid: 792d236d-a025-469e-b4f9-c1550a854f24
+    uuid: 925709ac-231a-4cec-91ce-3e96511c3d7b
     network: ws
     tls: true
     udp: false
-    servername: teaches-que-suggestion-mixed.trycloudflare.com
+    servername: freelance-although-taste-bio.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: teaches-que-suggestion-mixed.trycloudflare.com
+        Host: freelance-although-taste-bio.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

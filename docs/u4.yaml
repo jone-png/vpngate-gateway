@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: cats-jesus-examinations-ware.trycloudflare.com
+    server: structures-parliament-particularly-led.trycloudflare.com
     port: 443
-    uuid: 0cb7b64f-51de-4ffe-bac1-b3b1ab559479
+    uuid: 47dcf4be-3159-4788-84f8-3b32994d28d3
     network: ws
     tls: true
     udp: false
-    servername: cats-jesus-examinations-ware.trycloudflare.com
+    servername: structures-parliament-particularly-led.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: cats-jesus-examinations-ware.trycloudflare.com
+        Host: structures-parliament-particularly-led.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

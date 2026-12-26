@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: ftp-les-crossword-striking.trycloudflare.com
+    server: favor-initial-chronicles-published.trycloudflare.com
     port: 443
-    uuid: 9ae195fd-f395-48e8-af62-5f97d1b02bfd
+    uuid: f05e9a8a-e53d-41de-9bc6-39f34ad6d1b7
     network: ws
     tls: true
     udp: false
-    servername: ftp-les-crossword-striking.trycloudflare.com
+    servername: favor-initial-chronicles-published.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: ftp-les-crossword-striking.trycloudflare.com
+        Host: favor-initial-chronicles-published.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
