@@ -1,1 +1,1 @@
-vless://04cc16c5-9c5b-4f05-9455-50b6e1a81394@griffin-stadium-objects-essay.trycloudflare.com:443?encryption=none&security=tls&sni=griffin-stadium-objects-essay.trycloudflare.com&type=ws&host=griffin-stadium-objects-essay.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://a5fccc92-a8b9-4c33-8ddb-38aa4a3ee123@dice-detected-marathon-highly.trycloudflare.com:443?encryption=none&security=tls&sni=dice-detected-marathon-highly.trycloudflare.com&type=ws&host=dice-detected-marathon-highly.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

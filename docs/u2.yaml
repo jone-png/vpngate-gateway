@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: ssl-players-ste-reality.trycloudflare.com
+    server: attacks-influenced-clearly-merger.trycloudflare.com
     port: 443
-    uuid: 9112553e-1105-47e9-a1ad-08c4b964251a
+    uuid: 240b630b-c64a-4ac4-ab35-a3f748e91202
     network: ws
     tls: true
     udp: false
-    servername: ssl-players-ste-reality.trycloudflare.com
+    servername: attacks-influenced-clearly-merger.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: ssl-players-ste-reality.trycloudflare.com
+        Host: attacks-influenced-clearly-merger.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

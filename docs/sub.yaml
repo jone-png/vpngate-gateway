@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: actions-packages-having-ppc.trycloudflare.com
+    server: breach-subscriber-motor-voluntary.trycloudflare.com
     port: 443
-    uuid: 53e54070-45b9-45f7-bb2b-4a29ccd88924
+    uuid: 1cc5607d-6a47-4691-8aca-13ebf005d342
     network: ws
     tls: true
     udp: false
-    servername: actions-packages-having-ppc.trycloudflare.com
+    servername: breach-subscriber-motor-voluntary.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: actions-packages-having-ppc.trycloudflare.com
+        Host: breach-subscriber-motor-voluntary.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

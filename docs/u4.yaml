@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: jar-derived-commission-martha.trycloudflare.com
+    server: despite-salary-speak-another.trycloudflare.com
     port: 443
-    uuid: 12606b67-28c8-4eee-9550-e5672f8a9f48
+    uuid: f5913516-683a-4510-ae99-bcef922bf4c3
     network: ws
     tls: true
     udp: false
-    servername: jar-derived-commission-martha.trycloudflare.com
+    servername: despite-salary-speak-another.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: jar-derived-commission-martha.trycloudflare.com
+        Host: despite-salary-speak-another.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: griffin-stadium-objects-essay.trycloudflare.com
+    server: dice-detected-marathon-highly.trycloudflare.com
     port: 443
-    uuid: 04cc16c5-9c5b-4f05-9455-50b6e1a81394
+    uuid: a5fccc92-a8b9-4c33-8ddb-38aa4a3ee123
     network: ws
     tls: true
     udp: false
-    servername: griffin-stadium-objects-essay.trycloudflare.com
+    servername: dice-detected-marathon-highly.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: griffin-stadium-objects-essay.trycloudflare.com
+        Host: dice-detected-marathon-highly.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

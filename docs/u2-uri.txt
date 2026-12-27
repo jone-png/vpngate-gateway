@@ -1,1 +1,1 @@
-vless://9112553e-1105-47e9-a1ad-08c4b964251a@ssl-players-ste-reality.trycloudflare.com:443?encryption=none&security=tls&sni=ssl-players-ste-reality.trycloudflare.com&type=ws&host=ssl-players-ste-reality.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://240b630b-c64a-4ac4-ab35-a3f748e91202@attacks-influenced-clearly-merger.trycloudflare.com:443?encryption=none&security=tls&sni=attacks-influenced-clearly-merger.trycloudflare.com&type=ws&host=attacks-influenced-clearly-merger.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

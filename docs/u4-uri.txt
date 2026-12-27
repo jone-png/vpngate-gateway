@@ -1,1 +1,1 @@
-vless://12606b67-28c8-4eee-9550-e5672f8a9f48@jar-derived-commission-martha.trycloudflare.com:443?encryption=none&security=tls&sni=jar-derived-commission-martha.trycloudflare.com&type=ws&host=jar-derived-commission-martha.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://f5913516-683a-4510-ae99-bcef922bf4c3@despite-salary-speak-another.trycloudflare.com:443?encryption=none&security=tls&sni=despite-salary-speak-another.trycloudflare.com&type=ws&host=despite-salary-speak-another.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

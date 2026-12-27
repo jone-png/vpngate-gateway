@@ -1,1 +1,1 @@
-vless://53e54070-45b9-45f7-bb2b-4a29ccd88924@actions-packages-having-ppc.trycloudflare.com:443?encryption=none&security=tls&sni=actions-packages-having-ppc.trycloudflare.com&type=ws&host=actions-packages-having-ppc.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://1cc5607d-6a47-4691-8aca-13ebf005d342@breach-subscriber-motor-voluntary.trycloudflare.com:443?encryption=none&security=tls&sni=breach-subscriber-motor-voluntary.trycloudflare.com&type=ws&host=breach-subscriber-motor-voluntary.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
