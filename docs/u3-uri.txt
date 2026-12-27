@@ -1,1 +1,1 @@
-vless://a5fccc92-a8b9-4c33-8ddb-38aa4a3ee123@dice-detected-marathon-highly.trycloudflare.com:443?encryption=none&security=tls&sni=dice-detected-marathon-highly.trycloudflare.com&type=ws&host=dice-detected-marathon-highly.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://bad7c2ab-18b9-4cf1-b98c-6cd7b864c53c@praise-seats-buf-blogging.trycloudflare.com:443?encryption=none&security=tls&sni=praise-seats-buf-blogging.trycloudflare.com&type=ws&host=praise-seats-buf-blogging.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

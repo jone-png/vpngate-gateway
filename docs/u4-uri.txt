@@ -1,1 +1,1 @@
-vless://f5913516-683a-4510-ae99-bcef922bf4c3@despite-salary-speak-another.trycloudflare.com:443?encryption=none&security=tls&sni=despite-salary-speak-another.trycloudflare.com&type=ws&host=despite-salary-speak-another.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://a14d8763-acc6-45e4-bab8-5328266ea3df@put-adapters-colon-textile.trycloudflare.com:443?encryption=none&security=tls&sni=put-adapters-colon-textile.trycloudflare.com&type=ws&host=put-adapters-colon-textile.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

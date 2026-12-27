@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: attacks-influenced-clearly-merger.trycloudflare.com
+    server: accordance-defensive-returning-seats.trycloudflare.com
     port: 443
-    uuid: 240b630b-c64a-4ac4-ab35-a3f748e91202
+    uuid: cd1995ad-48e0-4013-ab7b-61fd304901a7
     network: ws
     tls: true
     udp: false
-    servername: attacks-influenced-clearly-merger.trycloudflare.com
+    servername: accordance-defensive-returning-seats.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: attacks-influenced-clearly-merger.trycloudflare.com
+        Host: accordance-defensive-returning-seats.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

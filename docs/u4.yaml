@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: despite-salary-speak-another.trycloudflare.com
+    server: put-adapters-colon-textile.trycloudflare.com
     port: 443
-    uuid: f5913516-683a-4510-ae99-bcef922bf4c3
+    uuid: a14d8763-acc6-45e4-bab8-5328266ea3df
     network: ws
     tls: true
     udp: false
-    servername: despite-salary-speak-another.trycloudflare.com
+    servername: put-adapters-colon-textile.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: despite-salary-speak-another.trycloudflare.com
+        Host: put-adapters-colon-textile.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

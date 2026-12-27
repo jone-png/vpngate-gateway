@@ -1,1 +1,1 @@
-vless://1cc5607d-6a47-4691-8aca-13ebf005d342@breach-subscriber-motor-voluntary.trycloudflare.com:443?encryption=none&security=tls&sni=breach-subscriber-motor-voluntary.trycloudflare.com&type=ws&host=breach-subscriber-motor-voluntary.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://3318ec58-6369-435a-8428-4aadafb4bafa@shell-relaxation-example-con.trycloudflare.com:443?encryption=none&security=tls&sni=shell-relaxation-example-con.trycloudflare.com&type=ws&host=shell-relaxation-example-con.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
