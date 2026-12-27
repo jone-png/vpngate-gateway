@@ -1,1 +1,1 @@
-vless://a14d8763-acc6-45e4-bab8-5328266ea3df@put-adapters-colon-textile.trycloudflare.com:443?encryption=none&security=tls&sni=put-adapters-colon-textile.trycloudflare.com&type=ws&host=put-adapters-colon-textile.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://61aba4fc-d88d-4031-a889-cc1104b6b48f@measures-deployment-jim-mike.trycloudflare.com:443?encryption=none&security=tls&sni=measures-deployment-jim-mike.trycloudflare.com&type=ws&host=measures-deployment-jim-mike.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

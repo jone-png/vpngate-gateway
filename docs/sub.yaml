@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: shell-relaxation-example-con.trycloudflare.com
+    server: shape-openings-broad-rankings.trycloudflare.com
     port: 443
-    uuid: 3318ec58-6369-435a-8428-4aadafb4bafa
+    uuid: 7149b066-e01b-43c1-9d7e-49a9a3a6e5df
     network: ws
     tls: true
     udp: false
-    servername: shell-relaxation-example-con.trycloudflare.com
+    servername: shape-openings-broad-rankings.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: shell-relaxation-example-con.trycloudflare.com
+        Host: shape-openings-broad-rankings.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

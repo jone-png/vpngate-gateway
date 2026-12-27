@@ -1,1 +1,1 @@
-vless://cd1995ad-48e0-4013-ab7b-61fd304901a7@accordance-defensive-returning-seats.trycloudflare.com:443?encryption=none&security=tls&sni=accordance-defensive-returning-seats.trycloudflare.com&type=ws&host=accordance-defensive-returning-seats.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://4ff38aa3-72ce-4409-b5b3-282f703e6f1f@cleaning-suit-vacations-reef.trycloudflare.com:443?encryption=none&security=tls&sni=cleaning-suit-vacations-reef.trycloudflare.com&type=ws&host=cleaning-suit-vacations-reef.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

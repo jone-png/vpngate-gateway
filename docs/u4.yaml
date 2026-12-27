@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: put-adapters-colon-textile.trycloudflare.com
+    server: measures-deployment-jim-mike.trycloudflare.com
     port: 443
-    uuid: a14d8763-acc6-45e4-bab8-5328266ea3df
+    uuid: 61aba4fc-d88d-4031-a889-cc1104b6b48f
     network: ws
     tls: true
     udp: false
-    servername: put-adapters-colon-textile.trycloudflare.com
+    servername: measures-deployment-jim-mike.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: put-adapters-colon-textile.trycloudflare.com
+        Host: measures-deployment-jim-mike.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

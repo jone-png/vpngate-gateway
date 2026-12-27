@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: praise-seats-buf-blogging.trycloudflare.com
+    server: extraordinary-policies-enhancing-soup.trycloudflare.com
     port: 443
-    uuid: bad7c2ab-18b9-4cf1-b98c-6cd7b864c53c
+    uuid: f7e46668-2cd2-4698-89ae-1721b4fdd875
     network: ws
     tls: true
     udp: false
-    servername: praise-seats-buf-blogging.trycloudflare.com
+    servername: extraordinary-policies-enhancing-soup.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: praise-seats-buf-blogging.trycloudflare.com
+        Host: extraordinary-policies-enhancing-soup.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
