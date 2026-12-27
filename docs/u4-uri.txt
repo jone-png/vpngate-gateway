@@ -1,1 +1,1 @@
-vless://aa9c6554-1878-4197-ab8d-d40f20df8ac0@arts-budapest-territories-removal.trycloudflare.com:443?encryption=none&security=tls&sni=arts-budapest-territories-removal.trycloudflare.com&type=ws&host=arts-budapest-territories-removal.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://12606b67-28c8-4eee-9550-e5672f8a9f48@jar-derived-commission-martha.trycloudflare.com:443?encryption=none&security=tls&sni=jar-derived-commission-martha.trycloudflare.com&type=ws&host=jar-derived-commission-martha.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

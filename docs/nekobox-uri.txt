@@ -1,1 +1,1 @@
-vless://144fae55-47a3-4cde-a458-ce7da7ed79d2@adventure-wise-eric-gap.trycloudflare.com:443?encryption=none&security=tls&sni=adventure-wise-eric-gap.trycloudflare.com&type=ws&host=adventure-wise-eric-gap.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://53e54070-45b9-45f7-bb2b-4a29ccd88924@actions-packages-having-ppc.trycloudflare.com:443?encryption=none&security=tls&sni=actions-packages-having-ppc.trycloudflare.com&type=ws&host=actions-packages-having-ppc.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: testimonials-buyer-receives-gore.trycloudflare.com
+    server: ssl-players-ste-reality.trycloudflare.com
     port: 443
-    uuid: 6f377501-9051-4fc4-887b-63946820fa08
+    uuid: 9112553e-1105-47e9-a1ad-08c4b964251a
     network: ws
     tls: true
     udp: false
-    servername: testimonials-buyer-receives-gore.trycloudflare.com
+    servername: ssl-players-ste-reality.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: testimonials-buyer-receives-gore.trycloudflare.com
+        Host: ssl-players-ste-reality.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

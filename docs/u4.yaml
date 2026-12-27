@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: arts-budapest-territories-removal.trycloudflare.com
+    server: jar-derived-commission-martha.trycloudflare.com
     port: 443
-    uuid: aa9c6554-1878-4197-ab8d-d40f20df8ac0
+    uuid: 12606b67-28c8-4eee-9550-e5672f8a9f48
     network: ws
     tls: true
     udp: false
-    servername: arts-budapest-territories-removal.trycloudflare.com
+    servername: jar-derived-commission-martha.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: arts-budapest-territories-removal.trycloudflare.com
+        Host: jar-derived-commission-martha.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

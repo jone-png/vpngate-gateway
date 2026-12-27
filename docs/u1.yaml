@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: adventure-wise-eric-gap.trycloudflare.com
+    server: actions-packages-having-ppc.trycloudflare.com
     port: 443
-    uuid: 144fae55-47a3-4cde-a458-ce7da7ed79d2
+    uuid: 53e54070-45b9-45f7-bb2b-4a29ccd88924
     network: ws
     tls: true
     udp: false
-    servername: adventure-wise-eric-gap.trycloudflare.com
+    servername: actions-packages-having-ppc.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: adventure-wise-eric-gap.trycloudflare.com
+        Host: actions-packages-having-ppc.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

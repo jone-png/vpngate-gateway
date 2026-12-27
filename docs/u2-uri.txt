@@ -1,1 +1,1 @@
-vless://6f377501-9051-4fc4-887b-63946820fa08@testimonials-buyer-receives-gore.trycloudflare.com:443?encryption=none&security=tls&sni=testimonials-buyer-receives-gore.trycloudflare.com&type=ws&host=testimonials-buyer-receives-gore.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://9112553e-1105-47e9-a1ad-08c4b964251a@ssl-players-ste-reality.trycloudflare.com:443?encryption=none&security=tls&sni=ssl-players-ste-reality.trycloudflare.com&type=ws&host=ssl-players-ste-reality.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

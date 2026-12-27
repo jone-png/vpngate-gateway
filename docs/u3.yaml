@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: fcc-used-bags-sun.trycloudflare.com
+    server: griffin-stadium-objects-essay.trycloudflare.com
     port: 443
-    uuid: 678d7d1f-cfcd-4705-b91e-a021876faf84
+    uuid: 04cc16c5-9c5b-4f05-9455-50b6e1a81394
     network: ws
     tls: true
     udp: false
-    servername: fcc-used-bags-sun.trycloudflare.com
+    servername: griffin-stadium-objects-essay.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: fcc-used-bags-sun.trycloudflare.com
+        Host: griffin-stadium-objects-essay.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
