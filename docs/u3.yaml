@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: rose-breeds-forests-ease.trycloudflare.com
+    server: rubber-arabic-girlfriend-gazette.trycloudflare.com
     port: 443
-    uuid: 90b820e2-9cb7-449c-80be-840396640396
+    uuid: d6ba7fda-b7af-4286-93ff-a2e13b39f51a
     network: ws
     tls: true
     udp: false
-    servername: rose-breeds-forests-ease.trycloudflare.com
+    servername: rubber-arabic-girlfriend-gazette.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: rose-breeds-forests-ease.trycloudflare.com
+        Host: rubber-arabic-girlfriend-gazette.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

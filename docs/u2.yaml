@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: justice-fundamentals-necessarily-edited.trycloudflare.com
+    server: kentucky-herald-rehab-amended.trycloudflare.com
     port: 443
-    uuid: adbaa68b-fcf8-4115-a038-ccd0bf8b6efb
+    uuid: dac9e763-5306-411b-bf42-d0c40464dfa2
     network: ws
     tls: true
     udp: false
-    servername: justice-fundamentals-necessarily-edited.trycloudflare.com
+    servername: kentucky-herald-rehab-amended.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: justice-fundamentals-necessarily-edited.trycloudflare.com
+        Host: kentucky-herald-rehab-amended.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
