@@ -1,1 +1,1 @@
-vless://dac9e763-5306-411b-bf42-d0c40464dfa2@kentucky-herald-rehab-amended.trycloudflare.com:443?encryption=none&security=tls&sni=kentucky-herald-rehab-amended.trycloudflare.com&type=ws&host=kentucky-herald-rehab-amended.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://7bde10df-05bf-4b9a-be2f-fcfff5f34211@sunset-nato-comment-items.trycloudflare.com:443?encryption=none&security=tls&sni=sunset-nato-comment-items.trycloudflare.com&type=ws&host=sunset-nato-comment-items.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

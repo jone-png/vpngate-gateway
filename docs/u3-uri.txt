@@ -1,1 +1,1 @@
-vless://d6ba7fda-b7af-4286-93ff-a2e13b39f51a@rubber-arabic-girlfriend-gazette.trycloudflare.com:443?encryption=none&security=tls&sni=rubber-arabic-girlfriend-gazette.trycloudflare.com&type=ws&host=rubber-arabic-girlfriend-gazette.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://39c29746-c0b8-4c3b-af57-bb83f0aff893@happens-framed-contract-ordered.trycloudflare.com:443?encryption=none&security=tls&sni=happens-framed-contract-ordered.trycloudflare.com&type=ws&host=happens-framed-contract-ordered.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: earlier-editing-cricket-agenda.trycloudflare.com
+    server: tale-tucson-practices-bike.trycloudflare.com
     port: 443
-    uuid: c5fb1bb0-093e-400e-80c4-198c2985a447
+    uuid: 9a843903-d04e-4fb2-80c4-701874afacba
     network: ws
     tls: true
     udp: false
-    servername: earlier-editing-cricket-agenda.trycloudflare.com
+    servername: tale-tucson-practices-bike.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: earlier-editing-cricket-agenda.trycloudflare.com
+        Host: tale-tucson-practices-bike.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

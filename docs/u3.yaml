@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: rubber-arabic-girlfriend-gazette.trycloudflare.com
+    server: happens-framed-contract-ordered.trycloudflare.com
     port: 443
-    uuid: d6ba7fda-b7af-4286-93ff-a2e13b39f51a
+    uuid: 39c29746-c0b8-4c3b-af57-bb83f0aff893
     network: ws
     tls: true
     udp: false
-    servername: rubber-arabic-girlfriend-gazette.trycloudflare.com
+    servername: happens-framed-contract-ordered.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: rubber-arabic-girlfriend-gazette.trycloudflare.com
+        Host: happens-framed-contract-ordered.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -1,1 +1,1 @@
-vless://75fd08c2-5733-4181-b624-dd59b095351d@revision-voters-decrease-obviously.trycloudflare.com:443?encryption=none&security=tls&sni=revision-voters-decrease-obviously.trycloudflare.com&type=ws&host=revision-voters-decrease-obviously.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://210a92e0-5901-4e07-b934-d8828577eaee@last-camera-browsing-farmers.trycloudflare.com:443?encryption=none&security=tls&sni=last-camera-browsing-farmers.trycloudflare.com&type=ws&host=last-camera-browsing-farmers.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

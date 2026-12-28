@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: revision-voters-decrease-obviously.trycloudflare.com
+    server: last-camera-browsing-farmers.trycloudflare.com
     port: 443
-    uuid: 75fd08c2-5733-4181-b624-dd59b095351d
+    uuid: 210a92e0-5901-4e07-b934-d8828577eaee
     network: ws
     tls: true
     udp: false
-    servername: revision-voters-decrease-obviously.trycloudflare.com
+    servername: last-camera-browsing-farmers.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: revision-voters-decrease-obviously.trycloudflare.com
+        Host: last-camera-browsing-farmers.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
