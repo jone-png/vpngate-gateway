@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: shape-openings-broad-rankings.trycloudflare.com
+    server: lately-sites-core-happen.trycloudflare.com
     port: 443
-    uuid: 7149b066-e01b-43c1-9d7e-49a9a3a6e5df
+    uuid: 98f3909a-6758-4b4a-97a5-c8b5bdc8972a
     network: ws
     tls: true
     udp: false
-    servername: shape-openings-broad-rankings.trycloudflare.com
+    servername: lately-sites-core-happen.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: shape-openings-broad-rankings.trycloudflare.com
+        Host: lately-sites-core-happen.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

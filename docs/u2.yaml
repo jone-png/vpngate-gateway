@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: cleaning-suit-vacations-reef.trycloudflare.com
+    server: justice-fundamentals-necessarily-edited.trycloudflare.com
     port: 443
-    uuid: 4ff38aa3-72ce-4409-b5b3-282f703e6f1f
+    uuid: adbaa68b-fcf8-4115-a038-ccd0bf8b6efb
     network: ws
     tls: true
     udp: false
-    servername: cleaning-suit-vacations-reef.trycloudflare.com
+    servername: justice-fundamentals-necessarily-edited.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: cleaning-suit-vacations-reef.trycloudflare.com
+        Host: justice-fundamentals-necessarily-edited.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

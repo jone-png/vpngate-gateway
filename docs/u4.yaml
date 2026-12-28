@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: measures-deployment-jim-mike.trycloudflare.com
+    server: update-physicians-rick-stopping.trycloudflare.com
     port: 443
-    uuid: 61aba4fc-d88d-4031-a889-cc1104b6b48f
+    uuid: 0b487452-5c40-4c1f-979d-4f71f48c66e0
     network: ws
     tls: true
     udp: false
-    servername: measures-deployment-jim-mike.trycloudflare.com
+    servername: update-physicians-rick-stopping.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: measures-deployment-jim-mike.trycloudflare.com
+        Host: update-physicians-rick-stopping.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

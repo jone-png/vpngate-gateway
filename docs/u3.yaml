@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: extraordinary-policies-enhancing-soup.trycloudflare.com
+    server: rose-breeds-forests-ease.trycloudflare.com
     port: 443
-    uuid: f7e46668-2cd2-4698-89ae-1721b4fdd875
+    uuid: 90b820e2-9cb7-449c-80be-840396640396
     network: ws
     tls: true
     udp: false
-    servername: extraordinary-policies-enhancing-soup.trycloudflare.com
+    servername: rose-breeds-forests-ease.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: extraordinary-policies-enhancing-soup.trycloudflare.com
+        Host: rose-breeds-forests-ease.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -1,1 +1,1 @@
-vless://f7e46668-2cd2-4698-89ae-1721b4fdd875@extraordinary-policies-enhancing-soup.trycloudflare.com:443?encryption=none&security=tls&sni=extraordinary-policies-enhancing-soup.trycloudflare.com&type=ws&host=extraordinary-policies-enhancing-soup.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://90b820e2-9cb7-449c-80be-840396640396@rose-breeds-forests-ease.trycloudflare.com:443?encryption=none&security=tls&sni=rose-breeds-forests-ease.trycloudflare.com&type=ws&host=rose-breeds-forests-ease.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
