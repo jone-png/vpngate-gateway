@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: shoes-documents-checked-syndication.trycloudflare.com
+    server: seeing-flexibility-customers-license.trycloudflare.com
     port: 443
-    uuid: 96541d5e-b4f1-408f-8429-cd2945f73e46
+    uuid: ecf50f81-ab5e-45e3-aea1-40450d16bf63
     network: ws
     tls: true
     udp: false
-    servername: shoes-documents-checked-syndication.trycloudflare.com
+    servername: seeing-flexibility-customers-license.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: shoes-documents-checked-syndication.trycloudflare.com
+        Host: seeing-flexibility-customers-license.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

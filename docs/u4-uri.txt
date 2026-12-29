@@ -1,1 +1,1 @@
-vless://6fcfae0a-cbcd-440c-b02f-92d3f6feccb2@quizzes-patient-variables-prairie.trycloudflare.com:443?encryption=none&security=tls&sni=quizzes-patient-variables-prairie.trycloudflare.com&type=ws&host=quizzes-patient-variables-prairie.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://5db967f7-724a-48a9-9332-e14eeb6a92f7@opened-scan-departure-neon.trycloudflare.com:443?encryption=none&security=tls&sni=opened-scan-departure-neon.trycloudflare.com&type=ws&host=opened-scan-departure-neon.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

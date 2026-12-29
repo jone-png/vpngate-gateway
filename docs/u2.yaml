@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: conditional-valve-monroe-term.trycloudflare.com
+    server: dressed-mutual-nuclear-gps.trycloudflare.com
     port: 443
-    uuid: 12c86265-4cb4-4e6b-a778-ade4276dc407
+    uuid: 5ea0f8ff-a7b7-4d96-bfe6-32fa0a7feb2f
     network: ws
     tls: true
     udp: false
-    servername: conditional-valve-monroe-term.trycloudflare.com
+    servername: dressed-mutual-nuclear-gps.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: conditional-valve-monroe-term.trycloudflare.com
+        Host: dressed-mutual-nuclear-gps.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

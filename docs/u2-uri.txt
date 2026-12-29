@@ -1,1 +1,1 @@
-vless://12c86265-4cb4-4e6b-a778-ade4276dc407@conditional-valve-monroe-term.trycloudflare.com:443?encryption=none&security=tls&sni=conditional-valve-monroe-term.trycloudflare.com&type=ws&host=conditional-valve-monroe-term.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://5ea0f8ff-a7b7-4d96-bfe6-32fa0a7feb2f@dressed-mutual-nuclear-gps.trycloudflare.com:443?encryption=none&security=tls&sni=dressed-mutual-nuclear-gps.trycloudflare.com&type=ws&host=dressed-mutual-nuclear-gps.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

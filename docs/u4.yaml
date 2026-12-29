@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: quizzes-patient-variables-prairie.trycloudflare.com
+    server: opened-scan-departure-neon.trycloudflare.com
     port: 443
-    uuid: 6fcfae0a-cbcd-440c-b02f-92d3f6feccb2
+    uuid: 5db967f7-724a-48a9-9332-e14eeb6a92f7
     network: ws
     tls: true
     udp: false
-    servername: quizzes-patient-variables-prairie.trycloudflare.com
+    servername: opened-scan-departure-neon.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: quizzes-patient-variables-prairie.trycloudflare.com
+        Host: opened-scan-departure-neon.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

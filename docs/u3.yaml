@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: lifetime-knows-treating-concern.trycloudflare.com
+    server: visitor-interventions-entertainment-ping.trycloudflare.com
     port: 443
-    uuid: 0445828a-5730-4a59-a6c5-75870ae4f4f9
+    uuid: 8d527afc-cf3a-4f05-a8d2-60dc84527783
     network: ws
     tls: true
     udp: false
-    servername: lifetime-knows-treating-concern.trycloudflare.com
+    servername: visitor-interventions-entertainment-ping.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: lifetime-knows-treating-concern.trycloudflare.com
+        Host: visitor-interventions-entertainment-ping.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
