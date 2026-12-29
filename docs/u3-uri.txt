@@ -1,1 +1,1 @@
-vless://e0d98e71-53b2-4456-b59f-199d1b32e69c@fifth-yield-door-cheap.trycloudflare.com:443?encryption=none&security=tls&sni=fifth-yield-door-cheap.trycloudflare.com&type=ws&host=fifth-yield-door-cheap.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://0784470c-73b1-44d9-9b89-6d507a8272bc@special-conversation-charging-headers.trycloudflare.com:443?encryption=none&security=tls&sni=special-conversation-charging-headers.trycloudflare.com&type=ws&host=special-conversation-charging-headers.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

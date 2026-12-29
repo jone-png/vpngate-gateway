@@ -1,1 +1,1 @@
-vless://b4769bc3-d4c2-4b1d-bead-11d43bfd433d@lists-fix-divx-surplus.trycloudflare.com:443?encryption=none&security=tls&sni=lists-fix-divx-surplus.trycloudflare.com&type=ws&host=lists-fix-divx-surplus.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://67335213-e540-45cd-9f28-5016786a9e36@climbing-space-involvement-decreased.trycloudflare.com:443?encryption=none&security=tls&sni=climbing-space-involvement-decreased.trycloudflare.com&type=ws&host=climbing-space-involvement-decreased.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

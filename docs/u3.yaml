@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: fifth-yield-door-cheap.trycloudflare.com
+    server: special-conversation-charging-headers.trycloudflare.com
     port: 443
-    uuid: e0d98e71-53b2-4456-b59f-199d1b32e69c
+    uuid: 0784470c-73b1-44d9-9b89-6d507a8272bc
     network: ws
     tls: true
     udp: false
-    servername: fifth-yield-door-cheap.trycloudflare.com
+    servername: special-conversation-charging-headers.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: fifth-yield-door-cheap.trycloudflare.com
+        Host: special-conversation-charging-headers.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

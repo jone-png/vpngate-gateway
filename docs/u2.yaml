@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: beast-bold-exploring-courses.trycloudflare.com
+    server: graph-nick-minor-ian.trycloudflare.com
     port: 443
-    uuid: 830b52bd-fb4d-4f2f-bbbc-b19681e2cc5c
+    uuid: 82678210-a22b-473b-b001-40c8330ada31
     network: ws
     tls: true
     udp: false
-    servername: beast-bold-exploring-courses.trycloudflare.com
+    servername: graph-nick-minor-ian.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: beast-bold-exploring-courses.trycloudflare.com
+        Host: graph-nick-minor-ian.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

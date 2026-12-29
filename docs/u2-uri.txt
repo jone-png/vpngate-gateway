@@ -1,1 +1,1 @@
-vless://830b52bd-fb4d-4f2f-bbbc-b19681e2cc5c@beast-bold-exploring-courses.trycloudflare.com:443?encryption=none&security=tls&sni=beast-bold-exploring-courses.trycloudflare.com&type=ws&host=beast-bold-exploring-courses.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://82678210-a22b-473b-b001-40c8330ada31@graph-nick-minor-ian.trycloudflare.com:443?encryption=none&security=tls&sni=graph-nick-minor-ian.trycloudflare.com&type=ws&host=graph-nick-minor-ian.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
