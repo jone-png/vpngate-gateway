@@ -1,1 +1,1 @@
-vless://9a843903-d04e-4fb2-80c4-701874afacba@tale-tucson-practices-bike.trycloudflare.com:443?encryption=none&security=tls&sni=tale-tucson-practices-bike.trycloudflare.com&type=ws&host=tale-tucson-practices-bike.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://939c8bd0-b8ab-4666-8eb8-dcfaa205edbd@function-illustration-chorus-link.trycloudflare.com:443?encryption=none&security=tls&sni=function-illustration-chorus-link.trycloudflare.com&type=ws&host=function-illustration-chorus-link.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

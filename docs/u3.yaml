@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: happens-framed-contract-ordered.trycloudflare.com
+    server: fifth-yield-door-cheap.trycloudflare.com
     port: 443
-    uuid: 39c29746-c0b8-4c3b-af57-bb83f0aff893
+    uuid: e0d98e71-53b2-4456-b59f-199d1b32e69c
     network: ws
     tls: true
     udp: false
-    servername: happens-framed-contract-ordered.trycloudflare.com
+    servername: fifth-yield-door-cheap.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: happens-framed-contract-ordered.trycloudflare.com
+        Host: fifth-yield-door-cheap.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

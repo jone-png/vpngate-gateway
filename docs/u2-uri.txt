@@ -1,1 +1,1 @@
-vless://7bde10df-05bf-4b9a-be2f-fcfff5f34211@sunset-nato-comment-items.trycloudflare.com:443?encryption=none&security=tls&sni=sunset-nato-comment-items.trycloudflare.com&type=ws&host=sunset-nato-comment-items.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://830b52bd-fb4d-4f2f-bbbc-b19681e2cc5c@beast-bold-exploring-courses.trycloudflare.com:443?encryption=none&security=tls&sni=beast-bold-exploring-courses.trycloudflare.com&type=ws&host=beast-bold-exploring-courses.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

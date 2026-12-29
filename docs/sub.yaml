@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: tale-tucson-practices-bike.trycloudflare.com
+    server: function-illustration-chorus-link.trycloudflare.com
     port: 443
-    uuid: 9a843903-d04e-4fb2-80c4-701874afacba
+    uuid: 939c8bd0-b8ab-4666-8eb8-dcfaa205edbd
     network: ws
     tls: true
     udp: false
-    servername: tale-tucson-practices-bike.trycloudflare.com
+    servername: function-illustration-chorus-link.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: tale-tucson-practices-bike.trycloudflare.com
+        Host: function-illustration-chorus-link.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: sunset-nato-comment-items.trycloudflare.com
+    server: beast-bold-exploring-courses.trycloudflare.com
     port: 443
-    uuid: 7bde10df-05bf-4b9a-be2f-fcfff5f34211
+    uuid: 830b52bd-fb4d-4f2f-bbbc-b19681e2cc5c
     network: ws
     tls: true
     udp: false
-    servername: sunset-nato-comment-items.trycloudflare.com
+    servername: beast-bold-exploring-courses.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: sunset-nato-comment-items.trycloudflare.com
+        Host: beast-bold-exploring-courses.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

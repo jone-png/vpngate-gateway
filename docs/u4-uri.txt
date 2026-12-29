@@ -1,1 +1,1 @@
-vless://210a92e0-5901-4e07-b934-d8828577eaee@last-camera-browsing-farmers.trycloudflare.com:443?encryption=none&security=tls&sni=last-camera-browsing-farmers.trycloudflare.com&type=ws&host=last-camera-browsing-farmers.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://b4769bc3-d4c2-4b1d-bead-11d43bfd433d@lists-fix-divx-surplus.trycloudflare.com:443?encryption=none&security=tls&sni=lists-fix-divx-surplus.trycloudflare.com&type=ws&host=lists-fix-divx-surplus.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

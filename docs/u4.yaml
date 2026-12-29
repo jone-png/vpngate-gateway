@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: last-camera-browsing-farmers.trycloudflare.com
+    server: lists-fix-divx-surplus.trycloudflare.com
     port: 443
-    uuid: 210a92e0-5901-4e07-b934-d8828577eaee
+    uuid: b4769bc3-d4c2-4b1d-bead-11d43bfd433d
     network: ws
     tls: true
     udp: false
-    servername: last-camera-browsing-farmers.trycloudflare.com
+    servername: lists-fix-divx-surplus.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: last-camera-browsing-farmers.trycloudflare.com
+        Host: lists-fix-divx-surplus.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

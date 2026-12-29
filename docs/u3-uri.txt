@@ -1,1 +1,1 @@
-vless://39c29746-c0b8-4c3b-af57-bb83f0aff893@happens-framed-contract-ordered.trycloudflare.com:443?encryption=none&security=tls&sni=happens-framed-contract-ordered.trycloudflare.com&type=ws&host=happens-framed-contract-ordered.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://e0d98e71-53b2-4456-b59f-199d1b32e69c@fifth-yield-door-cheap.trycloudflare.com:443?encryption=none&security=tls&sni=fifth-yield-door-cheap.trycloudflare.com&type=ws&host=fifth-yield-door-cheap.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
