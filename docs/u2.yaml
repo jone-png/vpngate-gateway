@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: graph-nick-minor-ian.trycloudflare.com
+    server: conditional-valve-monroe-term.trycloudflare.com
     port: 443
-    uuid: 82678210-a22b-473b-b001-40c8330ada31
+    uuid: 12c86265-4cb4-4e6b-a778-ade4276dc407
     network: ws
     tls: true
     udp: false
-    servername: graph-nick-minor-ian.trycloudflare.com
+    servername: conditional-valve-monroe-term.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: graph-nick-minor-ian.trycloudflare.com
+        Host: conditional-valve-monroe-term.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: satisfaction-hiv-practitioners-margaret.trycloudflare.com
+    server: shoes-documents-checked-syndication.trycloudflare.com
     port: 443
-    uuid: c07691c8-576c-4773-9ca5-9f7101a12d37
+    uuid: 96541d5e-b4f1-408f-8429-cd2945f73e46
     network: ws
     tls: true
     udp: false
-    servername: satisfaction-hiv-practitioners-margaret.trycloudflare.com
+    servername: shoes-documents-checked-syndication.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: satisfaction-hiv-practitioners-margaret.trycloudflare.com
+        Host: shoes-documents-checked-syndication.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

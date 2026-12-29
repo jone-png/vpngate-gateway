@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: climbing-space-involvement-decreased.trycloudflare.com
+    server: quizzes-patient-variables-prairie.trycloudflare.com
     port: 443
-    uuid: 67335213-e540-45cd-9f28-5016786a9e36
+    uuid: 6fcfae0a-cbcd-440c-b02f-92d3f6feccb2
     network: ws
     tls: true
     udp: false
-    servername: climbing-space-involvement-decreased.trycloudflare.com
+    servername: quizzes-patient-variables-prairie.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: climbing-space-involvement-decreased.trycloudflare.com
+        Host: quizzes-patient-variables-prairie.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
