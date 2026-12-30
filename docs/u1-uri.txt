@@ -1,1 +1,1 @@
-vless://6151cf81-abcf-4d70-99b2-8a1bd8edb7e5@male-butter-mothers-massive.trycloudflare.com:443?encryption=none&security=tls&sni=male-butter-mothers-massive.trycloudflare.com&type=ws&host=male-butter-mothers-massive.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://615b2a4e-2b22-43d9-b0c8-bb727b35815f@formerly-interracial-secrets-searched.trycloudflare.com:443?encryption=none&security=tls&sni=formerly-interracial-secrets-searched.trycloudflare.com&type=ws&host=formerly-interracial-secrets-searched.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

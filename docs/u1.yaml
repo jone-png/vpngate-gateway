@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: male-butter-mothers-massive.trycloudflare.com
+    server: formerly-interracial-secrets-searched.trycloudflare.com
     port: 443
-    uuid: 6151cf81-abcf-4d70-99b2-8a1bd8edb7e5
+    uuid: 615b2a4e-2b22-43d9-b0c8-bb727b35815f
     network: ws
     tls: true
     udp: false
-    servername: male-butter-mothers-massive.trycloudflare.com
+    servername: formerly-interracial-secrets-searched.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: male-butter-mothers-massive.trycloudflare.com
+        Host: formerly-interracial-secrets-searched.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

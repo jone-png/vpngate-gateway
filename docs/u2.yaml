@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: thomas-bits-dare-foundation.trycloudflare.com
+    server: stores-dictionary-beans-cancer.trycloudflare.com
     port: 443
-    uuid: e241bb21-73ef-47ac-8044-e6f3e69668c2
+    uuid: 96c7b67a-8f53-4dc9-96d9-dbde682496bf
     network: ws
     tls: true
     udp: false
-    servername: thomas-bits-dare-foundation.trycloudflare.com
+    servername: stores-dictionary-beans-cancer.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: thomas-bits-dare-foundation.trycloudflare.com
+        Host: stores-dictionary-beans-cancer.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

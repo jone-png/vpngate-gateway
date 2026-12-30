@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: bracelets-dynamic-atlas-intermediate.trycloudflare.com
+    server: parents-skin-timer-till.trycloudflare.com
     port: 443
-    uuid: a96e22d4-aedc-4e4a-b9ea-090320db1f4b
+    uuid: 5b5c274c-d741-48d4-8f13-2ca80b773590
     network: ws
     tls: true
     udp: false
-    servername: bracelets-dynamic-atlas-intermediate.trycloudflare.com
+    servername: parents-skin-timer-till.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: bracelets-dynamic-atlas-intermediate.trycloudflare.com
+        Host: parents-skin-timer-till.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

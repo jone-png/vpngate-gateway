@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: probably-gaps-encouraged-exams.trycloudflare.com
+    server: local-pursue-baskets-nam.trycloudflare.com
     port: 443
-    uuid: 57b7f5b7-8e1a-4eeb-a1ec-23c8133a0ccd
+    uuid: 0284cd46-2bb3-4a5c-8648-8fc5ba9590ac
     network: ws
     tls: true
     udp: false
-    servername: probably-gaps-encouraged-exams.trycloudflare.com
+    servername: local-pursue-baskets-nam.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: probably-gaps-encouraged-exams.trycloudflare.com
+        Host: local-pursue-baskets-nam.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

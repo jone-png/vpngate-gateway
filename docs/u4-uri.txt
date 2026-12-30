@@ -1,1 +1,1 @@
-vless://57b7f5b7-8e1a-4eeb-a1ec-23c8133a0ccd@probably-gaps-encouraged-exams.trycloudflare.com:443?encryption=none&security=tls&sni=probably-gaps-encouraged-exams.trycloudflare.com&type=ws&host=probably-gaps-encouraged-exams.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://0284cd46-2bb3-4a5c-8648-8fc5ba9590ac@local-pursue-baskets-nam.trycloudflare.com:443?encryption=none&security=tls&sni=local-pursue-baskets-nam.trycloudflare.com&type=ws&host=local-pursue-baskets-nam.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

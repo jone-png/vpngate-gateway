@@ -1,1 +1,1 @@
-vless://e241bb21-73ef-47ac-8044-e6f3e69668c2@thomas-bits-dare-foundation.trycloudflare.com:443?encryption=none&security=tls&sni=thomas-bits-dare-foundation.trycloudflare.com&type=ws&host=thomas-bits-dare-foundation.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://96c7b67a-8f53-4dc9-96d9-dbde682496bf@stores-dictionary-beans-cancer.trycloudflare.com:443?encryption=none&security=tls&sni=stores-dictionary-beans-cancer.trycloudflare.com&type=ws&host=stores-dictionary-beans-cancer.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
