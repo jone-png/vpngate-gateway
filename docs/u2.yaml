@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: stores-dictionary-beans-cancer.trycloudflare.com
+    server: juan-latitude-homework-legend.trycloudflare.com
     port: 443
-    uuid: 96c7b67a-8f53-4dc9-96d9-dbde682496bf
+    uuid: bb931663-413e-48f8-aefb-7e3718781f62
     network: ws
     tls: true
     udp: false
-    servername: stores-dictionary-beans-cancer.trycloudflare.com
+    servername: juan-latitude-homework-legend.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: stores-dictionary-beans-cancer.trycloudflare.com
+        Host: juan-latitude-homework-legend.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

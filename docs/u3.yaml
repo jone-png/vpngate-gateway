@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: parents-skin-timer-till.trycloudflare.com
+    server: recruitment-broken-deadline-element.trycloudflare.com
     port: 443
-    uuid: 5b5c274c-d741-48d4-8f13-2ca80b773590
+    uuid: 33a897c8-6465-40b4-976f-8726f16a30a0
     network: ws
     tls: true
     udp: false
-    servername: parents-skin-timer-till.trycloudflare.com
+    servername: recruitment-broken-deadline-element.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: parents-skin-timer-till.trycloudflare.com
+        Host: recruitment-broken-deadline-element.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

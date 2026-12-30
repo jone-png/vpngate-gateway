@@ -1,1 +1,1 @@
-vless://96c7b67a-8f53-4dc9-96d9-dbde682496bf@stores-dictionary-beans-cancer.trycloudflare.com:443?encryption=none&security=tls&sni=stores-dictionary-beans-cancer.trycloudflare.com&type=ws&host=stores-dictionary-beans-cancer.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://bb931663-413e-48f8-aefb-7e3718781f62@juan-latitude-homework-legend.trycloudflare.com:443?encryption=none&security=tls&sni=juan-latitude-homework-legend.trycloudflare.com&type=ws&host=juan-latitude-homework-legend.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

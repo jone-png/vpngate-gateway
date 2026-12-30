@@ -1,1 +1,1 @@
-vless://0284cd46-2bb3-4a5c-8648-8fc5ba9590ac@local-pursue-baskets-nam.trycloudflare.com:443?encryption=none&security=tls&sni=local-pursue-baskets-nam.trycloudflare.com&type=ws&host=local-pursue-baskets-nam.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://27cde4c5-f3e0-41d5-b98d-7160f52a3439@mothers-brick-champions-resistance.trycloudflare.com:443?encryption=none&security=tls&sni=mothers-brick-champions-resistance.trycloudflare.com&type=ws&host=mothers-brick-champions-resistance.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

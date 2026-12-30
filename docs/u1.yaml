@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: formerly-interracial-secrets-searched.trycloudflare.com
+    server: authorized-preferred-organizing-applicants.trycloudflare.com
     port: 443
-    uuid: 615b2a4e-2b22-43d9-b0c8-bb727b35815f
+    uuid: 96cce377-7f8e-4e17-b083-5afc432fabc2
     network: ws
     tls: true
     udp: false
-    servername: formerly-interracial-secrets-searched.trycloudflare.com
+    servername: authorized-preferred-organizing-applicants.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: formerly-interracial-secrets-searched.trycloudflare.com
+        Host: authorized-preferred-organizing-applicants.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

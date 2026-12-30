@@ -1,1 +1,1 @@
-vless://5b5c274c-d741-48d4-8f13-2ca80b773590@parents-skin-timer-till.trycloudflare.com:443?encryption=none&security=tls&sni=parents-skin-timer-till.trycloudflare.com&type=ws&host=parents-skin-timer-till.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://33a897c8-6465-40b4-976f-8726f16a30a0@recruitment-broken-deadline-element.trycloudflare.com:443?encryption=none&security=tls&sni=recruitment-broken-deadline-element.trycloudflare.com&type=ws&host=recruitment-broken-deadline-element.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
