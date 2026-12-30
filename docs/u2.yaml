@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: dressed-mutual-nuclear-gps.trycloudflare.com
+    server: thomas-bits-dare-foundation.trycloudflare.com
     port: 443
-    uuid: 5ea0f8ff-a7b7-4d96-bfe6-32fa0a7feb2f
+    uuid: e241bb21-73ef-47ac-8044-e6f3e69668c2
     network: ws
     tls: true
     udp: false
-    servername: dressed-mutual-nuclear-gps.trycloudflare.com
+    servername: thomas-bits-dare-foundation.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: dressed-mutual-nuclear-gps.trycloudflare.com
+        Host: thomas-bits-dare-foundation.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

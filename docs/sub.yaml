@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: seeing-flexibility-customers-license.trycloudflare.com
+    server: male-butter-mothers-massive.trycloudflare.com
     port: 443
-    uuid: ecf50f81-ab5e-45e3-aea1-40450d16bf63
+    uuid: 6151cf81-abcf-4d70-99b2-8a1bd8edb7e5
     network: ws
     tls: true
     udp: false
-    servername: seeing-flexibility-customers-license.trycloudflare.com
+    servername: male-butter-mothers-massive.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: seeing-flexibility-customers-license.trycloudflare.com
+        Host: male-butter-mothers-massive.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
