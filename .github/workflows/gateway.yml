@@ -108,7 +108,7 @@ jobs:
             echo $! >> /tmp/cf.pids
             H=""
             for i in $(seq 1 45); do
-              H=$(grep -oE 'https://[a-z0-9-]+\.trycloudflare\.com' "/tmp/cf-$idx.log" | head -1 | cut -d/ -f3 || true)
+              H=$(grep -oE 'https://[a-z0-9.-]+\.trycloudflare\.com' "/tmp/cf-$idx.log" | head -1 | cut -d/ -f3 || true)
               [ -n "$H" ] && break
               sleep 2
             done
