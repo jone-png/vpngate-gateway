@@ -1,1 +1,1 @@
-vless://bb931663-413e-48f8-aefb-7e3718781f62@juan-latitude-homework-legend.trycloudflare.com:443?encryption=none&security=tls&sni=juan-latitude-homework-legend.trycloudflare.com&type=ws&host=juan-latitude-homework-legend.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://0b0cac6d-388e-4162-b95e-f7f0236db92e@equality-tons-mediterranean-francis.trycloudflare.com:443?encryption=none&security=tls&sni=equality-tons-mediterranean-francis.trycloudflare.com&type=ws&host=equality-tons-mediterranean-francis.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

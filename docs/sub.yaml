@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: authorized-preferred-organizing-applicants.trycloudflare.com
+    server: radios-loc-queries-load.trycloudflare.com
     port: 443
-    uuid: 96cce377-7f8e-4e17-b083-5afc432fabc2
+    uuid: 67540dba-e5a4-4172-89f1-d5c4115da499
     network: ws
     tls: true
     udp: false
-    servername: authorized-preferred-organizing-applicants.trycloudflare.com
+    servername: radios-loc-queries-load.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: authorized-preferred-organizing-applicants.trycloudflare.com
+        Host: radios-loc-queries-load.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

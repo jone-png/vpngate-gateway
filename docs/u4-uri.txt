@@ -1,1 +1,1 @@
-vless://27cde4c5-f3e0-41d5-b98d-7160f52a3439@mothers-brick-champions-resistance.trycloudflare.com:443?encryption=none&security=tls&sni=mothers-brick-champions-resistance.trycloudflare.com&type=ws&host=mothers-brick-champions-resistance.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://1482bfc4-03f8-44bd-a559-d6e9ba8f8c3b@off-arcade-perth-framing.trycloudflare.com:443?encryption=none&security=tls&sni=off-arcade-perth-framing.trycloudflare.com&type=ws&host=off-arcade-perth-framing.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

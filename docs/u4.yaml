@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: mothers-brick-champions-resistance.trycloudflare.com
+    server: off-arcade-perth-framing.trycloudflare.com
     port: 443
-    uuid: 27cde4c5-f3e0-41d5-b98d-7160f52a3439
+    uuid: 1482bfc4-03f8-44bd-a559-d6e9ba8f8c3b
     network: ws
     tls: true
     udp: false
-    servername: mothers-brick-champions-resistance.trycloudflare.com
+    servername: off-arcade-perth-framing.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: mothers-brick-champions-resistance.trycloudflare.com
+        Host: off-arcade-perth-framing.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
