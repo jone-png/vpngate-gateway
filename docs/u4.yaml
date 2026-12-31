@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: calculators-exhaust-designing-tremendous.trycloudflare.com
+    server: dozens-accuracy-focuses-pmc.trycloudflare.com
     port: 443
-    uuid: 1d329200-548b-4d5e-9926-679668c23718
+    uuid: 40e1e652-8274-48ad-8203-6c4b79ea84a8
     network: ws
     tls: true
     udp: false
-    servername: calculators-exhaust-designing-tremendous.trycloudflare.com
+    servername: dozens-accuracy-focuses-pmc.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: calculators-exhaust-designing-tremendous.trycloudflare.com
+        Host: dozens-accuracy-focuses-pmc.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: timing-hollow-ensure-stylish.trycloudflare.com
+    server: clocks-survey-infections-abu.trycloudflare.com
     port: 443
-    uuid: 04450ce7-e1de-4455-b952-24d89658fc66
+    uuid: 0df35c03-fb03-4965-9b89-69803b23bc6b
     network: ws
     tls: true
     udp: false
-    servername: timing-hollow-ensure-stylish.trycloudflare.com
+    servername: clocks-survey-infections-abu.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: timing-hollow-ensure-stylish.trycloudflare.com
+        Host: clocks-survey-infections-abu.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

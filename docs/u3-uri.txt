@@ -1,1 +1,1 @@
-vless://04450ce7-e1de-4455-b952-24d89658fc66@timing-hollow-ensure-stylish.trycloudflare.com:443?encryption=none&security=tls&sni=timing-hollow-ensure-stylish.trycloudflare.com&type=ws&host=timing-hollow-ensure-stylish.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://0df35c03-fb03-4965-9b89-69803b23bc6b@clocks-survey-infections-abu.trycloudflare.com:443?encryption=none&security=tls&sni=clocks-survey-infections-abu.trycloudflare.com&type=ws&host=clocks-survey-infections-abu.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
