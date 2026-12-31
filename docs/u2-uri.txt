@@ -1,1 +1,1 @@
-vless://3e00e696-809e-4db5-8948-8f9f41daf495@treatments-saw-consumers-moral.trycloudflare.com:443?encryption=none&security=tls&sni=treatments-saw-consumers-moral.trycloudflare.com&type=ws&host=treatments-saw-consumers-moral.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://9c3cebaa-be4f-4af8-854c-2e5afb837427@sea-detail-pepper-relax.trycloudflare.com:443?encryption=none&security=tls&sni=sea-detail-pepper-relax.trycloudflare.com&type=ws&host=sea-detail-pepper-relax.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

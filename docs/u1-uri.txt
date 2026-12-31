@@ -1,1 +1,1 @@
-vless://0d9ac1bf-92fa-4858-9cec-55363552c498@knowledge-purple-lease-sierra.trycloudflare.com:443?encryption=none&security=tls&sni=knowledge-purple-lease-sierra.trycloudflare.com&type=ws&host=knowledge-purple-lease-sierra.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://ce4c2679-b76f-489b-89ee-8d5582029367@plans-afford-isolation-kurt.trycloudflare.com:443?encryption=none&security=tls&sni=plans-afford-isolation-kurt.trycloudflare.com&type=ws&host=plans-afford-isolation-kurt.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

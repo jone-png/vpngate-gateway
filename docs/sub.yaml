@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: knowledge-purple-lease-sierra.trycloudflare.com
+    server: plans-afford-isolation-kurt.trycloudflare.com
     port: 443
-    uuid: 0d9ac1bf-92fa-4858-9cec-55363552c498
+    uuid: ce4c2679-b76f-489b-89ee-8d5582029367
     network: ws
     tls: true
     udp: false
-    servername: knowledge-purple-lease-sierra.trycloudflare.com
+    servername: plans-afford-isolation-kurt.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: knowledge-purple-lease-sierra.trycloudflare.com
+        Host: plans-afford-isolation-kurt.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

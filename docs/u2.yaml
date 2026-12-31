@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: treatments-saw-consumers-moral.trycloudflare.com
+    server: sea-detail-pepper-relax.trycloudflare.com
     port: 443
-    uuid: 3e00e696-809e-4db5-8948-8f9f41daf495
+    uuid: 9c3cebaa-be4f-4af8-854c-2e5afb837427
     network: ws
     tls: true
     udp: false
-    servername: treatments-saw-consumers-moral.trycloudflare.com
+    servername: sea-detail-pepper-relax.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: treatments-saw-consumers-moral.trycloudflare.com
+        Host: sea-detail-pepper-relax.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

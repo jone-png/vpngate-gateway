@@ -1,1 +1,1 @@
-vless://40e1e652-8274-48ad-8203-6c4b79ea84a8@dozens-accuracy-focuses-pmc.trycloudflare.com:443?encryption=none&security=tls&sni=dozens-accuracy-focuses-pmc.trycloudflare.com&type=ws&host=dozens-accuracy-focuses-pmc.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://bbdcc29e-f7c4-4cb0-bde1-63ebb0c8c426@jewelry-pastor-throat-outdoor.trycloudflare.com:443?encryption=none&security=tls&sni=jewelry-pastor-throat-outdoor.trycloudflare.com&type=ws&host=jewelry-pastor-throat-outdoor.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

@@ -1,1 +1,1 @@
-vless://0df35c03-fb03-4965-9b89-69803b23bc6b@clocks-survey-infections-abu.trycloudflare.com:443?encryption=none&security=tls&sni=clocks-survey-infections-abu.trycloudflare.com&type=ws&host=clocks-survey-infections-abu.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://106e34b8-efd6-404c-93cd-954ec4ac0dd1@mouse-exclusive-spec-difficulties.trycloudflare.com:443?encryption=none&security=tls&sni=mouse-exclusive-spec-difficulties.trycloudflare.com&type=ws&host=mouse-exclusive-spec-difficulties.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
