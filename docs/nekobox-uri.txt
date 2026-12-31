@@ -1,1 +1,1 @@
-vless://67540dba-e5a4-4172-89f1-d5c4115da499@radios-loc-queries-load.trycloudflare.com:443?encryption=none&security=tls&sni=radios-loc-queries-load.trycloudflare.com&type=ws&host=radios-loc-queries-load.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://d0a10540-725a-4f0e-8497-033ec2f0d201@specification-del-especially-continuing.trycloudflare.com:443?encryption=none&security=tls&sni=specification-del-especially-continuing.trycloudflare.com&type=ws&host=specification-del-especially-continuing.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

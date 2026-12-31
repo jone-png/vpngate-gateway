@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: equality-tons-mediterranean-francis.trycloudflare.com
+    server: reproduction-theories-parliamentary-prozac.trycloudflare.com
     port: 443
-    uuid: 0b0cac6d-388e-4162-b95e-f7f0236db92e
+    uuid: 79ea4120-c922-4d58-8343-5b4ab16e44f6
     network: ws
     tls: true
     udp: false
-    servername: equality-tons-mediterranean-francis.trycloudflare.com
+    servername: reproduction-theories-parliamentary-prozac.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: equality-tons-mediterranean-francis.trycloudflare.com
+        Host: reproduction-theories-parliamentary-prozac.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

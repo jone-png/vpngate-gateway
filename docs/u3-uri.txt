@@ -1,1 +1,1 @@
-vless://5105770d-f46d-4a0b-a454-57e6cd7086cd@vocational-anne-directly-rejected.trycloudflare.com:443?encryption=none&security=tls&sni=vocational-anne-directly-rejected.trycloudflare.com&type=ws&host=vocational-anne-directly-rejected.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://04450ce7-e1de-4455-b952-24d89658fc66@timing-hollow-ensure-stylish.trycloudflare.com:443?encryption=none&security=tls&sni=timing-hollow-ensure-stylish.trycloudflare.com&type=ws&host=timing-hollow-ensure-stylish.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: off-arcade-perth-framing.trycloudflare.com
+    server: calculators-exhaust-designing-tremendous.trycloudflare.com
     port: 443
-    uuid: 1482bfc4-03f8-44bd-a559-d6e9ba8f8c3b
+    uuid: 1d329200-548b-4d5e-9926-679668c23718
     network: ws
     tls: true
     udp: false
-    servername: off-arcade-perth-framing.trycloudflare.com
+    servername: calculators-exhaust-designing-tremendous.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: off-arcade-perth-framing.trycloudflare.com
+        Host: calculators-exhaust-designing-tremendous.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: vocational-anne-directly-rejected.trycloudflare.com
+    server: timing-hollow-ensure-stylish.trycloudflare.com
     port: 443
-    uuid: 5105770d-f46d-4a0b-a454-57e6cd7086cd
+    uuid: 04450ce7-e1de-4455-b952-24d89658fc66
     network: ws
     tls: true
     udp: false
-    servername: vocational-anne-directly-rejected.trycloudflare.com
+    servername: timing-hollow-ensure-stylish.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: vocational-anne-directly-rejected.trycloudflare.com
+        Host: timing-hollow-ensure-stylish.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

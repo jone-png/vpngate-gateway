@@ -1,1 +1,1 @@
-vless://1482bfc4-03f8-44bd-a559-d6e9ba8f8c3b@off-arcade-perth-framing.trycloudflare.com:443?encryption=none&security=tls&sni=off-arcade-perth-framing.trycloudflare.com&type=ws&host=off-arcade-perth-framing.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://1d329200-548b-4d5e-9926-679668c23718@calculators-exhaust-designing-tremendous.trycloudflare.com:443?encryption=none&security=tls&sni=calculators-exhaust-designing-tremendous.trycloudflare.com&type=ws&host=calculators-exhaust-designing-tremendous.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
