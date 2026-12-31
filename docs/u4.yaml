@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: jewelry-pastor-throat-outdoor.trycloudflare.com
+    server: oven-glad-explained-procedures.trycloudflare.com
     port: 443
-    uuid: bbdcc29e-f7c4-4cb0-bde1-63ebb0c8c426
+    uuid: 8c3895b8-72ef-44e5-9d55-8c7d090fd12b
     network: ws
     tls: true
     udp: false
-    servername: jewelry-pastor-throat-outdoor.trycloudflare.com
+    servername: oven-glad-explained-procedures.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: jewelry-pastor-throat-outdoor.trycloudflare.com
+        Host: oven-glad-explained-procedures.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

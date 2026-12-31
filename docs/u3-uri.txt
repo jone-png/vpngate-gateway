@@ -1,1 +1,1 @@
-vless://106e34b8-efd6-404c-93cd-954ec4ac0dd1@mouse-exclusive-spec-difficulties.trycloudflare.com:443?encryption=none&security=tls&sni=mouse-exclusive-spec-difficulties.trycloudflare.com&type=ws&host=mouse-exclusive-spec-difficulties.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://698dcaaa-cb54-473e-869c-cbb2c081a67b@lucy-stephanie-were-naturally.trycloudflare.com:443?encryption=none&security=tls&sni=lucy-stephanie-were-naturally.trycloudflare.com&type=ws&host=lucy-stephanie-were-naturally.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

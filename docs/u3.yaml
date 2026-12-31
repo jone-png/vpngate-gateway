@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: mouse-exclusive-spec-difficulties.trycloudflare.com
+    server: lucy-stephanie-were-naturally.trycloudflare.com
     port: 443
-    uuid: 106e34b8-efd6-404c-93cd-954ec4ac0dd1
+    uuid: 698dcaaa-cb54-473e-869c-cbb2c081a67b
     network: ws
     tls: true
     udp: false
-    servername: mouse-exclusive-spec-difficulties.trycloudflare.com
+    servername: lucy-stephanie-were-naturally.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: mouse-exclusive-spec-difficulties.trycloudflare.com
+        Host: lucy-stephanie-were-naturally.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

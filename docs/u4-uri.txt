@@ -1,1 +1,1 @@
-vless://bbdcc29e-f7c4-4cb0-bde1-63ebb0c8c426@jewelry-pastor-throat-outdoor.trycloudflare.com:443?encryption=none&security=tls&sni=jewelry-pastor-throat-outdoor.trycloudflare.com&type=ws&host=jewelry-pastor-throat-outdoor.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://8c3895b8-72ef-44e5-9d55-8c7d090fd12b@oven-glad-explained-procedures.trycloudflare.com:443?encryption=none&security=tls&sni=oven-glad-explained-procedures.trycloudflare.com&type=ws&host=oven-glad-explained-procedures.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

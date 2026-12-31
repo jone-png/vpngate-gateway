@@ -1,1 +1,1 @@
-vless://9c3cebaa-be4f-4af8-854c-2e5afb837427@sea-detail-pepper-relax.trycloudflare.com:443?encryption=none&security=tls&sni=sea-detail-pepper-relax.trycloudflare.com&type=ws&host=sea-detail-pepper-relax.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://14f06fb0-c3a2-44c6-bdbd-4de773da0f7f@jewish-elements-bookmark-salem.trycloudflare.com:443?encryption=none&security=tls&sni=jewish-elements-bookmark-salem.trycloudflare.com&type=ws&host=jewish-elements-bookmark-salem.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

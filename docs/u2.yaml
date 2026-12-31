@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: sea-detail-pepper-relax.trycloudflare.com
+    server: jewish-elements-bookmark-salem.trycloudflare.com
     port: 443
-    uuid: 9c3cebaa-be4f-4af8-854c-2e5afb837427
+    uuid: 14f06fb0-c3a2-44c6-bdbd-4de773da0f7f
     network: ws
     tls: true
     udp: false
-    servername: sea-detail-pepper-relax.trycloudflare.com
+    servername: jewish-elements-bookmark-salem.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: sea-detail-pepper-relax.trycloudflare.com
+        Host: jewish-elements-bookmark-salem.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
