@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: poison-gdp-council-thoroughly.z1.trycloudflare.com
+    server: pierre-belt-proved-themselves.trycloudflare.com
     port: 443
-    uuid: 16e091f6-8b50-48a1-84da-704cfb245d5d
+    uuid: 4d25e2b5-f4da-499e-a99b-f3ceed190e4c
     network: ws
     tls: true
     udp: false
-    servername: poison-gdp-council-thoroughly.z1.trycloudflare.com
+    servername: pierre-belt-proved-themselves.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: poison-gdp-council-thoroughly.z1.trycloudflare.com
+        Host: pierre-belt-proved-themselves.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

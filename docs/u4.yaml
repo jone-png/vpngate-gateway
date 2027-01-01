@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: relations-equation-envelope-suggest.trycloudflare.com
+    server: stream-unsubscribe-networking-northern.trycloudflare.com
     port: 443
-    uuid: 15491b2e-1934-4194-9e69-7e25ba867d90
+    uuid: 97b6d83a-4d6e-4e6e-9e12-4b5e14ba2cdb
     network: ws
     tls: true
     udp: false
-    servername: relations-equation-envelope-suggest.trycloudflare.com
+    servername: stream-unsubscribe-networking-northern.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: relations-equation-envelope-suggest.trycloudflare.com
+        Host: stream-unsubscribe-networking-northern.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

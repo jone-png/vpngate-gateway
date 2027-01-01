@@ -1,1 +1,1 @@
-vless://16e091f6-8b50-48a1-84da-704cfb245d5d@poison-gdp-council-thoroughly.z1.trycloudflare.com:443?encryption=none&security=tls&sni=poison-gdp-council-thoroughly.z1.trycloudflare.com&type=ws&host=poison-gdp-council-thoroughly.z1.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://4d25e2b5-f4da-499e-a99b-f3ceed190e4c@pierre-belt-proved-themselves.trycloudflare.com:443?encryption=none&security=tls&sni=pierre-belt-proved-themselves.trycloudflare.com&type=ws&host=pierre-belt-proved-themselves.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

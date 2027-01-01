@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: tongue-harrison-broken-edgar.trycloudflare.com
+    server: screenshots-tongue-fairfield-greeting.trycloudflare.com
     port: 443
-    uuid: c8530571-412e-4d7b-9fd1-6e4aeab30e9f
+    uuid: f3088ff8-d03c-46e7-9e4c-318cd1c58efc
     network: ws
     tls: true
     udp: false
-    servername: tongue-harrison-broken-edgar.trycloudflare.com
+    servername: screenshots-tongue-fairfield-greeting.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: tongue-harrison-broken-edgar.trycloudflare.com
+        Host: screenshots-tongue-fairfield-greeting.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: soon-gone-thoroughly-ceiling.trycloudflare.com
+    server: spread-shaped-symantec-faster.trycloudflare.com
     port: 443
-    uuid: bde4c00d-7413-4687-99d8-e419dea9c938
+    uuid: fd477cb2-e77e-40dc-bbfb-226235a7f037
     network: ws
     tls: true
     udp: false
-    servername: soon-gone-thoroughly-ceiling.trycloudflare.com
+    servername: spread-shaped-symantec-faster.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: soon-gone-thoroughly-ceiling.trycloudflare.com
+        Host: spread-shaped-symantec-faster.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

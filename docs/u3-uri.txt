@@ -1,1 +1,1 @@
-vless://bde4c00d-7413-4687-99d8-e419dea9c938@soon-gone-thoroughly-ceiling.trycloudflare.com:443?encryption=none&security=tls&sni=soon-gone-thoroughly-ceiling.trycloudflare.com&type=ws&host=soon-gone-thoroughly-ceiling.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://fd477cb2-e77e-40dc-bbfb-226235a7f037@spread-shaped-symantec-faster.trycloudflare.com:443?encryption=none&security=tls&sni=spread-shaped-symantec-faster.trycloudflare.com&type=ws&host=spread-shaped-symantec-faster.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
