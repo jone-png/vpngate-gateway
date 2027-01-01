@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: character-shore-helena-nascar.trycloudflare.com
+    server: soon-gone-thoroughly-ceiling.trycloudflare.com
     port: 443
-    uuid: 2eef1088-559f-422f-bce0-dcccdc99a6e3
+    uuid: bde4c00d-7413-4687-99d8-e419dea9c938
     network: ws
     tls: true
     udp: false
-    servername: character-shore-helena-nascar.trycloudflare.com
+    servername: soon-gone-thoroughly-ceiling.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: character-shore-helena-nascar.trycloudflare.com
+        Host: soon-gone-thoroughly-ceiling.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

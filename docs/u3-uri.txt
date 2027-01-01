@@ -1,1 +1,1 @@
-vless://2eef1088-559f-422f-bce0-dcccdc99a6e3@character-shore-helena-nascar.trycloudflare.com:443?encryption=none&security=tls&sni=character-shore-helena-nascar.trycloudflare.com&type=ws&host=character-shore-helena-nascar.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://bde4c00d-7413-4687-99d8-e419dea9c938@soon-gone-thoroughly-ceiling.trycloudflare.com:443?encryption=none&security=tls&sni=soon-gone-thoroughly-ceiling.trycloudflare.com&type=ws&host=soon-gone-thoroughly-ceiling.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

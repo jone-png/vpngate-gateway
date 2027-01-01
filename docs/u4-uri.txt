@@ -1,1 +1,1 @@
-vless://66c2727c-10c5-470b-a6c5-4494df4fb227@puts-tries-wanna-decorative.trycloudflare.com:443?encryption=none&security=tls&sni=puts-tries-wanna-decorative.trycloudflare.com&type=ws&host=puts-tries-wanna-decorative.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://15491b2e-1934-4194-9e69-7e25ba867d90@relations-equation-envelope-suggest.trycloudflare.com:443?encryption=none&security=tls&sni=relations-equation-envelope-suggest.trycloudflare.com&type=ws&host=relations-equation-envelope-suggest.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

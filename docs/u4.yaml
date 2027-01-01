@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: puts-tries-wanna-decorative.trycloudflare.com
+    server: relations-equation-envelope-suggest.trycloudflare.com
     port: 443
-    uuid: 66c2727c-10c5-470b-a6c5-4494df4fb227
+    uuid: 15491b2e-1934-4194-9e69-7e25ba867d90
     network: ws
     tls: true
     udp: false
-    servername: puts-tries-wanna-decorative.trycloudflare.com
+    servername: relations-equation-envelope-suggest.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: puts-tries-wanna-decorative.trycloudflare.com
+        Host: relations-equation-envelope-suggest.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

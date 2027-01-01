@@ -1,1 +1,1 @@
-vless://a6781cb7-6a05-4d55-bc52-aadeb97f5044@regard-consumption-copied-unix.trycloudflare.com:443?encryption=none&security=tls&sni=regard-consumption-copied-unix.trycloudflare.com&type=ws&host=regard-consumption-copied-unix.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://c8530571-412e-4d7b-9fd1-6e4aeab30e9f@tongue-harrison-broken-edgar.trycloudflare.com:443?encryption=none&security=tls&sni=tongue-harrison-broken-edgar.trycloudflare.com&type=ws&host=tongue-harrison-broken-edgar.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

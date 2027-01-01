@@ -1,1 +1,1 @@
-vless://e874cf8c-db6e-46cb-9393-592e516b58cc@momentum-starts-sizes-river.trycloudflare.com:443?encryption=none&security=tls&sni=momentum-starts-sizes-river.trycloudflare.com&type=ws&host=momentum-starts-sizes-river.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://16e091f6-8b50-48a1-84da-704cfb245d5d@poison-gdp-council-thoroughly.z1.trycloudflare.com:443?encryption=none&security=tls&sni=poison-gdp-council-thoroughly.z1.trycloudflare.com&type=ws&host=poison-gdp-council-thoroughly.z1.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

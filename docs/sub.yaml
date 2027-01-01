@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: regard-consumption-copied-unix.trycloudflare.com
+    server: tongue-harrison-broken-edgar.trycloudflare.com
     port: 443
-    uuid: a6781cb7-6a05-4d55-bc52-aadeb97f5044
+    uuid: c8530571-412e-4d7b-9fd1-6e4aeab30e9f
     network: ws
     tls: true
     udp: false
-    servername: regard-consumption-copied-unix.trycloudflare.com
+    servername: tongue-harrison-broken-edgar.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: regard-consumption-copied-unix.trycloudflare.com
+        Host: tongue-harrison-broken-edgar.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

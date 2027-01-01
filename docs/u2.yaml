@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: momentum-starts-sizes-river.trycloudflare.com
+    server: poison-gdp-council-thoroughly.z1.trycloudflare.com
     port: 443
-    uuid: e874cf8c-db6e-46cb-9393-592e516b58cc
+    uuid: 16e091f6-8b50-48a1-84da-704cfb245d5d
     network: ws
     tls: true
     udp: false
-    servername: momentum-starts-sizes-river.trycloudflare.com
+    servername: poison-gdp-council-thoroughly.z1.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: momentum-starts-sizes-river.trycloudflare.com
+        Host: poison-gdp-council-thoroughly.z1.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
