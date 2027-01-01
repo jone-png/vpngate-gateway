@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: fantastic-jones-pending-senate.trycloudflare.com
+    server: regard-consumption-copied-unix.trycloudflare.com
     port: 443
-    uuid: 1b7c782a-ff8f-43cd-aa26-6196980d1433
+    uuid: a6781cb7-6a05-4d55-bc52-aadeb97f5044
     network: ws
     tls: true
     udp: false
-    servername: fantastic-jones-pending-senate.trycloudflare.com
+    servername: regard-consumption-copied-unix.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: fantastic-jones-pending-senate.trycloudflare.com
+        Host: regard-consumption-copied-unix.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

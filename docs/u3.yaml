@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: best-diy-drives-tackle.trycloudflare.com
+    server: character-shore-helena-nascar.trycloudflare.com
     port: 443
-    uuid: 1a53b81e-0146-4282-b91e-100c1a8a8c9b
+    uuid: 2eef1088-559f-422f-bce0-dcccdc99a6e3
     network: ws
     tls: true
     udp: false
-    servername: best-diy-drives-tackle.trycloudflare.com
+    servername: character-shore-helena-nascar.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: best-diy-drives-tackle.trycloudflare.com
+        Host: character-shore-helena-nascar.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

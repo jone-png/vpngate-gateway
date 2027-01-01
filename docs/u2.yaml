@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: causing-services-participants-demand.trycloudflare.com
+    server: momentum-starts-sizes-river.trycloudflare.com
     port: 443
-    uuid: 27cdc108-4cbb-4e4d-b882-54c7c15bf1f9
+    uuid: e874cf8c-db6e-46cb-9393-592e516b58cc
     network: ws
     tls: true
     udp: false
-    servername: causing-services-participants-demand.trycloudflare.com
+    servername: momentum-starts-sizes-river.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: causing-services-participants-demand.trycloudflare.com
+        Host: momentum-starts-sizes-river.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

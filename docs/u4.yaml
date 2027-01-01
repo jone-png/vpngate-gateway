@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: continued-eng-tim-treated.trycloudflare.com
+    server: puts-tries-wanna-decorative.trycloudflare.com
     port: 443
-    uuid: 0fae679b-70a7-4446-a5d1-3f5d07003780
+    uuid: 66c2727c-10c5-470b-a6c5-4494df4fb227
     network: ws
     tls: true
     udp: false
-    servername: continued-eng-tim-treated.trycloudflare.com
+    servername: puts-tries-wanna-decorative.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: continued-eng-tim-treated.trycloudflare.com
+        Host: puts-tries-wanna-decorative.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

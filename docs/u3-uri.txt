@@ -1,1 +1,1 @@
-vless://1a53b81e-0146-4282-b91e-100c1a8a8c9b@best-diy-drives-tackle.trycloudflare.com:443?encryption=none&security=tls&sni=best-diy-drives-tackle.trycloudflare.com&type=ws&host=best-diy-drives-tackle.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://2eef1088-559f-422f-bce0-dcccdc99a6e3@character-shore-helena-nascar.trycloudflare.com:443?encryption=none&security=tls&sni=character-shore-helena-nascar.trycloudflare.com&type=ws&host=character-shore-helena-nascar.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
