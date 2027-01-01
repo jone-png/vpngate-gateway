@@ -1,1 +1,1 @@
-vless://8c3895b8-72ef-44e5-9d55-8c7d090fd12b@oven-glad-explained-procedures.trycloudflare.com:443?encryption=none&security=tls&sni=oven-glad-explained-procedures.trycloudflare.com&type=ws&host=oven-glad-explained-procedures.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://0fae679b-70a7-4446-a5d1-3f5d07003780@continued-eng-tim-treated.trycloudflare.com:443?encryption=none&security=tls&sni=continued-eng-tim-treated.trycloudflare.com&type=ws&host=continued-eng-tim-treated.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: lucy-stephanie-were-naturally.trycloudflare.com
+    server: best-diy-drives-tackle.trycloudflare.com
     port: 443
-    uuid: 698dcaaa-cb54-473e-869c-cbb2c081a67b
+    uuid: 1a53b81e-0146-4282-b91e-100c1a8a8c9b
     network: ws
     tls: true
     udp: false
-    servername: lucy-stephanie-were-naturally.trycloudflare.com
+    servername: best-diy-drives-tackle.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: lucy-stephanie-were-naturally.trycloudflare.com
+        Host: best-diy-drives-tackle.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

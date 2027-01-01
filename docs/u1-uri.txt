@@ -1,1 +1,1 @@
-vless://9c1054f6-a0d8-4480-95a4-10fed42dc5b7@losing-institution-cooling-powell.trycloudflare.com:443?encryption=none&security=tls&sni=losing-institution-cooling-powell.trycloudflare.com&type=ws&host=losing-institution-cooling-powell.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://1b7c782a-ff8f-43cd-aa26-6196980d1433@fantastic-jones-pending-senate.trycloudflare.com:443?encryption=none&security=tls&sni=fantastic-jones-pending-senate.trycloudflare.com&type=ws&host=fantastic-jones-pending-senate.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

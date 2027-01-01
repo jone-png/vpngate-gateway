@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: jewish-elements-bookmark-salem.trycloudflare.com
+    server: causing-services-participants-demand.trycloudflare.com
     port: 443
-    uuid: 14f06fb0-c3a2-44c6-bdbd-4de773da0f7f
+    uuid: 27cdc108-4cbb-4e4d-b882-54c7c15bf1f9
     network: ws
     tls: true
     udp: false
-    servername: jewish-elements-bookmark-salem.trycloudflare.com
+    servername: causing-services-participants-demand.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: jewish-elements-bookmark-salem.trycloudflare.com
+        Host: causing-services-participants-demand.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
