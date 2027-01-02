@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: stream-unsubscribe-networking-northern.trycloudflare.com
+    server: garcia-wan-answering-popular.trycloudflare.com
     port: 443
-    uuid: 97b6d83a-4d6e-4e6e-9e12-4b5e14ba2cdb
+    uuid: 74d28f59-6adf-4ab3-beb7-7e4e95f12b3a
     network: ws
     tls: true
     udp: false
-    servername: stream-unsubscribe-networking-northern.trycloudflare.com
+    servername: garcia-wan-answering-popular.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: stream-unsubscribe-networking-northern.trycloudflare.com
+        Host: garcia-wan-answering-popular.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

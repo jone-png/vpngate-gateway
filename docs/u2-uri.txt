@@ -1,1 +1,1 @@
-vless://4d25e2b5-f4da-499e-a99b-f3ceed190e4c@pierre-belt-proved-themselves.trycloudflare.com:443?encryption=none&security=tls&sni=pierre-belt-proved-themselves.trycloudflare.com&type=ws&host=pierre-belt-proved-themselves.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://62a00779-7262-4cb9-b8fe-36a59da89b91@delegation-sun-coffee-strongly.trycloudflare.com:443?encryption=none&security=tls&sni=delegation-sun-coffee-strongly.trycloudflare.com&type=ws&host=delegation-sun-coffee-strongly.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

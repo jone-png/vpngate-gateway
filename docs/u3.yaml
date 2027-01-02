@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: spread-shaped-symantec-faster.trycloudflare.com
+    server: quarterly-generates-nashville-intervention.trycloudflare.com
     port: 443
-    uuid: fd477cb2-e77e-40dc-bbfb-226235a7f037
+    uuid: 22d5d575-72a4-44c1-adba-acf1a9ed201c
     network: ws
     tls: true
     udp: false
-    servername: spread-shaped-symantec-faster.trycloudflare.com
+    servername: quarterly-generates-nashville-intervention.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: spread-shaped-symantec-faster.trycloudflare.com
+        Host: quarterly-generates-nashville-intervention.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

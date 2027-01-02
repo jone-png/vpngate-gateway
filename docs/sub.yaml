@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: screenshots-tongue-fairfield-greeting.trycloudflare.com
+    server: detailed-degree-reviewing-results.trycloudflare.com
     port: 443
-    uuid: f3088ff8-d03c-46e7-9e4c-318cd1c58efc
+    uuid: dce3c53d-6064-4ba3-9754-1b79c9a2fb0f
     network: ws
     tls: true
     udp: false
-    servername: screenshots-tongue-fairfield-greeting.trycloudflare.com
+    servername: detailed-degree-reviewing-results.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: screenshots-tongue-fairfield-greeting.trycloudflare.com
+        Host: detailed-degree-reviewing-results.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
