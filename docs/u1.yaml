@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: detailed-degree-reviewing-results.trycloudflare.com
+    server: constitution-specialty-viewing-nutten.trycloudflare.com
     port: 443
-    uuid: dce3c53d-6064-4ba3-9754-1b79c9a2fb0f
+    uuid: c1805e21-1e1a-4458-84f8-a72216809411
     network: ws
     tls: true
     udp: false
-    servername: detailed-degree-reviewing-results.trycloudflare.com
+    servername: constitution-specialty-viewing-nutten.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: detailed-degree-reviewing-results.trycloudflare.com
+        Host: constitution-specialty-viewing-nutten.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

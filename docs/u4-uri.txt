@@ -1,1 +1,1 @@
-vless://74d28f59-6adf-4ab3-beb7-7e4e95f12b3a@garcia-wan-answering-popular.trycloudflare.com:443?encryption=none&security=tls&sni=garcia-wan-answering-popular.trycloudflare.com&type=ws&host=garcia-wan-answering-popular.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://1adee2f7-e1e7-42f5-8ec5-0155540f4cf4@cycling-advances-aviation-never.trycloudflare.com:443?encryption=none&security=tls&sni=cycling-advances-aviation-never.trycloudflare.com&type=ws&host=cycling-advances-aviation-never.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

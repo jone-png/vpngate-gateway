@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: quarterly-generates-nashville-intervention.trycloudflare.com
+    server: carry-procedure-mountain-barbara.trycloudflare.com
     port: 443
-    uuid: 22d5d575-72a4-44c1-adba-acf1a9ed201c
+    uuid: 64a784c0-221d-4e0a-a15f-70741d12baf3
     network: ws
     tls: true
     udp: false
-    servername: quarterly-generates-nashville-intervention.trycloudflare.com
+    servername: carry-procedure-mountain-barbara.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: quarterly-generates-nashville-intervention.trycloudflare.com
+        Host: carry-procedure-mountain-barbara.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

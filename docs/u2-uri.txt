@@ -1,1 +1,1 @@
-vless://62a00779-7262-4cb9-b8fe-36a59da89b91@delegation-sun-coffee-strongly.trycloudflare.com:443?encryption=none&security=tls&sni=delegation-sun-coffee-strongly.trycloudflare.com&type=ws&host=delegation-sun-coffee-strongly.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://4b25c510-75b0-4947-a034-ed781496268a@pediatric-ministers-players-marked.trycloudflare.com:443?encryption=none&security=tls&sni=pediatric-ministers-players-marked.trycloudflare.com&type=ws&host=pediatric-ministers-players-marked.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

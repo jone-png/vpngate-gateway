@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: delegation-sun-coffee-strongly.trycloudflare.com
+    server: pediatric-ministers-players-marked.trycloudflare.com
     port: 443
-    uuid: 62a00779-7262-4cb9-b8fe-36a59da89b91
+    uuid: 4b25c510-75b0-4947-a034-ed781496268a
     network: ws
     tls: true
     udp: false
-    servername: delegation-sun-coffee-strongly.trycloudflare.com
+    servername: pediatric-ministers-players-marked.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: delegation-sun-coffee-strongly.trycloudflare.com
+        Host: pediatric-ministers-players-marked.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

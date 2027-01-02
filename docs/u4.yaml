@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: garcia-wan-answering-popular.trycloudflare.com
+    server: cycling-advances-aviation-never.trycloudflare.com
     port: 443
-    uuid: 74d28f59-6adf-4ab3-beb7-7e4e95f12b3a
+    uuid: 1adee2f7-e1e7-42f5-8ec5-0155540f4cf4
     network: ws
     tls: true
     udp: false
-    servername: garcia-wan-answering-popular.trycloudflare.com
+    servername: cycling-advances-aviation-never.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: garcia-wan-answering-popular.trycloudflare.com
+        Host: cycling-advances-aviation-never.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select
