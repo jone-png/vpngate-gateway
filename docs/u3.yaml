@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: carry-procedure-mountain-barbara.trycloudflare.com
+    server: asks-announce-installations-revolutionary.trycloudflare.com
     port: 443
-    uuid: 64a784c0-221d-4e0a-a15f-70741d12baf3
+    uuid: 2cefbce1-fff9-40e7-b2b1-b8f9b8fedc19
     network: ws
     tls: true
     udp: false
-    servername: carry-procedure-mountain-barbara.trycloudflare.com
+    servername: asks-announce-installations-revolutionary.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: carry-procedure-mountain-barbara.trycloudflare.com
+        Host: asks-announce-installations-revolutionary.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

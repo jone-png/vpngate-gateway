@@ -1,1 +1,1 @@
-vless://1adee2f7-e1e7-42f5-8ec5-0155540f4cf4@cycling-advances-aviation-never.trycloudflare.com:443?encryption=none&security=tls&sni=cycling-advances-aviation-never.trycloudflare.com&type=ws&host=cycling-advances-aviation-never.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://3da4b242-2ac8-4f50-bd54-b6065a324521@bird-unified-assisted-carter.trycloudflare.com:443?encryption=none&security=tls&sni=bird-unified-assisted-carter.trycloudflare.com&type=ws&host=bird-unified-assisted-carter.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway

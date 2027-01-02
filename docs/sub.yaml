@@ -6,18 +6,18 @@ ipv6: false
 proxies:
   - name: "JP-Home-Gateway"
     type: vless
-    server: constitution-specialty-viewing-nutten.trycloudflare.com
+    server: claimed-adsl-groove-photograph.trycloudflare.com
     port: 443
-    uuid: c1805e21-1e1a-4458-84f8-a72216809411
+    uuid: 37780205-81b1-4ed1-b5bd-aecd2e4677b6
     network: ws
     tls: true
     udp: false
-    servername: constitution-specialty-viewing-nutten.trycloudflare.com
+    servername: claimed-adsl-groove-photograph.trycloudflare.com
     client-fingerprint: chrome
     ws-opts:
       path: /vpngate
       headers:
-        Host: constitution-specialty-viewing-nutten.trycloudflare.com
+        Host: claimed-adsl-groove-photograph.trycloudflare.com
 proxy-groups:
   - name: "PROXY"
     type: select

@@ -1,1 +1,1 @@
-vless://4b25c510-75b0-4947-a034-ed781496268a@pediatric-ministers-players-marked.trycloudflare.com:443?encryption=none&security=tls&sni=pediatric-ministers-players-marked.trycloudflare.com&type=ws&host=pediatric-ministers-players-marked.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
+vless://e5519fae-b9a7-491e-9129-2370f331af19@fossil-rochester-doc-chassis.trycloudflare.com:443?encryption=none&security=tls&sni=fossil-rochester-doc-chassis.trycloudflare.com&type=ws&host=fossil-rochester-doc-chassis.trycloudflare.com&path=%2Fvpngate&fp=chrome#JP-Home-Gateway
